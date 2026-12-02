@@ -102,12 +102,18 @@ UssfHpaScorer.ageGroupFrom("24");                  // -> "<25" (numeric strings 
 
 | Param | Accepted values | Unit |
 |---|---|---|
-| `sex` | `"male"`, `"female"` | — |
+| `sex` | `"male"`, `"female"` (also `"m"`/`"f"`, any case) | — |
 | `component` (cardio) | `"run"`, `"hamr"` | seconds / shuttles |
 | `component` (strength) | `"pushUps"`, `"handReleasePushUps"` | reps |
 | `component` (core) | `"sitUps"`, `"crossLegReverseCrunch"`, `"plank"` | reps / seconds |
 | `value` (timed) | seconds or `"mm:ss"` | — |
 | `ageGroup` | `"<25"`, `"25-29"`, …, `"55-59"`, `"60+"` | — |
+
+Component inputs are case/format-insensitive — display labels like
+`"Push Ups"`, `"Hand-Release Push Ups"`, `"2-Mile Run"`, `"20m HAMR"`,
+`"CLRC"`, `"Forearm Plank"` all resolve to the canonical names above.
+`UssfHpaScorer.sexFrom()` / `.componentFrom()` / `.ageGroupFrom()` are the
+normalizers.
 
 ## Using in Palantir Foundry
 

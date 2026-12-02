@@ -304,3 +304,37 @@ describe("utilities", () => {
     expect(Hpa.performanceForPoints("male", "<25", "plank", 21)).toBeNull();
   });
 });
+
+describe("input normalization", () => {
+  it("normalizes sex labels", () => {
+    expect(Hpa.sexFrom("male")).toBe("male");
+    expect(Hpa.sexFrom("Male")).toBe("male");
+    expect(Hpa.sexFrom("M")).toBe("male");
+    expect(Hpa.sexFrom("Female")).toBe("female");
+    expect(Hpa.sexFrom("F")).toBe("female");
+    expect(() => Hpa.sexFrom("x")).toThrow();
+  });
+
+  it("normalizes component labels and aliases", () => {
+    expect(Hpa.componentFrom("pushUps")).toBe("pushUps");
+    expect(Hpa.componentFrom("Push Ups")).toBe("pushUps");
+    expect(Hpa.componentFrom("Push-Ups")).toBe("pushUps");
+    expect(Hpa.componentFrom("Hand-Release Push Ups")).toBe("handReleasePushUps");
+    expect(Hpa.componentFrom("HRPU")).toBe("handReleasePushUps");
+    expect(Hpa.componentFrom("Sit Ups")).toBe("sitUps");
+    expect(Hpa.componentFrom("Cross-Leg Reverse Crunch")).toBe("crossLegReverseCrunch");
+    expect(Hpa.componentFrom("CLRC")).toBe("crossLegReverseCrunch");
+    expect(Hpa.componentFrom("2-Mile Run")).toBe("run");
+    expect(Hpa.componentFrom("20m HAMR")).toBe("hamr");
+    expect(Hpa.componentFrom("Forearm Plank")).toBe("plank");
+    expect(() => Hpa.componentFrom("burpees")).toThrow();
+  });
+
+  it("scores with display labels end-to-end", () => {
+    const s = Hpa.scoreComponent("Male", "<25", "Push Ups", 67);
+    expect(s.points).toBe(20);
+    expect(s.component).toBe("pushUps");
+    expect(Hpa.scoreWalk("Female", "30-39", "16:00")).toBe(true);
+    expect(Hpa.performanceForPoints("Male", "<25", "Sit Ups", 20)).toBe(58);
+  });
+});

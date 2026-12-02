@@ -64,7 +64,7 @@ export interface ComponentScore {
 }
 
 export interface ComponentInput<C extends ScoredComponent = ScoredComponent> {
-  component: C;
+  component: C | string;
   /**
    * Performance: reps/shuttles as a count; run/plank as seconds or "mm:ss".
    */
@@ -72,7 +72,7 @@ export interface ComponentInput<C extends ScoredComponent = ScoredComponent> {
 }
 
 export interface AssessmentInput {
-  sex: Sex;
+  sex: Sex | string;
   /** Age in whole years on the test date. */
   age?: number;
   /** Alternative to `age`: the scoring age group directly ("<25", "25-29", ...). */
@@ -179,6 +179,68 @@ export class UssfHpaScorer {
     return map[hpa];
   }
 
+  /**
+   * Normalize a sex input — "male"/"m"/"female"/"f", any case — to a Sex.
+   */
+  static sexFrom(value: string): Sex {
+    const s = value.trim().toLowerCase();
+    if (s === "male" || s === "m") return "male";
+    if (s === "female" || s === "f") return "female";
+    throw new Error(`unrecognized sex: ${value} (expected "male" or "female")`);
+  }
+
+  /**
+   * Normalize a component input — canonical names ("pushUps"), display
+   * labels ("Push Ups", "Hand-Release Push Ups"), and common aliases
+   * ("CLRC", "HAMR", "2-mile run") — to a ScoredComponent.
+   */
+  static componentFrom(value: string): ScoredComponent {
+    const s = value.trim().toLowerCase().replace(/[^a-z0-9]+/g, "");
+    const aliases: Record<string, ScoredComponent> = {
+      run: "run",
+      "2milerun": "run",
+      twomilerun: "run",
+      "2mile": "run",
+      twomile: "run",
+      run2mile: "run",
+      "2mi": "run",
+      "2mirun": "run",
+      hamr: "hamr",
+      "20mhamr": "hamr",
+      hamr20m: "hamr",
+      beep: "hamr",
+      shuttle: "hamr",
+      shuttlerun: "hamr",
+      pushups: "pushUps",
+      pushup: "pushUps",
+      "1minpushups": "pushUps",
+      handreleasepushups: "handReleasePushUps",
+      handreleasepushup: "handReleasePushUps",
+      hrpu: "handReleasePushUps",
+      handrelease: "handReleasePushUps",
+      "2minhandreleasepushups": "handReleasePushUps",
+      situps: "sitUps",
+      situp: "sitUps",
+      "1minsitups": "sitUps",
+      crosslegreversecrunch: "crossLegReverseCrunch",
+      crosslegreversecrunches: "crossLegReverseCrunch",
+      clrc: "crossLegReverseCrunch",
+      reversecrunch: "crossLegReverseCrunch",
+      crosslegcrunch: "crossLegReverseCrunch",
+      plank: "plank",
+      forearmplank: "plank",
+      plankhold: "plank",
+    };
+    const resolved = aliases[s];
+    if (resolved === undefined) {
+      throw new Error(
+        `unrecognized component: ${value} (expected one of: run, hamr, ` +
+          `pushUps, handReleasePushUps, sitUps, crossLegReverseCrunch, plank)`,
+      );
+    }
+    return resolved;
+  }
+
   /** Resolve an AssessmentInput's age in whole years. */
   static resolveAge(input: Pick<AssessmentInput, "age" | "dateOfBirth" | "testDate">): number {
     if (input.age !== undefined) return input.age;
@@ -206,12 +268,17 @@ export class UssfHpaScorer {
   }
 
   /** The raw scoring table for a sex/age-group/component. */
-  static table(sex: Sex, ageGroup: AgeGroup, component: ScoredComponent): ComponentTable {
-    const section = SCORING_TABLES[sex]?.[ageGroup];
-    const table = section?.[component];
+  static table(
+    sex: Sex | string,
+    ageGroup: AgeGroup,
+    component: ScoredComponent | string,
+  ): ComponentTable {
+    const sx = UssfHpaScorer.sexFrom(sex);
+    const comp = UssfHpaScorer.componentFrom(component);
+    const table = SCORING_TABLES[sx]?.[ageGroup]?.[comp];
     if (table === undefined) {
       throw new Error(
-        `no scoring table for sex=${sex} ageGroup=${ageGroup} component=${component}`,
+        `no scoring table for sex=${sx} ageGroup=${ageGroup} component=${comp}`,
       );
     }
     return table;
@@ -219,16 +286,20 @@ export class UssfHpaScorer {
 
   /** Minimum component value (and unit) for a sex/age/component. */
   static componentMinimum(
-    sex: Sex,
+    sex: Sex | string,
     ageGroup: AgeGroup,
-    component: ScoredComponent,
+    component: ScoredComponent | string,
   ): { bound: number; inclusive: boolean; unit: ComponentTable["unit"] } {
     const t = UssfHpaScorer.table(sex, ageGroup, component);
     return { ...t.minimum, unit: t.unit };
   }
 
   /** The full scoring row set for a component — useful for rendering charts. */
-  static scoringRows(sex: Sex, ageGroup: AgeGroup, component: ScoredComponent): ComponentTable["rows"] {
+  static scoringRows(
+    sex: Sex | string,
+    ageGroup: AgeGroup,
+    component: ScoredComponent | string,
+  ): ComponentTable["rows"] {
     return UssfHpaScorer.table(sex, ageGroup, component).rows;
   }
 
@@ -243,12 +314,13 @@ export class UssfHpaScorer {
    * the component minimum earns 0 and reports minimumMet=false.
    */
   static scoreComponent(
-    sex: Sex,
+    sex: Sex | string,
     ageGroup: AgeGroup,
-    component: ScoredComponent,
+    component: ScoredComponent | string,
     value: number | string,
   ): ComponentScore {
-    const t = UssfHpaScorer.table(sex, ageGroup, component);
+    const comp = UssfHpaScorer.componentFrom(component);
+    const t = UssfHpaScorer.table(sex, ageGroup, comp);
     const perf = t.unit === "seconds" ? toSeconds(value) : toCount(value);
     const minimumMet =
       t.direction === "gte"
@@ -270,7 +342,7 @@ export class UssfHpaScorer {
       }
     }
     return {
-      component,
+      component: comp,
       value: perf,
       unit: t.unit,
       points,
@@ -284,29 +356,29 @@ export class UssfHpaScorer {
    * Convenience wrappers. `age` accepts a whole-year age or an age-group
    * label ("<25", "25-29", …, "60+").
    */
-  static scoreRun(sex: Sex, age: number | string, time: number | string): ComponentScore {
+  static scoreRun(sex: Sex | string, age: number | string, time: number | string): ComponentScore {
     return UssfHpaScorer.scoreComponent(sex, UssfHpaScorer.ageGroupFrom(age), "run", time);
   }
-  static scoreHamr(sex: Sex, age: number | string, shuttles: number): ComponentScore {
+  static scoreHamr(sex: Sex | string, age: number | string, shuttles: number): ComponentScore {
     return UssfHpaScorer.scoreComponent(sex, UssfHpaScorer.ageGroupFrom(age), "hamr", shuttles);
   }
-  static scorePushUps(sex: Sex, age: number | string, reps: number): ComponentScore {
+  static scorePushUps(sex: Sex | string, age: number | string, reps: number): ComponentScore {
     return UssfHpaScorer.scoreComponent(sex, UssfHpaScorer.ageGroupFrom(age), "pushUps", reps);
   }
-  static scoreHandReleasePushUps(sex: Sex, age: number | string, reps: number): ComponentScore {
+  static scoreHandReleasePushUps(sex: Sex | string, age: number | string, reps: number): ComponentScore {
     return UssfHpaScorer.scoreComponent(
       sex, UssfHpaScorer.ageGroupFrom(age), "handReleasePushUps", reps,
     );
   }
-  static scoreSitUps(sex: Sex, age: number | string, reps: number): ComponentScore {
+  static scoreSitUps(sex: Sex | string, age: number | string, reps: number): ComponentScore {
     return UssfHpaScorer.scoreComponent(sex, UssfHpaScorer.ageGroupFrom(age), "sitUps", reps);
   }
-  static scoreCrossLegReverseCrunch(sex: Sex, age: number | string, reps: number): ComponentScore {
+  static scoreCrossLegReverseCrunch(sex: Sex | string, age: number | string, reps: number): ComponentScore {
     return UssfHpaScorer.scoreComponent(
       sex, UssfHpaScorer.ageGroupFrom(age), "crossLegReverseCrunch", reps,
     );
   }
-  static scorePlank(sex: Sex, age: number | string, time: number | string): ComponentScore {
+  static scorePlank(sex: Sex | string, age: number | string, time: number | string): ComponentScore {
     return UssfHpaScorer.scoreComponent(sex, UssfHpaScorer.ageGroupFrom(age), "plank", time);
   }
 
@@ -316,9 +388,9 @@ export class UssfHpaScorer {
    * Returned in the component's unit.
    */
   static performanceForPoints(
-    sex: Sex,
+    sex: Sex | string,
     ageGroup: AgeGroup,
-    component: ScoredComponent,
+    component: ScoredComponent | string,
     targetPoints: number,
   ): number | null {
     const t = UssfHpaScorer.table(sex, ageGroup, component);
@@ -336,14 +408,15 @@ export class UssfHpaScorer {
   /* ------------------------------------------------------------------ */
 
   /** Maximum allowed 2.0 km walk time (seconds) for a sex/age. */
-  static walkMaxSeconds(sex: Sex, age: number | string): number {
-    const max = SCORING_TABLES.walk[sex]?.[UssfHpaScorer.walkAgeGroupFrom(age)];
-    if (max === undefined) throw new Error(`no walk standard for sex=${sex}`);
+  static walkMaxSeconds(sex: Sex | string, age: number | string): number {
+    const sx = UssfHpaScorer.sexFrom(sex);
+    const max = SCORING_TABLES.walk[sx]?.[UssfHpaScorer.walkAgeGroupFrom(age)];
+    if (max === undefined) throw new Error(`no walk standard for sex=${sx}`);
     return max;
   }
 
   /** Whether a 2.0 km walk time meets the standard (pass/fail, no points). */
-  static scoreWalk(sex: Sex, age: number | string, time: number | string): boolean {
+  static scoreWalk(sex: Sex | string, age: number | string, time: number | string): boolean {
     return toSeconds(time) <= UssfHpaScorer.walkMaxSeconds(sex, age);
   }
 
@@ -402,13 +475,17 @@ export class UssfHpaScorer {
    */
   static scorePermutations(
     input: Omit<AssessmentInput, "cardio" | "strength" | "core">,
-    performances: Partial<Record<ScoredComponent, number | string>>,
+    performances: Partial<Record<ScoredComponent | string, number | string>>,
   ): { permutation: ComponentPermutation; result: AssessmentResult }[] {
+    const normalized: Partial<Record<ScoredComponent, number | string>> = {};
+    for (const [k, v] of Object.entries(performances)) {
+      if (v !== undefined) normalized[UssfHpaScorer.componentFrom(k)] = v;
+    }
     const out: { permutation: ComponentPermutation; result: AssessmentResult }[] = [];
     for (const p of UssfHpaScorer.componentPermutations()) {
-      const cv = performances[p.cardio];
-      const sv = performances[p.strength];
-      const ev = performances[p.core];
+      const cv = normalized[p.cardio];
+      const sv = normalized[p.strength];
+      const ev = normalized[p.core];
       if (cv === undefined || sv === undefined || ev === undefined) continue;
       out.push({
         permutation: p,

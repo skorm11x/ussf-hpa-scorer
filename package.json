@@ -1,6 +1,6 @@
 {
   "name": "@skorm11x/ussf-hpa-scorer",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "United States Space Force Human Performance Assessment (HPA) scoring utilities per SFMAN 36-2905 — also ships as drop-in Palantir Foundry functions",
   "keywords": [
     "ussf",
