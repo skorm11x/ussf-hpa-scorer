@@ -1,0 +1,13028 @@
+{
+ "male": {
+  "<25": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 805,
+      "points": 60.0
+     },
+     {
+      "max": 824,
+      "points": 59.0
+     },
+     {
+      "max": 843,
+      "points": 58.5
+     },
+     {
+      "max": 862,
+      "points": 58.0
+     },
+     {
+      "max": 881,
+      "points": 57.5
+     },
+     {
+      "max": 900,
+      "points": 57.0
+     },
+     {
+      "max": 919,
+      "points": 56.5
+     },
+     {
+      "max": 938,
+      "points": 56.0
+     },
+     {
+      "max": 957,
+      "points": 55.5
+     },
+     {
+      "max": 976,
+      "points": 55.0
+     },
+     {
+      "max": 995,
+      "points": 54.5
+     },
+     {
+      "max": 1014,
+      "points": 54.0
+     },
+     {
+      "max": 1033,
+      "points": 53.5
+     },
+     {
+      "max": 1052,
+      "points": 52.0
+     },
+     {
+      "max": 1071,
+      "points": 50.5
+     },
+     {
+      "max": 1090,
+      "points": 49.0
+     },
+     {
+      "max": 1109,
+      "points": 46.5
+     },
+     {
+      "max": 1128,
+      "points": 44.0
+     },
+     {
+      "max": 1147,
+      "points": 41.0
+     },
+     {
+      "max": 1176,
+      "points": 38.0
+     },
+     {
+      "max": 1185,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1185,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 87,
+      "points": 60.0
+     },
+     {
+      "min": 84,
+      "points": 59.0
+     },
+     {
+      "min": 81,
+      "points": 58.5
+     },
+     {
+      "min": 78,
+      "points": 58.0
+     },
+     {
+      "min": 75,
+      "points": 57.5
+     },
+     {
+      "min": 72,
+      "points": 57.0
+     },
+     {
+      "min": 70,
+      "points": 56.5
+     },
+     {
+      "min": 67,
+      "points": 56.0
+     },
+     {
+      "min": 65,
+      "points": 55.5
+     },
+     {
+      "min": 63,
+      "points": 55.0
+     },
+     {
+      "min": 60,
+      "points": 54.5
+     },
+     {
+      "min": 58,
+      "points": 54.0
+     },
+     {
+      "min": 56,
+      "points": 53.5
+     },
+     {
+      "min": 54,
+      "points": 52.0
+     },
+     {
+      "min": 52,
+      "points": 50.5
+     },
+     {
+      "min": 51,
+      "points": 49.0
+     },
+     {
+      "min": 49,
+      "points": 46.5
+     },
+     {
+      "min": 47,
+      "points": 44.0
+     },
+     {
+      "min": 46,
+      "points": 41.0
+     },
+     {
+      "min": 44,
+      "points": 38.0
+     },
+     {
+      "min": 42,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 42,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 67,
+      "points": 20.0
+     },
+     {
+      "min": 66,
+      "points": 19.8
+     },
+     {
+      "min": 65,
+      "points": 19.6
+     },
+     {
+      "min": 64,
+      "points": 19.4
+     },
+     {
+      "min": 63,
+      "points": 19.2
+     },
+     {
+      "min": 62,
+      "points": 19.0
+     },
+     {
+      "min": 61,
+      "points": 18.8
+     },
+     {
+      "min": 60,
+      "points": 18.6
+     },
+     {
+      "min": 59,
+      "points": 18.4
+     },
+     {
+      "min": 58,
+      "points": 18.2
+     },
+     {
+      "min": 57,
+      "points": 18.0
+     },
+     {
+      "min": 56,
+      "points": 17.8
+     },
+     {
+      "min": 55,
+      "points": 17.7
+     },
+     {
+      "min": 54,
+      "points": 17.6
+     },
+     {
+      "min": 53,
+      "points": 17.4
+     },
+     {
+      "min": 52,
+      "points": 17.2
+     },
+     {
+      "min": 51,
+      "points": 17.0
+     },
+     {
+      "min": 50,
+      "points": 16.8
+     },
+     {
+      "min": 49,
+      "points": 16.6
+     },
+     {
+      "min": 48,
+      "points": 16.2
+     },
+     {
+      "min": 47,
+      "points": 16.0
+     },
+     {
+      "min": 46,
+      "points": 15.6
+     },
+     {
+      "min": 45,
+      "points": 15.4
+     },
+     {
+      "min": 44,
+      "points": 15.0
+     },
+     {
+      "min": 43,
+      "points": 14.6
+     },
+     {
+      "min": 42,
+      "points": 14.4
+     },
+     {
+      "min": 41,
+      "points": 14.0
+     },
+     {
+      "min": 40,
+      "points": 13.6
+     },
+     {
+      "min": 39,
+      "points": 13.0
+     },
+     {
+      "min": 38,
+      "points": 12.6
+     },
+     {
+      "min": 37,
+      "points": 12.0
+     },
+     {
+      "min": 36,
+      "points": 11.6
+     },
+     {
+      "min": 35,
+      "points": 11.0
+     },
+     {
+      "min": 34,
+      "points": 10.6
+     },
+     {
+      "min": 33,
+      "points": 10.0
+     },
+     {
+      "min": 32,
+      "points": 7.0
+     },
+     {
+      "min": 31,
+      "points": 4.0
+     },
+     {
+      "min": 30,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 30,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 40,
+      "points": 20.0
+     },
+     {
+      "min": 39,
+      "points": 19.6
+     },
+     {
+      "min": 38,
+      "points": 19.2
+     },
+     {
+      "min": 37,
+      "points": 18.8
+     },
+     {
+      "min": 36,
+      "points": 18.4
+     },
+     {
+      "min": 35,
+      "points": 18.0
+     },
+     {
+      "min": 34,
+      "points": 17.6
+     },
+     {
+      "min": 33,
+      "points": 17.2
+     },
+     {
+      "min": 32,
+      "points": 16.8
+     },
+     {
+      "min": 31,
+      "points": 16.4
+     },
+     {
+      "min": 30,
+      "points": 16.0
+     },
+     {
+      "min": 29,
+      "points": 15.6
+     },
+     {
+      "min": 28,
+      "points": 15.2
+     },
+     {
+      "min": 27,
+      "points": 14.8
+     },
+     {
+      "min": 26,
+      "points": 14.4
+     },
+     {
+      "min": 25,
+      "points": 14.0
+     },
+     {
+      "min": 24,
+      "points": 13.6
+     },
+     {
+      "min": 23,
+      "points": 13.2
+     },
+     {
+      "min": 22,
+      "points": 12.8
+     },
+     {
+      "min": 21,
+      "points": 12.4
+     },
+     {
+      "min": 20,
+      "points": 12.0
+     },
+     {
+      "min": 19,
+      "points": 11.6
+     },
+     {
+      "min": 18,
+      "points": 11.2
+     },
+     {
+      "min": 17,
+      "points": 10.8
+     },
+     {
+      "min": 16,
+      "points": 10.4
+     },
+     {
+      "min": 15,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 15,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 58,
+      "points": 20.0
+     },
+     {
+      "min": 57,
+      "points": 19.7
+     },
+     {
+      "min": 56,
+      "points": 19.4
+     },
+     {
+      "min": 55,
+      "points": 19.0
+     },
+     {
+      "min": 54,
+      "points": 18.8
+     },
+     {
+      "min": 53,
+      "points": 18.4
+     },
+     {
+      "min": 52,
+      "points": 18.0
+     },
+     {
+      "min": 51,
+      "points": 17.6
+     },
+     {
+      "min": 50,
+      "points": 17.4
+     },
+     {
+      "min": 49,
+      "points": 17.0
+     },
+     {
+      "min": 48,
+      "points": 16.6
+     },
+     {
+      "min": 47,
+      "points": 16.0
+     },
+     {
+      "min": 46,
+      "points": 15.0
+     },
+     {
+      "min": 45,
+      "points": 14.0
+     },
+     {
+      "min": 44,
+      "points": 13.0
+     },
+     {
+      "min": 43,
+      "points": 12.6
+     },
+     {
+      "min": 42,
+      "points": 12.0
+     },
+     {
+      "min": 41,
+      "points": 9.0
+     },
+     {
+      "min": 40,
+      "points": 6.0
+     },
+     {
+      "min": 39,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 39,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 49,
+      "points": 20.0
+     },
+     {
+      "min": 48,
+      "points": 19.6
+     },
+     {
+      "min": 47,
+      "points": 19.3
+     },
+     {
+      "min": 46,
+      "points": 18.9
+     },
+     {
+      "min": 45,
+      "points": 18.6
+     },
+     {
+      "min": 44,
+      "points": 18.2
+     },
+     {
+      "min": 43,
+      "points": 17.9
+     },
+     {
+      "min": 42,
+      "points": 17.5
+     },
+     {
+      "min": 41,
+      "points": 17.1
+     },
+     {
+      "min": 40,
+      "points": 16.8
+     },
+     {
+      "min": 39,
+      "points": 16.4
+     },
+     {
+      "min": 38,
+      "points": 16.1
+     },
+     {
+      "min": 37,
+      "points": 15.7
+     },
+     {
+      "min": 36,
+      "points": 15.4
+     },
+     {
+      "min": 35,
+      "points": 15.0
+     },
+     {
+      "min": 34,
+      "points": 14.6
+     },
+     {
+      "min": 33,
+      "points": 14.3
+     },
+     {
+      "min": 32,
+      "points": 13.9
+     },
+     {
+      "min": 31,
+      "points": 13.6
+     },
+     {
+      "min": 30,
+      "points": 13.2
+     },
+     {
+      "min": 29,
+      "points": 12.9
+     },
+     {
+      "min": 28,
+      "points": 12.5
+     },
+     {
+      "min": 27,
+      "points": 12.1
+     },
+     {
+      "min": 26,
+      "points": 11.8
+     },
+     {
+      "min": 25,
+      "points": 11.4
+     },
+     {
+      "min": 24,
+      "points": 11.1
+     },
+     {
+      "min": 23,
+      "points": 10.7
+     },
+     {
+      "min": 22,
+      "points": 10.4
+     },
+     {
+      "min": 21,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 21,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 215,
+      "points": 20.0
+     },
+     {
+      "min": 210,
+      "points": 19.7
+     },
+     {
+      "min": 205,
+      "points": 19.3
+     },
+     {
+      "min": 198,
+      "points": 18.9
+     },
+     {
+      "min": 192,
+      "points": 18.5
+     },
+     {
+      "min": 185,
+      "points": 18.0
+     },
+     {
+      "min": 165,
+      "points": 16.7
+     },
+     {
+      "min": 145,
+      "points": 15.3
+     },
+     {
+      "min": 125,
+      "points": 14.0
+     },
+     {
+      "min": 115,
+      "points": 13.3
+     },
+     {
+      "min": 85,
+      "points": 11.3
+     },
+     {
+      "min": 65,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 65,
+     "inclusive": true
+    }
+   }
+  },
+  "25-29": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 815,
+      "points": 60.0
+     },
+     {
+      "max": 834,
+      "points": 59.0
+     },
+     {
+      "max": 853,
+      "points": 58.5
+     },
+     {
+      "max": 872,
+      "points": 58.0
+     },
+     {
+      "max": 891,
+      "points": 57.5
+     },
+     {
+      "max": 910,
+      "points": 57.0
+     },
+     {
+      "max": 929,
+      "points": 56.5
+     },
+     {
+      "max": 948,
+      "points": 56.0
+     },
+     {
+      "max": 967,
+      "points": 55.5
+     },
+     {
+      "max": 986,
+      "points": 55.0
+     },
+     {
+      "max": 1005,
+      "points": 54.5
+     },
+     {
+      "max": 1024,
+      "points": 54.0
+     },
+     {
+      "max": 1043,
+      "points": 53.5
+     },
+     {
+      "max": 1062,
+      "points": 52.0
+     },
+     {
+      "max": 1081,
+      "points": 50.5
+     },
+     {
+      "max": 1100,
+      "points": 49.0
+     },
+     {
+      "max": 1119,
+      "points": 46.5
+     },
+     {
+      "max": 1138,
+      "points": 44.0
+     },
+     {
+      "max": 1157,
+      "points": 41.0
+     },
+     {
+      "max": 1176,
+      "points": 38.0
+     },
+     {
+      "max": 1195,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1195,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 85,
+      "points": 60.0
+     },
+     {
+      "min": 82,
+      "points": 59.0
+     },
+     {
+      "min": 79,
+      "points": 58.5
+     },
+     {
+      "min": 76,
+      "points": 58.0
+     },
+     {
+      "min": 74,
+      "points": 57.5
+     },
+     {
+      "min": 71,
+      "points": 57.0
+     },
+     {
+      "min": 69,
+      "points": 56.5
+     },
+     {
+      "min": 66,
+      "points": 56.0
+     },
+     {
+      "min": 64,
+      "points": 55.5
+     },
+     {
+      "min": 62,
+      "points": 55.0
+     },
+     {
+      "min": 59,
+      "points": 54.5
+     },
+     {
+      "min": 57,
+      "points": 54.0
+     },
+     {
+      "min": 55,
+      "points": 53.5
+     },
+     {
+      "min": 53,
+      "points": 52.0
+     },
+     {
+      "min": 52,
+      "points": 50.5
+     },
+     {
+      "min": 50,
+      "points": 49.0
+     },
+     {
+      "min": 48,
+      "points": 46.5
+     },
+     {
+      "min": 46,
+      "points": 44.0
+     },
+     {
+      "min": 45,
+      "points": 41.0
+     },
+     {
+      "min": 43,
+      "points": 38.0
+     },
+     {
+      "min": 42,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 42,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 62,
+      "points": 20.0
+     },
+     {
+      "min": 61,
+      "points": 19.7
+     },
+     {
+      "min": 60,
+      "points": 19.4
+     },
+     {
+      "min": 59,
+      "points": 19.0
+     },
+     {
+      "min": 58,
+      "points": 18.8
+     },
+     {
+      "min": 57,
+      "points": 18.6
+     },
+     {
+      "min": 56,
+      "points": 18.4
+     },
+     {
+      "min": 55,
+      "points": 18.2
+     },
+     {
+      "min": 54,
+      "points": 18.0
+     },
+     {
+      "min": 53,
+      "points": 17.8
+     },
+     {
+      "min": 52,
+      "points": 17.6
+     },
+     {
+      "min": 51,
+      "points": 17.5
+     },
+     {
+      "min": 50,
+      "points": 17.4
+     },
+     {
+      "min": 49,
+      "points": 17.2
+     },
+     {
+      "min": 48,
+      "points": 17.0
+     },
+     {
+      "min": 47,
+      "points": 16.8
+     },
+     {
+      "min": 46,
+      "points": 16.6
+     },
+     {
+      "min": 45,
+      "points": 16.2
+     },
+     {
+      "min": 44,
+      "points": 16.0
+     },
+     {
+      "min": 43,
+      "points": 15.6
+     },
+     {
+      "min": 42,
+      "points": 15.4
+     },
+     {
+      "min": 41,
+      "points": 15.0
+     },
+     {
+      "min": 40,
+      "points": 14.6
+     },
+     {
+      "min": 39,
+      "points": 14.4
+     },
+     {
+      "min": 38,
+      "points": 14.0
+     },
+     {
+      "min": 37,
+      "points": 13.6
+     },
+     {
+      "min": 36,
+      "points": 13.0
+     },
+     {
+      "min": 35,
+      "points": 12.6
+     },
+     {
+      "min": 34,
+      "points": 12.0
+     },
+     {
+      "min": 33,
+      "points": 11.6
+     },
+     {
+      "min": 32,
+      "points": 11.0
+     },
+     {
+      "min": 31,
+      "points": 10.6
+     },
+     {
+      "min": 30,
+      "points": 10.0
+     },
+     {
+      "min": 29,
+      "points": 7.0
+     },
+     {
+      "min": 28,
+      "points": 4.0
+     },
+     {
+      "min": 27,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 27,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 40,
+      "points": 20.0
+     },
+     {
+      "min": 39,
+      "points": 19.6
+     },
+     {
+      "min": 38,
+      "points": 19.2
+     },
+     {
+      "min": 37,
+      "points": 18.8
+     },
+     {
+      "min": 36,
+      "points": 18.4
+     },
+     {
+      "min": 35,
+      "points": 18.0
+     },
+     {
+      "min": 34,
+      "points": 17.6
+     },
+     {
+      "min": 33,
+      "points": 17.2
+     },
+     {
+      "min": 32,
+      "points": 16.8
+     },
+     {
+      "min": 31,
+      "points": 16.4
+     },
+     {
+      "min": 30,
+      "points": 16.0
+     },
+     {
+      "min": 29,
+      "points": 15.6
+     },
+     {
+      "min": 28,
+      "points": 15.2
+     },
+     {
+      "min": 27,
+      "points": 14.8
+     },
+     {
+      "min": 26,
+      "points": 14.4
+     },
+     {
+      "min": 25,
+      "points": 14.0
+     },
+     {
+      "min": 24,
+      "points": 13.6
+     },
+     {
+      "min": 23,
+      "points": 13.2
+     },
+     {
+      "min": 22,
+      "points": 12.8
+     },
+     {
+      "min": 21,
+      "points": 12.4
+     },
+     {
+      "min": 20,
+      "points": 12.0
+     },
+     {
+      "min": 19,
+      "points": 11.6
+     },
+     {
+      "min": 18,
+      "points": 11.2
+     },
+     {
+      "min": 17,
+      "points": 10.8
+     },
+     {
+      "min": 16,
+      "points": 10.4
+     },
+     {
+      "min": 15,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 15,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 56,
+      "points": 20.0
+     },
+     {
+      "min": 55,
+      "points": 19.5
+     },
+     {
+      "min": 54,
+      "points": 19.0
+     },
+     {
+      "min": 53,
+      "points": 18.8
+     },
+     {
+      "min": 52,
+      "points": 18.4
+     },
+     {
+      "min": 51,
+      "points": 18.0
+     },
+     {
+      "min": 50,
+      "points": 17.6
+     },
+     {
+      "min": 49,
+      "points": 17.4
+     },
+     {
+      "min": 48,
+      "points": 17.0
+     },
+     {
+      "min": 47,
+      "points": 16.6
+     },
+     {
+      "min": 46,
+      "points": 16.0
+     },
+     {
+      "min": 45,
+      "points": 15.0
+     },
+     {
+      "min": 44,
+      "points": 14.0
+     },
+     {
+      "min": 43,
+      "points": 13.0
+     },
+     {
+      "min": 42,
+      "points": 12.6
+     },
+     {
+      "min": 41,
+      "points": 12.0
+     },
+     {
+      "min": 40,
+      "points": 9.0
+     },
+     {
+      "min": 39,
+      "points": 6.0
+     },
+     {
+      "min": 38,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 38,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 48,
+      "points": 20.0
+     },
+     {
+      "min": 47,
+      "points": 19.6
+     },
+     {
+      "min": 46,
+      "points": 19.3
+     },
+     {
+      "min": 45,
+      "points": 18.9
+     },
+     {
+      "min": 44,
+      "points": 18.6
+     },
+     {
+      "min": 43,
+      "points": 18.2
+     },
+     {
+      "min": 42,
+      "points": 17.9
+     },
+     {
+      "min": 41,
+      "points": 17.5
+     },
+     {
+      "min": 40,
+      "points": 17.1
+     },
+     {
+      "min": 39,
+      "points": 16.8
+     },
+     {
+      "min": 38,
+      "points": 16.4
+     },
+     {
+      "min": 37,
+      "points": 16.1
+     },
+     {
+      "min": 36,
+      "points": 15.7
+     },
+     {
+      "min": 35,
+      "points": 15.4
+     },
+     {
+      "min": 34,
+      "points": 15.0
+     },
+     {
+      "min": 33,
+      "points": 14.6
+     },
+     {
+      "min": 32,
+      "points": 14.3
+     },
+     {
+      "min": 31,
+      "points": 13.9
+     },
+     {
+      "min": 30,
+      "points": 13.6
+     },
+     {
+      "min": 29,
+      "points": 13.2
+     },
+     {
+      "min": 28,
+      "points": 12.9
+     },
+     {
+      "min": 27,
+      "points": 12.5
+     },
+     {
+      "min": 26,
+      "points": 12.1
+     },
+     {
+      "min": 25,
+      "points": 11.8
+     },
+     {
+      "min": 24,
+      "points": 11.4
+     },
+     {
+      "min": 23,
+      "points": 11.1
+     },
+     {
+      "min": 22,
+      "points": 10.7
+     },
+     {
+      "min": 21,
+      "points": 10.4
+     },
+     {
+      "min": 20,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 20,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 210,
+      "points": 20.0
+     },
+     {
+      "min": 205,
+      "points": 19.7
+     },
+     {
+      "min": 200,
+      "points": 19.3
+     },
+     {
+      "min": 194,
+      "points": 18.9
+     },
+     {
+      "min": 183,
+      "points": 18.2
+     },
+     {
+      "min": 180,
+      "points": 18.0
+     },
+     {
+      "min": 160,
+      "points": 16.7
+     },
+     {
+      "min": 140,
+      "points": 15.3
+     },
+     {
+      "min": 120,
+      "points": 14.0
+     },
+     {
+      "min": 100,
+      "points": 12.7
+     },
+     {
+      "min": 80,
+      "points": 11.3
+     },
+     {
+      "min": 60,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 60,
+     "inclusive": true
+    }
+   }
+  },
+  "30-34": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 822,
+      "points": 60.0
+     },
+     {
+      "max": 843,
+      "points": 59.0
+     },
+     {
+      "max": 864,
+      "points": 58.5
+     },
+     {
+      "max": 885,
+      "points": 58.0
+     },
+     {
+      "max": 906,
+      "points": 57.5
+     },
+     {
+      "max": 928,
+      "points": 57.0
+     },
+     {
+      "max": 949,
+      "points": 56.5
+     },
+     {
+      "max": 970,
+      "points": 56.0
+     },
+     {
+      "max": 991,
+      "points": 55.5
+     },
+     {
+      "max": 1012,
+      "points": 55.0
+     },
+     {
+      "max": 1033,
+      "points": 54.5
+     },
+     {
+      "max": 1054,
+      "points": 54.0
+     },
+     {
+      "max": 1075,
+      "points": 53.5
+     },
+     {
+      "max": 1096,
+      "points": 52.0
+     },
+     {
+      "max": 1117,
+      "points": 50.5
+     },
+     {
+      "max": 1139,
+      "points": 49.0
+     },
+     {
+      "max": 1160,
+      "points": 46.5
+     },
+     {
+      "max": 1181,
+      "points": 44.0
+     },
+     {
+      "max": 1202,
+      "points": 41.0
+     },
+     {
+      "max": 1223,
+      "points": 38.0
+     },
+     {
+      "max": 1244,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1244,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 84,
+      "points": 60.0
+     },
+     {
+      "min": 81,
+      "points": 59.0
+     },
+     {
+      "min": 78,
+      "points": 58.5
+     },
+     {
+      "min": 75,
+      "points": 58.0
+     },
+     {
+      "min": 72,
+      "points": 57.5
+     },
+     {
+      "min": 69,
+      "points": 57.0
+     },
+     {
+      "min": 66,
+      "points": 56.5
+     },
+     {
+      "min": 63,
+      "points": 56.0
+     },
+     {
+      "min": 61,
+      "points": 55.5
+     },
+     {
+      "min": 59,
+      "points": 55.0
+     },
+     {
+      "min": 56,
+      "points": 54.5
+     },
+     {
+      "min": 54,
+      "points": 54.0
+     },
+     {
+      "min": 52,
+      "points": 53.5
+     },
+     {
+      "min": 50,
+      "points": 52.0
+     },
+     {
+      "min": 48,
+      "points": 50.5
+     },
+     {
+      "min": 46,
+      "points": 49.0
+     },
+     {
+      "min": 44,
+      "points": 46.5
+     },
+     {
+      "min": 43,
+      "points": 44.0
+     },
+     {
+      "min": 41,
+      "points": 41.0
+     },
+     {
+      "min": 39,
+      "points": 38.0
+     },
+     {
+      "min": 38,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 38,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 57,
+      "points": 20.0
+     },
+     {
+      "min": 56,
+      "points": 19.8
+     },
+     {
+      "min": 55,
+      "points": 19.6
+     },
+     {
+      "min": 54,
+      "points": 19.4
+     },
+     {
+      "min": 53,
+      "points": 19.2
+     },
+     {
+      "min": 52,
+      "points": 19.0
+     },
+     {
+      "min": 51,
+      "points": 18.8
+     },
+     {
+      "min": 50,
+      "points": 18.6
+     },
+     {
+      "min": 49,
+      "points": 18.5
+     },
+     {
+      "min": 48,
+      "points": 18.4
+     },
+     {
+      "min": 47,
+      "points": 18.2
+     },
+     {
+      "min": 46,
+      "points": 18.0
+     },
+     {
+      "min": 45,
+      "points": 17.8
+     },
+     {
+      "min": 44,
+      "points": 17.6
+     },
+     {
+      "min": 43,
+      "points": 17.4
+     },
+     {
+      "min": 42,
+      "points": 17.2
+     },
+     {
+      "min": 41,
+      "points": 17.0
+     },
+     {
+      "min": 40,
+      "points": 16.6
+     },
+     {
+      "min": 39,
+      "points": 16.0
+     },
+     {
+      "min": 38,
+      "points": 15.6
+     },
+     {
+      "min": 37,
+      "points": 15.4
+     },
+     {
+      "min": 36,
+      "points": 15.0
+     },
+     {
+      "min": 35,
+      "points": 14.6
+     },
+     {
+      "min": 34,
+      "points": 14.0
+     },
+     {
+      "min": 33,
+      "points": 13.6
+     },
+     {
+      "min": 32,
+      "points": 13.4
+     },
+     {
+      "min": 31,
+      "points": 13.0
+     },
+     {
+      "min": 30,
+      "points": 12.0
+     },
+     {
+      "min": 29,
+      "points": 11.0
+     },
+     {
+      "min": 28,
+      "points": 10.6
+     },
+     {
+      "min": 27,
+      "points": 10.0
+     },
+     {
+      "min": 26,
+      "points": 7.0
+     },
+     {
+      "min": 25,
+      "points": 4.0
+     },
+     {
+      "min": 24,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 24,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 40,
+      "points": 20.0
+     },
+     {
+      "min": 39,
+      "points": 19.6
+     },
+     {
+      "min": 38,
+      "points": 19.2
+     },
+     {
+      "min": 37,
+      "points": 18.8
+     },
+     {
+      "min": 36,
+      "points": 18.4
+     },
+     {
+      "min": 35,
+      "points": 18.0
+     },
+     {
+      "min": 34,
+      "points": 17.6
+     },
+     {
+      "min": 33,
+      "points": 17.2
+     },
+     {
+      "min": 32,
+      "points": 16.8
+     },
+     {
+      "min": 31,
+      "points": 16.4
+     },
+     {
+      "min": 30,
+      "points": 16.0
+     },
+     {
+      "min": 29,
+      "points": 15.6
+     },
+     {
+      "min": 28,
+      "points": 15.2
+     },
+     {
+      "min": 27,
+      "points": 14.8
+     },
+     {
+      "min": 26,
+      "points": 14.4
+     },
+     {
+      "min": 25,
+      "points": 14.0
+     },
+     {
+      "min": 24,
+      "points": 13.6
+     },
+     {
+      "min": 23,
+      "points": 13.2
+     },
+     {
+      "min": 22,
+      "points": 12.8
+     },
+     {
+      "min": 21,
+      "points": 12.4
+     },
+     {
+      "min": 20,
+      "points": 12.0
+     },
+     {
+      "min": 19,
+      "points": 11.6
+     },
+     {
+      "min": 18,
+      "points": 11.2
+     },
+     {
+      "min": 17,
+      "points": 10.8
+     },
+     {
+      "min": 16,
+      "points": 10.4
+     },
+     {
+      "min": 15,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 15,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 54,
+      "points": 20.0
+     },
+     {
+      "min": 53,
+      "points": 19.7
+     },
+     {
+      "min": 52,
+      "points": 19.4
+     },
+     {
+      "min": 51,
+      "points": 19.0
+     },
+     {
+      "min": 50,
+      "points": 18.8
+     },
+     {
+      "min": 49,
+      "points": 18.4
+     },
+     {
+      "min": 48,
+      "points": 18.0
+     },
+     {
+      "min": 47,
+      "points": 17.6
+     },
+     {
+      "min": 46,
+      "points": 17.4
+     },
+     {
+      "min": 45,
+      "points": 17.0
+     },
+     {
+      "min": 44,
+      "points": 16.6
+     },
+     {
+      "min": 43,
+      "points": 16.0
+     },
+     {
+      "min": 42,
+      "points": 15.0
+     },
+     {
+      "min": 41,
+      "points": 14.0
+     },
+     {
+      "min": 40,
+      "points": 13.0
+     },
+     {
+      "min": 39,
+      "points": 12.0
+     },
+     {
+      "min": 38,
+      "points": 9.0
+     },
+     {
+      "min": 37,
+      "points": 6.0
+     },
+     {
+      "min": 36,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 36,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 47,
+      "points": 20.0
+     },
+     {
+      "min": 46,
+      "points": 19.6
+     },
+     {
+      "min": 45,
+      "points": 19.3
+     },
+     {
+      "min": 44,
+      "points": 18.9
+     },
+     {
+      "min": 43,
+      "points": 18.6
+     },
+     {
+      "min": 42,
+      "points": 18.2
+     },
+     {
+      "min": 41,
+      "points": 17.9
+     },
+     {
+      "min": 40,
+      "points": 17.5
+     },
+     {
+      "min": 39,
+      "points": 17.1
+     },
+     {
+      "min": 38,
+      "points": 16.8
+     },
+     {
+      "min": 37,
+      "points": 16.4
+     },
+     {
+      "min": 36,
+      "points": 16.1
+     },
+     {
+      "min": 35,
+      "points": 15.7
+     },
+     {
+      "min": 34,
+      "points": 15.4
+     },
+     {
+      "min": 33,
+      "points": 15.0
+     },
+     {
+      "min": 32,
+      "points": 14.6
+     },
+     {
+      "min": 31,
+      "points": 14.3
+     },
+     {
+      "min": 30,
+      "points": 13.9
+     },
+     {
+      "min": 29,
+      "points": 13.6
+     },
+     {
+      "min": 28,
+      "points": 13.2
+     },
+     {
+      "min": 27,
+      "points": 12.9
+     },
+     {
+      "min": 26,
+      "points": 12.5
+     },
+     {
+      "min": 25,
+      "points": 12.1
+     },
+     {
+      "min": 24,
+      "points": 11.8
+     },
+     {
+      "min": 23,
+      "points": 11.4
+     },
+     {
+      "min": 22,
+      "points": 11.1
+     },
+     {
+      "min": 21,
+      "points": 10.7
+     },
+     {
+      "min": 20,
+      "points": 10.4
+     },
+     {
+      "min": 19,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 19,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 205,
+      "points": 20.0
+     },
+     {
+      "min": 200,
+      "points": 19.7
+     },
+     {
+      "min": 195,
+      "points": 19.3
+     },
+     {
+      "min": 189,
+      "points": 18.9
+     },
+     {
+      "min": 182,
+      "points": 18.5
+     },
+     {
+      "min": 175,
+      "points": 18.0
+     },
+     {
+      "min": 155,
+      "points": 16.7
+     },
+     {
+      "min": 135,
+      "points": 15.3
+     },
+     {
+      "min": 115,
+      "points": 14.0
+     },
+     {
+      "min": 95,
+      "points": 12.7
+     },
+     {
+      "min": 75,
+      "points": 11.3
+     },
+     {
+      "min": 55,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 55,
+     "inclusive": true
+    }
+   }
+  },
+  "35-39": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 836,
+      "points": 60.0
+     },
+     {
+      "max": 858,
+      "points": 59.0
+     },
+     {
+      "max": 880,
+      "points": 58.5
+     },
+     {
+      "max": 902,
+      "points": 58.0
+     },
+     {
+      "max": 924,
+      "points": 57.5
+     },
+     {
+      "max": 946,
+      "points": 57.0
+     },
+     {
+      "max": 968,
+      "points": 56.5
+     },
+     {
+      "max": 990,
+      "points": 56.0
+     },
+     {
+      "max": 1012,
+      "points": 55.5
+     },
+     {
+      "max": 1034,
+      "points": 55.0
+     },
+     {
+      "max": 1056,
+      "points": 54.5
+     },
+     {
+      "max": 1078,
+      "points": 54.0
+     },
+     {
+      "max": 1100,
+      "points": 53.5
+     },
+     {
+      "max": 1122,
+      "points": 52.0
+     },
+     {
+      "max": 1144,
+      "points": 50.5
+     },
+     {
+      "max": 1166,
+      "points": 49.0
+     },
+     {
+      "max": 1188,
+      "points": 46.5
+     },
+     {
+      "max": 1210,
+      "points": 44.0
+     },
+     {
+      "max": 1232,
+      "points": 41.0
+     },
+     {
+      "max": 1254,
+      "points": 38.0
+     },
+     {
+      "max": 1276,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1276,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 82,
+      "points": 60.0
+     },
+     {
+      "min": 79,
+      "points": 59.0
+     },
+     {
+      "min": 75,
+      "points": 58.5
+     },
+     {
+      "min": 72,
+      "points": 58.0
+     },
+     {
+      "min": 69,
+      "points": 57.5
+     },
+     {
+      "min": 66,
+      "points": 57.0
+     },
+     {
+      "min": 64,
+      "points": 56.5
+     },
+     {
+      "min": 61,
+      "points": 56.0
+     },
+     {
+      "min": 59,
+      "points": 55.5
+     },
+     {
+      "min": 56,
+      "points": 55.0
+     },
+     {
+      "min": 54,
+      "points": 54.5
+     },
+     {
+      "min": 52,
+      "points": 54.0
+     },
+     {
+      "min": 50,
+      "points": 53.5
+     },
+     {
+      "min": 48,
+      "points": 52.0
+     },
+     {
+      "min": 46,
+      "points": 50.5
+     },
+     {
+      "min": 44,
+      "points": 49.0
+     },
+     {
+      "min": 42,
+      "points": 46.5
+     },
+     {
+      "min": 40,
+      "points": 44.0
+     },
+     {
+      "min": 39,
+      "points": 41.0
+     },
+     {
+      "min": 37,
+      "points": 38.0
+     },
+     {
+      "min": 36,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 36,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 51,
+      "points": 20.0
+     },
+     {
+      "min": 50,
+      "points": 19.5
+     },
+     {
+      "min": 49,
+      "points": 19.0
+     },
+     {
+      "min": 48,
+      "points": 18.8
+     },
+     {
+      "min": 47,
+      "points": 18.6
+     },
+     {
+      "min": 46,
+      "points": 18.5
+     },
+     {
+      "min": 45,
+      "points": 18.4
+     },
+     {
+      "min": 44,
+      "points": 18.2
+     },
+     {
+      "min": 43,
+      "points": 18.0
+     },
+     {
+      "min": 42,
+      "points": 17.8
+     },
+     {
+      "min": 41,
+      "points": 17.6
+     },
+     {
+      "min": 40,
+      "points": 17.4
+     },
+     {
+      "min": 39,
+      "points": 17.2
+     },
+     {
+      "min": 38,
+      "points": 17.0
+     },
+     {
+      "min": 37,
+      "points": 16.6
+     },
+     {
+      "min": 36,
+      "points": 16.0
+     },
+     {
+      "min": 35,
+      "points": 15.6
+     },
+     {
+      "min": 34,
+      "points": 15.4
+     },
+     {
+      "min": 33,
+      "points": 15.0
+     },
+     {
+      "min": 32,
+      "points": 14.6
+     },
+     {
+      "min": 31,
+      "points": 14.0
+     },
+     {
+      "min": 30,
+      "points": 13.6
+     },
+     {
+      "min": 29,
+      "points": 13.4
+     },
+     {
+      "min": 28,
+      "points": 13.0
+     },
+     {
+      "min": 27,
+      "points": 12.0
+     },
+     {
+      "min": 26,
+      "points": 11.0
+     },
+     {
+      "min": 25,
+      "points": 10.6
+     },
+     {
+      "min": 24,
+      "points": 10.0
+     },
+     {
+      "min": 23,
+      "points": 7.0
+     },
+     {
+      "min": 22,
+      "points": 4.0
+     },
+     {
+      "min": 21,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 21,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 40,
+      "points": 20.0
+     },
+     {
+      "min": 39,
+      "points": 19.6
+     },
+     {
+      "min": 38,
+      "points": 19.2
+     },
+     {
+      "min": 37,
+      "points": 18.8
+     },
+     {
+      "min": 36,
+      "points": 18.4
+     },
+     {
+      "min": 35,
+      "points": 18.0
+     },
+     {
+      "min": 34,
+      "points": 17.6
+     },
+     {
+      "min": 33,
+      "points": 17.2
+     },
+     {
+      "min": 32,
+      "points": 16.8
+     },
+     {
+      "min": 31,
+      "points": 16.4
+     },
+     {
+      "min": 30,
+      "points": 16.0
+     },
+     {
+      "min": 29,
+      "points": 15.6
+     },
+     {
+      "min": 28,
+      "points": 15.2
+     },
+     {
+      "min": 27,
+      "points": 14.8
+     },
+     {
+      "min": 26,
+      "points": 14.4
+     },
+     {
+      "min": 25,
+      "points": 14.0
+     },
+     {
+      "min": 24,
+      "points": 13.6
+     },
+     {
+      "min": 23,
+      "points": 13.2
+     },
+     {
+      "min": 22,
+      "points": 12.8
+     },
+     {
+      "min": 21,
+      "points": 12.4
+     },
+     {
+      "min": 20,
+      "points": 12.0
+     },
+     {
+      "min": 19,
+      "points": 11.6
+     },
+     {
+      "min": 18,
+      "points": 11.2
+     },
+     {
+      "min": 17,
+      "points": 10.8
+     },
+     {
+      "min": 16,
+      "points": 10.4
+     },
+     {
+      "min": 15,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 15,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 52,
+      "points": 20.0
+     },
+     {
+      "min": 51,
+      "points": 19.7
+     },
+     {
+      "min": 50,
+      "points": 19.4
+     },
+     {
+      "min": 49,
+      "points": 19.0
+     },
+     {
+      "min": 48,
+      "points": 18.8
+     },
+     {
+      "min": 47,
+      "points": 18.4
+     },
+     {
+      "min": 46,
+      "points": 18.0
+     },
+     {
+      "min": 45,
+      "points": 17.6
+     },
+     {
+      "min": 44,
+      "points": 17.4
+     },
+     {
+      "min": 43,
+      "points": 17.0
+     },
+     {
+      "min": 42,
+      "points": 16.6
+     },
+     {
+      "min": 41,
+      "points": 16.0
+     },
+     {
+      "min": 40,
+      "points": 15.0
+     },
+     {
+      "min": 39,
+      "points": 14.0
+     },
+     {
+      "min": 38,
+      "points": 13.0
+     },
+     {
+      "min": 37,
+      "points": 12.0
+     },
+     {
+      "min": 36,
+      "points": 9.0
+     },
+     {
+      "min": 35,
+      "points": 6.0
+     },
+     {
+      "min": 34,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 34,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 46,
+      "points": 20.0
+     },
+     {
+      "min": 45,
+      "points": 19.6
+     },
+     {
+      "min": 44,
+      "points": 19.3
+     },
+     {
+      "min": 43,
+      "points": 18.9
+     },
+     {
+      "min": 42,
+      "points": 18.6
+     },
+     {
+      "min": 41,
+      "points": 18.2
+     },
+     {
+      "min": 40,
+      "points": 17.9
+     },
+     {
+      "min": 39,
+      "points": 17.5
+     },
+     {
+      "min": 38,
+      "points": 17.1
+     },
+     {
+      "min": 37,
+      "points": 16.8
+     },
+     {
+      "min": 36,
+      "points": 16.4
+     },
+     {
+      "min": 35,
+      "points": 16.1
+     },
+     {
+      "min": 34,
+      "points": 15.7
+     },
+     {
+      "min": 33,
+      "points": 15.4
+     },
+     {
+      "min": 32,
+      "points": 15.0
+     },
+     {
+      "min": 31,
+      "points": 14.6
+     },
+     {
+      "min": 30,
+      "points": 14.3
+     },
+     {
+      "min": 29,
+      "points": 13.9
+     },
+     {
+      "min": 28,
+      "points": 13.6
+     },
+     {
+      "min": 27,
+      "points": 13.2
+     },
+     {
+      "min": 26,
+      "points": 12.9
+     },
+     {
+      "min": 25,
+      "points": 12.5
+     },
+     {
+      "min": 24,
+      "points": 12.1
+     },
+     {
+      "min": 23,
+      "points": 11.8
+     },
+     {
+      "min": 22,
+      "points": 11.4
+     },
+     {
+      "min": 21,
+      "points": 11.1
+     },
+     {
+      "min": 20,
+      "points": 10.7
+     },
+     {
+      "min": 19,
+      "points": 10.4
+     },
+     {
+      "min": 18,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 18,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 200,
+      "points": 20.0
+     },
+     {
+      "min": 195,
+      "points": 19.7
+     },
+     {
+      "min": 190,
+      "points": 19.3
+     },
+     {
+      "min": 184,
+      "points": 18.9
+     },
+     {
+      "min": 177,
+      "points": 18.5
+     },
+     {
+      "min": 170,
+      "points": 18.0
+     },
+     {
+      "min": 150,
+      "points": 16.7
+     },
+     {
+      "min": 130,
+      "points": 15.3
+     },
+     {
+      "min": 110,
+      "points": 14.0
+     },
+     {
+      "min": 90,
+      "points": 12.7
+     },
+     {
+      "min": 70,
+      "points": 11.3
+     },
+     {
+      "min": 50,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 50,
+     "inclusive": true
+    }
+   }
+  },
+  "40-44": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 845,
+      "points": 60.0
+     },
+     {
+      "max": 869,
+      "points": 59.0
+     },
+     {
+      "max": 893,
+      "points": 58.5
+     },
+     {
+      "max": 917,
+      "points": 58.0
+     },
+     {
+      "max": 941,
+      "points": 57.5
+     },
+     {
+      "max": 965,
+      "points": 57.0
+     },
+     {
+      "max": 989,
+      "points": 56.5
+     },
+     {
+      "max": 1013,
+      "points": 56.0
+     },
+     {
+      "max": 1037,
+      "points": 55.5
+     },
+     {
+      "max": 1061,
+      "points": 55.0
+     },
+     {
+      "max": 1085,
+      "points": 54.5
+     },
+     {
+      "max": 1108,
+      "points": 54.0
+     },
+     {
+      "max": 1132,
+      "points": 53.5
+     },
+     {
+      "max": 1156,
+      "points": 52.0
+     },
+     {
+      "max": 1180,
+      "points": 50.5
+     },
+     {
+      "max": 1204,
+      "points": 49.0
+     },
+     {
+      "max": 1228,
+      "points": 46.5
+     },
+     {
+      "max": 1252,
+      "points": 44.0
+     },
+     {
+      "max": 1276,
+      "points": 41.0
+     },
+     {
+      "max": 1300,
+      "points": 38.0
+     },
+     {
+      "max": 1324,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1324,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 81,
+      "points": 60.0
+     },
+     {
+      "min": 77,
+      "points": 59.0
+     },
+     {
+      "min": 73,
+      "points": 58.5
+     },
+     {
+      "min": 70,
+      "points": 58.0
+     },
+     {
+      "min": 67,
+      "points": 57.5
+     },
+     {
+      "min": 64,
+      "points": 57.0
+     },
+     {
+      "min": 61,
+      "points": 56.5
+     },
+     {
+      "min": 58,
+      "points": 56.0
+     },
+     {
+      "min": 56,
+      "points": 55.5
+     },
+     {
+      "min": 53,
+      "points": 55.0
+     },
+     {
+      "min": 51,
+      "points": 54.5
+     },
+     {
+      "min": 49,
+      "points": 54.0
+     },
+     {
+      "min": 47,
+      "points": 53.5
+     },
+     {
+      "min": 45,
+      "points": 52.0
+     },
+     {
+      "min": 43,
+      "points": 50.5
+     },
+     {
+      "min": 41,
+      "points": 49.0
+     },
+     {
+      "min": 39,
+      "points": 46.5
+     },
+     {
+      "min": 37,
+      "points": 44.0
+     },
+     {
+      "min": 36,
+      "points": 41.0
+     },
+     {
+      "min": 34,
+      "points": 38.0
+     },
+     {
+      "min": 32,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 32,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 44,
+      "points": 20.0
+     },
+     {
+      "min": 43,
+      "points": 19.7
+     },
+     {
+      "min": 42,
+      "points": 19.4
+     },
+     {
+      "min": 41,
+      "points": 19.2
+     },
+     {
+      "min": 40,
+      "points": 19.0
+     },
+     {
+      "min": 39,
+      "points": 18.8
+     },
+     {
+      "min": 38,
+      "points": 18.4
+     },
+     {
+      "min": 37,
+      "points": 18.2
+     },
+     {
+      "min": 36,
+      "points": 18.0
+     },
+     {
+      "min": 35,
+      "points": 17.6
+     },
+     {
+      "min": 34,
+      "points": 17.0
+     },
+     {
+      "min": 33,
+      "points": 16.8
+     },
+     {
+      "min": 32,
+      "points": 16.6
+     },
+     {
+      "min": 31,
+      "points": 16.2
+     },
+     {
+      "min": 30,
+      "points": 16.0
+     },
+     {
+      "min": 29,
+      "points": 15.0
+     },
+     {
+      "min": 28,
+      "points": 14.6
+     },
+     {
+      "min": 27,
+      "points": 14.4
+     },
+     {
+      "min": 26,
+      "points": 14.0
+     },
+     {
+      "min": 25,
+      "points": 13.0
+     },
+     {
+      "min": 24,
+      "points": 12.0
+     },
+     {
+      "min": 23,
+      "points": 11.6
+     },
+     {
+      "min": 22,
+      "points": 11.0
+     },
+     {
+      "min": 21,
+      "points": 10.0
+     },
+     {
+      "min": 20,
+      "points": 7.0
+     },
+     {
+      "min": 19,
+      "points": 4.0
+     },
+     {
+      "min": 18,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 18,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 38,
+      "points": 20.0
+     },
+     {
+      "min": 37,
+      "points": 19.6
+     },
+     {
+      "min": 36,
+      "points": 19.2
+     },
+     {
+      "min": 35,
+      "points": 18.8
+     },
+     {
+      "min": 34,
+      "points": 18.4
+     },
+     {
+      "min": 33,
+      "points": 18.0
+     },
+     {
+      "min": 32,
+      "points": 17.6
+     },
+     {
+      "min": 31,
+      "points": 17.2
+     },
+     {
+      "min": 30,
+      "points": 16.8
+     },
+     {
+      "min": 29,
+      "points": 16.4
+     },
+     {
+      "min": 28,
+      "points": 16.0
+     },
+     {
+      "min": 27,
+      "points": 15.6
+     },
+     {
+      "min": 26,
+      "points": 15.2
+     },
+     {
+      "min": 25,
+      "points": 14.8
+     },
+     {
+      "min": 24,
+      "points": 14.4
+     },
+     {
+      "min": 23,
+      "points": 14.0
+     },
+     {
+      "min": 22,
+      "points": 13.6
+     },
+     {
+      "min": 21,
+      "points": 13.2
+     },
+     {
+      "min": 20,
+      "points": 12.8
+     },
+     {
+      "min": 19,
+      "points": 12.4
+     },
+     {
+      "min": 18,
+      "points": 12.0
+     },
+     {
+      "min": 17,
+      "points": 11.6
+     },
+     {
+      "min": 16,
+      "points": 11.2
+     },
+     {
+      "min": 15,
+      "points": 10.8
+     },
+     {
+      "min": 14,
+      "points": 10.4
+     },
+     {
+      "min": 13,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 13,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 50,
+      "points": 20.0
+     },
+     {
+      "min": 49,
+      "points": 19.7
+     },
+     {
+      "min": 48,
+      "points": 19.4
+     },
+     {
+      "min": 47,
+      "points": 19.0
+     },
+     {
+      "min": 46,
+      "points": 18.8
+     },
+     {
+      "min": 45,
+      "points": 18.4
+     },
+     {
+      "min": 44,
+      "points": 18.2
+     },
+     {
+      "min": 43,
+      "points": 18.0
+     },
+     {
+      "min": 42,
+      "points": 17.6
+     },
+     {
+      "min": 41,
+      "points": 17.4
+     },
+     {
+      "min": 40,
+      "points": 17.0
+     },
+     {
+      "min": 39,
+      "points": 16.0
+     },
+     {
+      "min": 38,
+      "points": 15.6
+     },
+     {
+      "min": 37,
+      "points": 15.0
+     },
+     {
+      "min": 36,
+      "points": 14.0
+     },
+     {
+      "min": 35,
+      "points": 13.0
+     },
+     {
+      "min": 34,
+      "points": 12.0
+     },
+     {
+      "min": 33,
+      "points": 9.0
+     },
+     {
+      "min": 32,
+      "points": 6.0
+     },
+     {
+      "min": 31,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 31,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 44,
+      "points": 20.0
+     },
+     {
+      "min": 43,
+      "points": 19.6
+     },
+     {
+      "min": 42,
+      "points": 19.3
+     },
+     {
+      "min": 41,
+      "points": 18.9
+     },
+     {
+      "min": 40,
+      "points": 18.6
+     },
+     {
+      "min": 39,
+      "points": 18.2
+     },
+     {
+      "min": 38,
+      "points": 17.9
+     },
+     {
+      "min": 37,
+      "points": 17.5
+     },
+     {
+      "min": 36,
+      "points": 17.1
+     },
+     {
+      "min": 35,
+      "points": 16.8
+     },
+     {
+      "min": 34,
+      "points": 16.4
+     },
+     {
+      "min": 33,
+      "points": 16.1
+     },
+     {
+      "min": 32,
+      "points": 15.7
+     },
+     {
+      "min": 31,
+      "points": 15.4
+     },
+     {
+      "min": 30,
+      "points": 15.0
+     },
+     {
+      "min": 29,
+      "points": 14.6
+     },
+     {
+      "min": 28,
+      "points": 14.3
+     },
+     {
+      "min": 27,
+      "points": 13.9
+     },
+     {
+      "min": 26,
+      "points": 13.6
+     },
+     {
+      "min": 25,
+      "points": 13.2
+     },
+     {
+      "min": 24,
+      "points": 12.9
+     },
+     {
+      "min": 23,
+      "points": 12.5
+     },
+     {
+      "min": 22,
+      "points": 12.1
+     },
+     {
+      "min": 21,
+      "points": 11.8
+     },
+     {
+      "min": 20,
+      "points": 11.4
+     },
+     {
+      "min": 19,
+      "points": 11.1
+     },
+     {
+      "min": 18,
+      "points": 10.7
+     },
+     {
+      "min": 17,
+      "points": 10.4
+     },
+     {
+      "min": 16,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 16,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 195,
+      "points": 20.0
+     },
+     {
+      "min": 190,
+      "points": 19.7
+     },
+     {
+      "min": 185,
+      "points": 19.3
+     },
+     {
+      "min": 179,
+      "points": 18.9
+     },
+     {
+      "min": 172,
+      "points": 18.5
+     },
+     {
+      "min": 165,
+      "points": 18.0
+     },
+     {
+      "min": 145,
+      "points": 16.7
+     },
+     {
+      "min": 130,
+      "points": 15.3
+     },
+     {
+      "min": 115,
+      "points": 15.3
+     },
+     {
+      "min": 105,
+      "points": 14.0
+     },
+     {
+      "min": 85,
+      "points": 12.7
+     },
+     {
+      "min": 65,
+      "points": 11.3
+     },
+     {
+      "min": 45,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 45,
+     "inclusive": true
+    }
+   }
+  },
+  "45-49": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 870,
+      "points": 60.0
+     },
+     {
+      "max": 894,
+      "points": 59.0
+     },
+     {
+      "max": 918,
+      "points": 58.5
+     },
+     {
+      "max": 942,
+      "points": 58.0
+     },
+     {
+      "max": 965,
+      "points": 57.5
+     },
+     {
+      "max": 989,
+      "points": 57.0
+     },
+     {
+      "max": 1013,
+      "points": 56.5
+     },
+     {
+      "max": 1037,
+      "points": 56.0
+     },
+     {
+      "max": 1061,
+      "points": 55.5
+     },
+     {
+      "max": 1085,
+      "points": 55.0
+     },
+     {
+      "max": 1109,
+      "points": 54.5
+     },
+     {
+      "max": 1132,
+      "points": 54.0
+     },
+     {
+      "max": 1156,
+      "points": 53.5
+     },
+     {
+      "max": 1180,
+      "points": 52.0
+     },
+     {
+      "max": 1204,
+      "points": 50.5
+     },
+     {
+      "max": 1228,
+      "points": 49.0
+     },
+     {
+      "max": 1252,
+      "points": 46.5
+     },
+     {
+      "max": 1275,
+      "points": 44.0
+     },
+     {
+      "max": 1299,
+      "points": 41.0
+     },
+     {
+      "max": 1323,
+      "points": 38.0
+     },
+     {
+      "max": 1347,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1347,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 77,
+      "points": 60.0
+     },
+     {
+      "min": 73,
+      "points": 59.0
+     },
+     {
+      "min": 70,
+      "points": 58.5
+     },
+     {
+      "min": 67,
+      "points": 58.0
+     },
+     {
+      "min": 64,
+      "points": 57.5
+     },
+     {
+      "min": 61,
+      "points": 57.0
+     },
+     {
+      "min": 58,
+      "points": 56.5
+     },
+     {
+      "min": 56,
+      "points": 56.0
+     },
+     {
+      "min": 53,
+      "points": 55.5
+     },
+     {
+      "min": 51,
+      "points": 55.0
+     },
+     {
+      "min": 49,
+      "points": 54.5
+     },
+     {
+      "min": 47,
+      "points": 54.0
+     },
+     {
+      "min": 45,
+      "points": 53.5
+     },
+     {
+      "min": 43,
+      "points": 52.0
+     },
+     {
+      "min": 41,
+      "points": 50.5
+     },
+     {
+      "min": 39,
+      "points": 49.0
+     },
+     {
+      "min": 37,
+      "points": 46.5
+     },
+     {
+      "min": 36,
+      "points": 44.0
+     },
+     {
+      "min": 34,
+      "points": 41.0
+     },
+     {
+      "min": 32,
+      "points": 38.0
+     },
+     {
+      "min": 31,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 31,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 44,
+      "points": 20.0
+     },
+     {
+      "min": 43,
+      "points": 19.8
+     },
+     {
+      "min": 42,
+      "points": 19.6
+     },
+     {
+      "min": 41,
+      "points": 19.4
+     },
+     {
+      "min": 40,
+      "points": 19.2
+     },
+     {
+      "min": 39,
+      "points": 19.0
+     },
+     {
+      "min": 38,
+      "points": 18.8
+     },
+     {
+      "min": 37,
+      "points": 18.4
+     },
+     {
+      "min": 36,
+      "points": 18.2
+     },
+     {
+      "min": 35,
+      "points": 18.0
+     },
+     {
+      "min": 34,
+      "points": 17.6
+     },
+     {
+      "min": 33,
+      "points": 17.0
+     },
+     {
+      "min": 32,
+      "points": 16.8
+     },
+     {
+      "min": 31,
+      "points": 16.6
+     },
+     {
+      "min": 30,
+      "points": 16.2
+     },
+     {
+      "min": 29,
+      "points": 16.0
+     },
+     {
+      "min": 28,
+      "points": 15.0
+     },
+     {
+      "min": 27,
+      "points": 14.6
+     },
+     {
+      "min": 26,
+      "points": 14.4
+     },
+     {
+      "min": 25,
+      "points": 14.0
+     },
+     {
+      "min": 24,
+      "points": 13.0
+     },
+     {
+      "min": 23,
+      "points": 12.6
+     },
+     {
+      "min": 22,
+      "points": 12.0
+     },
+     {
+      "min": 21,
+      "points": 11.6
+     },
+     {
+      "min": 20,
+      "points": 11.0
+     },
+     {
+      "min": 19,
+      "points": 10.6
+     },
+     {
+      "min": 18,
+      "points": 10.0
+     },
+     {
+      "min": 17,
+      "points": 7.0
+     },
+     {
+      "min": 16,
+      "points": 4.0
+     },
+     {
+      "min": 15,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 15,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 38,
+      "points": 20.0
+     },
+     {
+      "min": 37,
+      "points": 19.6
+     },
+     {
+      "min": 36,
+      "points": 19.2
+     },
+     {
+      "min": 35,
+      "points": 18.8
+     },
+     {
+      "min": 34,
+      "points": 18.4
+     },
+     {
+      "min": 33,
+      "points": 18.0
+     },
+     {
+      "min": 32,
+      "points": 17.6
+     },
+     {
+      "min": 31,
+      "points": 17.2
+     },
+     {
+      "min": 30,
+      "points": 16.8
+     },
+     {
+      "min": 29,
+      "points": 16.4
+     },
+     {
+      "min": 28,
+      "points": 16.0
+     },
+     {
+      "min": 27,
+      "points": 15.6
+     },
+     {
+      "min": 26,
+      "points": 15.2
+     },
+     {
+      "min": 25,
+      "points": 14.8
+     },
+     {
+      "min": 24,
+      "points": 14.4
+     },
+     {
+      "min": 23,
+      "points": 14.0
+     },
+     {
+      "min": 22,
+      "points": 13.6
+     },
+     {
+      "min": 21,
+      "points": 13.2
+     },
+     {
+      "min": 20,
+      "points": 12.8
+     },
+     {
+      "min": 19,
+      "points": 12.4
+     },
+     {
+      "min": 18,
+      "points": 12.0
+     },
+     {
+      "min": 17,
+      "points": 11.6
+     },
+     {
+      "min": 16,
+      "points": 11.2
+     },
+     {
+      "min": 15,
+      "points": 10.8
+     },
+     {
+      "min": 14,
+      "points": 10.4
+     },
+     {
+      "min": 13,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 13,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 48,
+      "points": 20.0
+     },
+     {
+      "min": 47,
+      "points": 19.7
+     },
+     {
+      "min": 46,
+      "points": 19.4
+     },
+     {
+      "min": 45,
+      "points": 19.2
+     },
+     {
+      "min": 44,
+      "points": 19.0
+     },
+     {
+      "min": 43,
+      "points": 18.8
+     },
+     {
+      "min": 42,
+      "points": 18.4
+     },
+     {
+      "min": 41,
+      "points": 18.0
+     },
+     {
+      "min": 40,
+      "points": 17.6
+     },
+     {
+      "min": 39,
+      "points": 17.4
+     },
+     {
+      "min": 38,
+      "points": 17.0
+     },
+     {
+      "min": 37,
+      "points": 16.6
+     },
+     {
+      "min": 36,
+      "points": 16.0
+     },
+     {
+      "min": 35,
+      "points": 15.6
+     },
+     {
+      "min": 34,
+      "points": 15.0
+     },
+     {
+      "min": 33,
+      "points": 14.0
+     },
+     {
+      "min": 32,
+      "points": 13.0
+     },
+     {
+      "min": 31,
+      "points": 12.0
+     },
+     {
+      "min": 30,
+      "points": 9.0
+     },
+     {
+      "min": 29,
+      "points": 6.0
+     },
+     {
+      "min": 28,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 28,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 43,
+      "points": 20.0
+     },
+     {
+      "min": 42,
+      "points": 19.7
+     },
+     {
+      "min": 41,
+      "points": 19.4
+     },
+     {
+      "min": 40,
+      "points": 19.1
+     },
+     {
+      "min": 39,
+      "points": 18.8
+     },
+     {
+      "min": 38,
+      "points": 18.4
+     },
+     {
+      "min": 37,
+      "points": 18.1
+     },
+     {
+      "min": 36,
+      "points": 17.8
+     },
+     {
+      "min": 35,
+      "points": 17.5
+     },
+     {
+      "min": 34,
+      "points": 17.2
+     },
+     {
+      "min": 33,
+      "points": 16.9
+     },
+     {
+      "min": 32,
+      "points": 16.6
+     },
+     {
+      "min": 31,
+      "points": 16.3
+     },
+     {
+      "min": 30,
+      "points": 15.9
+     },
+     {
+      "min": 29,
+      "points": 15.6
+     },
+     {
+      "min": 28,
+      "points": 15.3
+     },
+     {
+      "min": 27,
+      "points": 15.0
+     },
+     {
+      "min": 26,
+      "points": 14.7
+     },
+     {
+      "min": 25,
+      "points": 14.4
+     },
+     {
+      "min": 24,
+      "points": 14.1
+     },
+     {
+      "min": 23,
+      "points": 13.8
+     },
+     {
+      "min": 22,
+      "points": 13.4
+     },
+     {
+      "min": 21,
+      "points": 13.1
+     },
+     {
+      "min": 20,
+      "points": 12.8
+     },
+     {
+      "min": 19,
+      "points": 12.5
+     },
+     {
+      "min": 18,
+      "points": 12.2
+     },
+     {
+      "min": 17,
+      "points": 11.9
+     },
+     {
+      "min": 16,
+      "points": 11.6
+     },
+     {
+      "min": 15,
+      "points": 11.3
+     },
+     {
+      "min": 14,
+      "points": 10.9
+     },
+     {
+      "min": 13,
+      "points": 10.6
+     },
+     {
+      "min": 12,
+      "points": 10.3
+     },
+     {
+      "min": 11,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 11,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 190,
+      "points": 20.0
+     },
+     {
+      "min": 185,
+      "points": 19.7
+     },
+     {
+      "min": 180,
+      "points": 19.3
+     },
+     {
+      "min": 174,
+      "points": 18.9
+     },
+     {
+      "min": 167,
+      "points": 18.5
+     },
+     {
+      "min": 160,
+      "points": 18.0
+     },
+     {
+      "min": 140,
+      "points": 16.7
+     },
+     {
+      "min": 120,
+      "points": 15.3
+     },
+     {
+      "min": 100,
+      "points": 14.0
+     },
+     {
+      "min": 80,
+      "points": 12.7
+     },
+     {
+      "min": 60,
+      "points": 11.3
+     },
+     {
+      "min": 40,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 40,
+     "inclusive": true
+    }
+   }
+  },
+  "50-54": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 909,
+      "points": 60.0
+     },
+     {
+      "max": 932,
+      "points": 59.0
+     },
+     {
+      "max": 955,
+      "points": 58.5
+     },
+     {
+      "max": 978,
+      "points": 58.0
+     },
+     {
+      "max": 1001,
+      "points": 57.5
+     },
+     {
+      "max": 1024,
+      "points": 57.0
+     },
+     {
+      "max": 1047,
+      "points": 56.5
+     },
+     {
+      "max": 1070,
+      "points": 56.0
+     },
+     {
+      "max": 1093,
+      "points": 55.5
+     },
+     {
+      "max": 1116,
+      "points": 55.0
+     },
+     {
+      "max": 1140,
+      "points": 54.5
+     },
+     {
+      "max": 1163,
+      "points": 54.0
+     },
+     {
+      "max": 1186,
+      "points": 53.5
+     },
+     {
+      "max": 1209,
+      "points": 52.0
+     },
+     {
+      "max": 1232,
+      "points": 50.5
+     },
+     {
+      "max": 1255,
+      "points": 49.0
+     },
+     {
+      "max": 1278,
+      "points": 46.5
+     },
+     {
+      "max": 1301,
+      "points": 44.0
+     },
+     {
+      "max": 1324,
+      "points": 41.0
+     },
+     {
+      "max": 1347,
+      "points": 38.0
+     },
+     {
+      "max": 1370,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1370,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 71,
+      "points": 60.0
+     },
+     {
+      "min": 68,
+      "points": 59.0
+     },
+     {
+      "min": 65,
+      "points": 58.5
+     },
+     {
+      "min": 62,
+      "points": 58.0
+     },
+     {
+      "min": 60,
+      "points": 57.5
+     },
+     {
+      "min": 57,
+      "points": 57.0
+     },
+     {
+      "min": 55,
+      "points": 56.5
+     },
+     {
+      "min": 53,
+      "points": 56.0
+     },
+     {
+      "min": 50,
+      "points": 55.5
+     },
+     {
+      "min": 48,
+      "points": 55.0
+     },
+     {
+      "min": 46,
+      "points": 54.5
+     },
+     {
+      "min": 44,
+      "points": 54.0
+     },
+     {
+      "min": 42,
+      "points": 53.5
+     },
+     {
+      "min": 40,
+      "points": 52.0
+     },
+     {
+      "min": 39,
+      "points": 50.5
+     },
+     {
+      "min": 37,
+      "points": 49.0
+     },
+     {
+      "min": 35,
+      "points": 46.5
+     },
+     {
+      "min": 34,
+      "points": 44.0
+     },
+     {
+      "min": 32,
+      "points": 41.0
+     },
+     {
+      "min": 31,
+      "points": 38.0
+     },
+     {
+      "min": 30,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 30,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 36,
+      "points": 20.0
+     },
+     {
+      "min": 35,
+      "points": 19.7
+     },
+     {
+      "min": 34,
+      "points": 19.4
+     },
+     {
+      "min": 33,
+      "points": 19.0
+     },
+     {
+      "min": 32,
+      "points": 18.8
+     },
+     {
+      "min": 31,
+      "points": 18.4
+     },
+     {
+      "min": 30,
+      "points": 18.2
+     },
+     {
+      "min": 29,
+      "points": 18.0
+     },
+     {
+      "min": 28,
+      "points": 17.6
+     },
+     {
+      "min": 27,
+      "points": 17.4
+     },
+     {
+      "min": 26,
+      "points": 17.0
+     },
+     {
+      "min": 25,
+      "points": 16.6
+     },
+     {
+      "min": 24,
+      "points": 16.0
+     },
+     {
+      "min": 23,
+      "points": 15.0
+     },
+     {
+      "min": 22,
+      "points": 14.0
+     },
+     {
+      "min": 21,
+      "points": 13.0
+     },
+     {
+      "min": 20,
+      "points": 12.6
+     },
+     {
+      "min": 19,
+      "points": 12.0
+     },
+     {
+      "min": 18,
+      "points": 11.6
+     },
+     {
+      "min": 17,
+      "points": 11.0
+     },
+     {
+      "min": 16,
+      "points": 10.6
+     },
+     {
+      "min": 15,
+      "points": 10.0
+     },
+     {
+      "min": 14,
+      "points": 7.0
+     },
+     {
+      "min": 13,
+      "points": 4.0
+     },
+     {
+      "min": 12,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 12,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 35,
+      "points": 20.0
+     },
+     {
+      "min": 34,
+      "points": 19.6
+     },
+     {
+      "min": 33,
+      "points": 19.2
+     },
+     {
+      "min": 32,
+      "points": 18.8
+     },
+     {
+      "min": 31,
+      "points": 18.3
+     },
+     {
+      "min": 30,
+      "points": 17.9
+     },
+     {
+      "min": 29,
+      "points": 17.5
+     },
+     {
+      "min": 28,
+      "points": 17.1
+     },
+     {
+      "min": 27,
+      "points": 16.7
+     },
+     {
+      "min": 26,
+      "points": 16.3
+     },
+     {
+      "min": 25,
+      "points": 15.8
+     },
+     {
+      "min": 24,
+      "points": 15.4
+     },
+     {
+      "min": 23,
+      "points": 15.0
+     },
+     {
+      "min": 22,
+      "points": 14.6
+     },
+     {
+      "min": 21,
+      "points": 14.2
+     },
+     {
+      "min": 20,
+      "points": 13.8
+     },
+     {
+      "min": 19,
+      "points": 13.3
+     },
+     {
+      "min": 18,
+      "points": 12.9
+     },
+     {
+      "min": 17,
+      "points": 12.5
+     },
+     {
+      "min": 16,
+      "points": 12.1
+     },
+     {
+      "min": 15,
+      "points": 11.7
+     },
+     {
+      "min": 14,
+      "points": 11.3
+     },
+     {
+      "min": 13,
+      "points": 10.8
+     },
+     {
+      "min": 12,
+      "points": 10.4
+     },
+     {
+      "min": 11,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 11,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 46,
+      "points": 20.0
+     },
+     {
+      "min": 45,
+      "points": 19.7
+     },
+     {
+      "min": 44,
+      "points": 19.4
+     },
+     {
+      "min": 43,
+      "points": 19.0
+     },
+     {
+      "min": 42,
+      "points": 18.8
+     },
+     {
+      "min": 41,
+      "points": 18.4
+     },
+     {
+      "min": 40,
+      "points": 18.2
+     },
+     {
+      "min": 39,
+      "points": 18.0
+     },
+     {
+      "min": 38,
+      "points": 17.6
+     },
+     {
+      "min": 37,
+      "points": 17.4
+     },
+     {
+      "min": 36,
+      "points": 17.0
+     },
+     {
+      "min": 35,
+      "points": 16.0
+     },
+     {
+      "min": 34,
+      "points": 15.6
+     },
+     {
+      "min": 33,
+      "points": 15.0
+     },
+     {
+      "min": 32,
+      "points": 14.6
+     },
+     {
+      "min": 31,
+      "points": 14.0
+     },
+     {
+      "min": 30,
+      "points": 13.0
+     },
+     {
+      "min": 29,
+      "points": 12.6
+     },
+     {
+      "min": 28,
+      "points": 12.0
+     },
+     {
+      "min": 27,
+      "points": 9.0
+     },
+     {
+      "min": 26,
+      "points": 6.0
+     },
+     {
+      "min": 25,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 25,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 42,
+      "points": 20.0
+     },
+     {
+      "min": 41,
+      "points": 19.7
+     },
+     {
+      "min": 40,
+      "points": 19.4
+     },
+     {
+      "min": 39,
+      "points": 19.1
+     },
+     {
+      "min": 38,
+      "points": 18.8
+     },
+     {
+      "min": 37,
+      "points": 18.5
+     },
+     {
+      "min": 36,
+      "points": 18.2
+     },
+     {
+      "min": 35,
+      "points": 17.9
+     },
+     {
+      "min": 34,
+      "points": 17.6
+     },
+     {
+      "min": 33,
+      "points": 17.3
+     },
+     {
+      "min": 32,
+      "points": 17.0
+     },
+     {
+      "min": 31,
+      "points": 16.7
+     },
+     {
+      "min": 30,
+      "points": 16.4
+     },
+     {
+      "min": 29,
+      "points": 16.1
+     },
+     {
+      "min": 28,
+      "points": 15.8
+     },
+     {
+      "min": 27,
+      "points": 15.5
+     },
+     {
+      "min": 26,
+      "points": 15.2
+     },
+     {
+      "min": 25,
+      "points": 14.8
+     },
+     {
+      "min": 24,
+      "points": 14.5
+     },
+     {
+      "min": 23,
+      "points": 14.2
+     },
+     {
+      "min": 22,
+      "points": 13.9
+     },
+     {
+      "min": 21,
+      "points": 13.6
+     },
+     {
+      "min": 20,
+      "points": 13.3
+     },
+     {
+      "min": 19,
+      "points": 13.0
+     },
+     {
+      "min": 18,
+      "points": 12.7
+     },
+     {
+      "min": 17,
+      "points": 12.4
+     },
+     {
+      "min": 16,
+      "points": 12.1
+     },
+     {
+      "min": 15,
+      "points": 11.8
+     },
+     {
+      "min": 14,
+      "points": 11.5
+     },
+     {
+      "min": 13,
+      "points": 11.2
+     },
+     {
+      "min": 12,
+      "points": 10.9
+     },
+     {
+      "min": 11,
+      "points": 10.6
+     },
+     {
+      "min": 10,
+      "points": 10.3
+     },
+     {
+      "min": 9,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 9,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 185,
+      "points": 20.0
+     },
+     {
+      "min": 180,
+      "points": 19.7
+     },
+     {
+      "min": 175,
+      "points": 19.3
+     },
+     {
+      "min": 169,
+      "points": 18.9
+     },
+     {
+      "min": 162,
+      "points": 18.5
+     },
+     {
+      "min": 155,
+      "points": 18.0
+     },
+     {
+      "min": 135,
+      "points": 16.7
+     },
+     {
+      "min": 115,
+      "points": 15.3
+     },
+     {
+      "min": 95,
+      "points": 14.0
+     },
+     {
+      "min": 75,
+      "points": 12.7
+     },
+     {
+      "min": 55,
+      "points": 11.3
+     },
+     {
+      "min": 35,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 35,
+     "inclusive": true
+    }
+   }
+  },
+  "55-59": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 928,
+      "points": 60.0
+     },
+     {
+      "max": 952,
+      "points": 59.0
+     },
+     {
+      "max": 977,
+      "points": 58.5
+     },
+     {
+      "max": 1001,
+      "points": 58.0
+     },
+     {
+      "max": 1026,
+      "points": 57.5
+     },
+     {
+      "max": 1050,
+      "points": 57.0
+     },
+     {
+      "max": 1074,
+      "points": 56.5
+     },
+     {
+      "max": 1099,
+      "points": 56.0
+     },
+     {
+      "max": 1123,
+      "points": 55.5
+     },
+     {
+      "max": 1148,
+      "points": 55.0
+     },
+     {
+      "max": 1172,
+      "points": 54.5
+     },
+     {
+      "max": 1196,
+      "points": 54.0
+     },
+     {
+      "max": 1221,
+      "points": 53.5
+     },
+     {
+      "max": 1245,
+      "points": 52.0
+     },
+     {
+      "max": 1270,
+      "points": 50.5
+     },
+     {
+      "max": 1294,
+      "points": 49.0
+     },
+     {
+      "max": 1318,
+      "points": 46.5
+     },
+     {
+      "max": 1343,
+      "points": 44.0
+     },
+     {
+      "max": 1367,
+      "points": 41.0
+     },
+     {
+      "max": 1392,
+      "points": 38.0
+     },
+     {
+      "max": 1416,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1416,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 69,
+      "points": 60.0
+     },
+     {
+      "min": 66,
+      "points": 59.0
+     },
+     {
+      "min": 63,
+      "points": 58.5
+     },
+     {
+      "min": 60,
+      "points": 58.0
+     },
+     {
+      "min": 57,
+      "points": 57.5
+     },
+     {
+      "min": 55,
+      "points": 57.0
+     },
+     {
+      "min": 52,
+      "points": 56.5
+     },
+     {
+      "min": 50,
+      "points": 56.0
+     },
+     {
+      "min": 48,
+      "points": 55.5
+     },
+     {
+      "min": 45,
+      "points": 55.0
+     },
+     {
+      "min": 43,
+      "points": 54.5
+     },
+     {
+      "min": 41,
+      "points": 54.0
+     },
+     {
+      "min": 40,
+      "points": 53.5
+     },
+     {
+      "min": 38,
+      "points": 52.0
+     },
+     {
+      "min": 36,
+      "points": 50.5
+     },
+     {
+      "min": 34,
+      "points": 49.0
+     },
+     {
+      "min": 33,
+      "points": 46.5
+     },
+     {
+      "min": 31,
+      "points": 44.0
+     },
+     {
+      "min": 30,
+      "points": 41.0
+     },
+     {
+      "min": 28,
+      "points": 38.0
+     },
+     {
+      "min": 27,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 27,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 33,
+      "points": 20.0
+     },
+     {
+      "min": 32,
+      "points": 19.8
+     },
+     {
+      "min": 31,
+      "points": 19.4
+     },
+     {
+      "min": 30,
+      "points": 19.0
+     },
+     {
+      "min": 29,
+      "points": 18.4
+     },
+     {
+      "min": 28,
+      "points": 18.0
+     },
+     {
+      "min": 27,
+      "points": 17.8
+     },
+     {
+      "min": 26,
+      "points": 17.4
+     },
+     {
+      "min": 25,
+      "points": 17.0
+     },
+     {
+      "min": 24,
+      "points": 16.8
+     },
+     {
+      "min": 23,
+      "points": 15.8
+     },
+     {
+      "min": 22,
+      "points": 14.8
+     },
+     {
+      "min": 21,
+      "points": 14.0
+     },
+     {
+      "min": 20,
+      "points": 13.0
+     },
+     {
+      "min": 19,
+      "points": 12.4
+     },
+     {
+      "min": 18,
+      "points": 11.8
+     },
+     {
+      "min": 17,
+      "points": 11.4
+     },
+     {
+      "min": 16,
+      "points": 10.8
+     },
+     {
+      "min": 15,
+      "points": 10.0
+     },
+     {
+      "min": 14,
+      "points": 7.0
+     },
+     {
+      "min": 13,
+      "points": 4.0
+     },
+     {
+      "min": 12,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 12,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 33,
+      "points": 20.0
+     },
+     {
+      "min": 32,
+      "points": 19.6
+     },
+     {
+      "min": 31,
+      "points": 19.1
+     },
+     {
+      "min": 30,
+      "points": 18.7
+     },
+     {
+      "min": 29,
+      "points": 18.3
+     },
+     {
+      "min": 28,
+      "points": 17.8
+     },
+     {
+      "min": 27,
+      "points": 17.4
+     },
+     {
+      "min": 26,
+      "points": 17.0
+     },
+     {
+      "min": 25,
+      "points": 16.5
+     },
+     {
+      "min": 24,
+      "points": 16.1
+     },
+     {
+      "min": 23,
+      "points": 15.7
+     },
+     {
+      "min": 22,
+      "points": 15.2
+     },
+     {
+      "min": 21,
+      "points": 14.8
+     },
+     {
+      "min": 20,
+      "points": 14.3
+     },
+     {
+      "min": 19,
+      "points": 13.9
+     },
+     {
+      "min": 18,
+      "points": 13.5
+     },
+     {
+      "min": 17,
+      "points": 13.0
+     },
+     {
+      "min": 16,
+      "points": 12.6
+     },
+     {
+      "min": 15,
+      "points": 12.2
+     },
+     {
+      "min": 14,
+      "points": 11.7
+     },
+     {
+      "min": 13,
+      "points": 11.3
+     },
+     {
+      "min": 12,
+      "points": 10.9
+     },
+     {
+      "min": 11,
+      "points": 10.4
+     },
+     {
+      "min": 10,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 10,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 44,
+      "points": 20.0
+     },
+     {
+      "min": 43,
+      "points": 19.7
+     },
+     {
+      "min": 42,
+      "points": 19.4
+     },
+     {
+      "min": 41,
+      "points": 19.0
+     },
+     {
+      "min": 40,
+      "points": 18.8
+     },
+     {
+      "min": 39,
+      "points": 18.4
+     },
+     {
+      "min": 38,
+      "points": 18.2
+     },
+     {
+      "min": 37,
+      "points": 18.0
+     },
+     {
+      "min": 36,
+      "points": 17.6
+     },
+     {
+      "min": 35,
+      "points": 17.4
+     },
+     {
+      "min": 34,
+      "points": 17.0
+     },
+     {
+      "min": 33,
+      "points": 16.0
+     },
+     {
+      "min": 32,
+      "points": 15.6
+     },
+     {
+      "min": 31,
+      "points": 15.0
+     },
+     {
+      "min": 30,
+      "points": 14.6
+     },
+     {
+      "min": 29,
+      "points": 14.0
+     },
+     {
+      "min": 28,
+      "points": 13.6
+     },
+     {
+      "min": 27,
+      "points": 13.0
+     },
+     {
+      "min": 26,
+      "points": 12.6
+     },
+     {
+      "min": 25,
+      "points": 12.0
+     },
+     {
+      "min": 24,
+      "points": 9.0
+     },
+     {
+      "min": 23,
+      "points": 6.0
+     },
+     {
+      "min": 22,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 22,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 41,
+      "points": 20.0
+     },
+     {
+      "min": 40,
+      "points": 19.7
+     },
+     {
+      "min": 39,
+      "points": 19.4
+     },
+     {
+      "min": 38,
+      "points": 19.1
+     },
+     {
+      "min": 37,
+      "points": 18.8
+     },
+     {
+      "min": 36,
+      "points": 18.5
+     },
+     {
+      "min": 35,
+      "points": 18.2
+     },
+     {
+      "min": 34,
+      "points": 17.9
+     },
+     {
+      "min": 33,
+      "points": 17.6
+     },
+     {
+      "min": 32,
+      "points": 17.3
+     },
+     {
+      "min": 31,
+      "points": 17.0
+     },
+     {
+      "min": 30,
+      "points": 16.7
+     },
+     {
+      "min": 29,
+      "points": 16.4
+     },
+     {
+      "min": 28,
+      "points": 16.1
+     },
+     {
+      "min": 27,
+      "points": 15.8
+     },
+     {
+      "min": 26,
+      "points": 15.5
+     },
+     {
+      "min": 25,
+      "points": 15.2
+     },
+     {
+      "min": 24,
+      "points": 14.8
+     },
+     {
+      "min": 23,
+      "points": 14.5
+     },
+     {
+      "min": 22,
+      "points": 14.2
+     },
+     {
+      "min": 21,
+      "points": 13.9
+     },
+     {
+      "min": 20,
+      "points": 13.6
+     },
+     {
+      "min": 19,
+      "points": 13.3
+     },
+     {
+      "min": 18,
+      "points": 13.0
+     },
+     {
+      "min": 17,
+      "points": 12.7
+     },
+     {
+      "min": 16,
+      "points": 12.4
+     },
+     {
+      "min": 15,
+      "points": 12.1
+     },
+     {
+      "min": 14,
+      "points": 11.8
+     },
+     {
+      "min": 13,
+      "points": 11.5
+     },
+     {
+      "min": 12,
+      "points": 11.2
+     },
+     {
+      "min": 11,
+      "points": 10.9
+     },
+     {
+      "min": 10,
+      "points": 10.6
+     },
+     {
+      "min": 9,
+      "points": 10.3
+     },
+     {
+      "min": 8,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 8,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 180,
+      "points": 20.0
+     },
+     {
+      "min": 175,
+      "points": 19.7
+     },
+     {
+      "min": 170,
+      "points": 19.3
+     },
+     {
+      "min": 164,
+      "points": 18.9
+     },
+     {
+      "min": 157,
+      "points": 18.5
+     },
+     {
+      "min": 150,
+      "points": 18.0
+     },
+     {
+      "min": 130,
+      "points": 16.7
+     },
+     {
+      "min": 110,
+      "points": 15.3
+     },
+     {
+      "min": 90,
+      "points": 14.0
+     },
+     {
+      "min": 70,
+      "points": 12.7
+     },
+     {
+      "min": 50,
+      "points": 11.3
+     },
+     {
+      "min": 30,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 30,
+     "inclusive": true
+    }
+   }
+  },
+  "60+": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 1018,
+      "points": 60.0
+     },
+     {
+      "max": 1039,
+      "points": 59.0
+     },
+     {
+      "max": 1060,
+      "points": 58.5
+     },
+     {
+      "max": 1081,
+      "points": 58.0
+     },
+     {
+      "max": 1102,
+      "points": 57.5
+     },
+     {
+      "max": 1124,
+      "points": 57.0
+     },
+     {
+      "max": 1145,
+      "points": 56.5
+     },
+     {
+      "max": 1166,
+      "points": 56.0
+     },
+     {
+      "max": 1187,
+      "points": 55.5
+     },
+     {
+      "max": 1208,
+      "points": 55.0
+     },
+     {
+      "max": 1229,
+      "points": 54.5
+     },
+     {
+      "max": 1250,
+      "points": 54.0
+     },
+     {
+      "max": 1271,
+      "points": 53.5
+     },
+     {
+      "max": 1292,
+      "points": 52.0
+     },
+     {
+      "max": 1313,
+      "points": 50.5
+     },
+     {
+      "max": 1335,
+      "points": 49.0
+     },
+     {
+      "max": 1347,
+      "points": 46.5
+     },
+     {
+      "max": 1356,
+      "points": 44.0
+     },
+     {
+      "max": 1398,
+      "points": 41.0
+     },
+     {
+      "max": 1419,
+      "points": 38.0
+     },
+     {
+      "max": 1440,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1440,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 65,
+      "points": 60.0
+     },
+     {
+      "min": 62,
+      "points": 59.0
+     },
+     {
+      "min": 59,
+      "points": 58.5
+     },
+     {
+      "min": 56,
+      "points": 58.0
+     },
+     {
+      "min": 54,
+      "points": 57.5
+     },
+     {
+      "min": 52,
+      "points": 57.0
+     },
+     {
+      "min": 49,
+      "points": 56.5
+     },
+     {
+      "min": 47,
+      "points": 56.0
+     },
+     {
+      "min": 45,
+      "points": 55.5
+     },
+     {
+      "min": 43,
+      "points": 55.0
+     },
+     {
+      "min": 41,
+      "points": 54.5
+     },
+     {
+      "min": 39,
+      "points": 54.0
+     },
+     {
+      "min": 38,
+      "points": 53.5
+     },
+     {
+      "min": 36,
+      "points": 52.0
+     },
+     {
+      "min": 34,
+      "points": 50.5
+     },
+     {
+      "min": 33,
+      "points": 49.0
+     },
+     {
+      "min": 31,
+      "points": 46.5
+     },
+     {
+      "min": 30,
+      "points": 44.0
+     },
+     {
+      "min": 28,
+      "points": 41.0
+     },
+     {
+      "min": 27,
+      "points": 38.0
+     },
+     {
+      "min": 26,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 26,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 30,
+      "points": 20.0
+     },
+     {
+      "min": 29,
+      "points": 19.5
+     },
+     {
+      "min": 28,
+      "points": 19.0
+     },
+     {
+      "min": 27,
+      "points": 18.6
+     },
+     {
+      "min": 26,
+      "points": 18.0
+     },
+     {
+      "min": 25,
+      "points": 17.6
+     },
+     {
+      "min": 24,
+      "points": 17.0
+     },
+     {
+      "min": 23,
+      "points": 16.0
+     },
+     {
+      "min": 22,
+      "points": 15.0
+     },
+     {
+      "min": 21,
+      "points": 14.0
+     },
+     {
+      "min": 20,
+      "points": 13.0
+     },
+     {
+      "min": 19,
+      "points": 12.6
+     },
+     {
+      "min": 18,
+      "points": 12.0
+     },
+     {
+      "min": 17,
+      "points": 11.6
+     },
+     {
+      "min": 16,
+      "points": 11.0
+     },
+     {
+      "min": 15,
+      "points": 10.6
+     },
+     {
+      "min": 14,
+      "points": 10.0
+     },
+     {
+      "min": 13,
+      "points": 7.0
+     },
+     {
+      "min": 12,
+      "points": 4.0
+     },
+     {
+      "min": 11,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 11,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 30,
+      "points": 20.0
+     },
+     {
+      "min": 29,
+      "points": 19.5
+     },
+     {
+      "min": 28,
+      "points": 19.0
+     },
+     {
+      "min": 27,
+      "points": 18.5
+     },
+     {
+      "min": 26,
+      "points": 18.0
+     },
+     {
+      "min": 25,
+      "points": 17.5
+     },
+     {
+      "min": 24,
+      "points": 17.0
+     },
+     {
+      "min": 23,
+      "points": 16.5
+     },
+     {
+      "min": 22,
+      "points": 16.0
+     },
+     {
+      "min": 21,
+      "points": 15.5
+     },
+     {
+      "min": 20,
+      "points": 15.0
+     },
+     {
+      "min": 19,
+      "points": 14.5
+     },
+     {
+      "min": 18,
+      "points": 14.0
+     },
+     {
+      "min": 17,
+      "points": 13.5
+     },
+     {
+      "min": 16,
+      "points": 13.0
+     },
+     {
+      "min": 15,
+      "points": 12.5
+     },
+     {
+      "min": 14,
+      "points": 12.0
+     },
+     {
+      "min": 13,
+      "points": 11.5
+     },
+     {
+      "min": 12,
+      "points": 11.0
+     },
+     {
+      "min": 11,
+      "points": 10.5
+     },
+     {
+      "min": 10,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 10,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 42,
+      "points": 20.0
+     },
+     {
+      "min": 41,
+      "points": 19.7
+     },
+     {
+      "min": 40,
+      "points": 19.4
+     },
+     {
+      "min": 39,
+      "points": 19.0
+     },
+     {
+      "min": 38,
+      "points": 18.8
+     },
+     {
+      "min": 37,
+      "points": 18.4
+     },
+     {
+      "min": 36,
+      "points": 18.2
+     },
+     {
+      "min": 35,
+      "points": 18.0
+     },
+     {
+      "min": 34,
+      "points": 17.8
+     },
+     {
+      "min": 33,
+      "points": 17.6
+     },
+     {
+      "min": 32,
+      "points": 17.2
+     },
+     {
+      "min": 31,
+      "points": 17.0
+     },
+     {
+      "min": 30,
+      "points": 16.0
+     },
+     {
+      "min": 29,
+      "points": 15.6
+     },
+     {
+      "min": 28,
+      "points": 15.0
+     },
+     {
+      "min": 27,
+      "points": 14.6
+     },
+     {
+      "min": 26,
+      "points": 14.0
+     },
+     {
+      "min": 25,
+      "points": 13.6
+     },
+     {
+      "min": 24,
+      "points": 13.0
+     },
+     {
+      "min": 23,
+      "points": 12.6
+     },
+     {
+      "min": 22,
+      "points": 12.0
+     },
+     {
+      "min": 21,
+      "points": 9.0
+     },
+     {
+      "min": 20,
+      "points": 6.0
+     },
+     {
+      "min": 19,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 19,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 35,
+      "points": 20.0
+     },
+     {
+      "min": 34,
+      "points": 19.6
+     },
+     {
+      "min": 33,
+      "points": 19.3
+     },
+     {
+      "min": 32,
+      "points": 18.9
+     },
+     {
+      "min": 31,
+      "points": 18.6
+     },
+     {
+      "min": 30,
+      "points": 18.2
+     },
+     {
+      "min": 29,
+      "points": 17.9
+     },
+     {
+      "min": 28,
+      "points": 17.5
+     },
+     {
+      "min": 27,
+      "points": 17.1
+     },
+     {
+      "min": 26,
+      "points": 16.8
+     },
+     {
+      "min": 25,
+      "points": 16.4
+     },
+     {
+      "min": 24,
+      "points": 16.1
+     },
+     {
+      "min": 23,
+      "points": 15.7
+     },
+     {
+      "min": 22,
+      "points": 15.4
+     },
+     {
+      "min": 21,
+      "points": 15.0
+     },
+     {
+      "min": 20,
+      "points": 14.6
+     },
+     {
+      "min": 19,
+      "points": 14.3
+     },
+     {
+      "min": 18,
+      "points": 13.9
+     },
+     {
+      "min": 17,
+      "points": 13.6
+     },
+     {
+      "min": 16,
+      "points": 13.2
+     },
+     {
+      "min": 15,
+      "points": 12.9
+     },
+     {
+      "min": 14,
+      "points": 12.5
+     },
+     {
+      "min": 13,
+      "points": 12.1
+     },
+     {
+      "min": 12,
+      "points": 11.8
+     },
+     {
+      "min": 11,
+      "points": 11.4
+     },
+     {
+      "min": 10,
+      "points": 11.1
+     },
+     {
+      "min": 9,
+      "points": 10.7
+     },
+     {
+      "min": 8,
+      "points": 10.4
+     },
+     {
+      "min": 7,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 7,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 175,
+      "points": 20.0
+     },
+     {
+      "min": 170,
+      "points": 19.7
+     },
+     {
+      "min": 165,
+      "points": 19.3
+     },
+     {
+      "min": 159,
+      "points": 18.9
+     },
+     {
+      "min": 152,
+      "points": 18.5
+     },
+     {
+      "min": 145,
+      "points": 18.0
+     },
+     {
+      "min": 125,
+      "points": 16.7
+     },
+     {
+      "min": 115,
+      "points": 16.0
+     },
+     {
+      "min": 85,
+      "points": 14.0
+     },
+     {
+      "min": 65,
+      "points": 12.7
+     },
+     {
+      "min": 45,
+      "points": 11.3
+     },
+     {
+      "min": 25,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 25,
+     "inclusive": true
+    }
+   }
+  }
+ },
+ "female": {
+  "<25": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 930,
+      "points": 60.0
+     },
+     {
+      "max": 960,
+      "points": 59.0
+     },
+     {
+      "max": 989,
+      "points": 58.5
+     },
+     {
+      "max": 1019,
+      "points": 58.0
+     },
+     {
+      "max": 1049,
+      "points": 57.5
+     },
+     {
+      "max": 1078,
+      "points": 57.0
+     },
+     {
+      "max": 1108,
+      "points": 56.5
+     },
+     {
+      "max": 1138,
+      "points": 56.0
+     },
+     {
+      "max": 1167,
+      "points": 55.5
+     },
+     {
+      "max": 1197,
+      "points": 55.0
+     },
+     {
+      "max": 1227,
+      "points": 54.5
+     },
+     {
+      "max": 1256,
+      "points": 54.0
+     },
+     {
+      "max": 1286,
+      "points": 53.5
+     },
+     {
+      "max": 1315,
+      "points": 52.0
+     },
+     {
+      "max": 1345,
+      "points": 50.5
+     },
+     {
+      "max": 1375,
+      "points": 49.0
+     },
+     {
+      "max": 1404,
+      "points": 46.5
+     },
+     {
+      "max": 1434,
+      "points": 44.0
+     },
+     {
+      "max": 1464,
+      "points": 41.0
+     },
+     {
+      "max": 1493,
+      "points": 38.0
+     },
+     {
+      "max": 1523,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1523,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 68,
+      "points": 60.0
+     },
+     {
+      "min": 65,
+      "points": 59.0
+     },
+     {
+      "min": 61,
+      "points": 58.5
+     },
+     {
+      "min": 58,
+      "points": 58.0
+     },
+     {
+      "min": 55,
+      "points": 57.5
+     },
+     {
+      "min": 52,
+      "points": 57.0
+     },
+     {
+      "min": 49,
+      "points": 56.5
+     },
+     {
+      "min": 46,
+      "points": 56.0
+     },
+     {
+      "min": 44,
+      "points": 55.5
+     },
+     {
+      "min": 41,
+      "points": 55.0
+     },
+     {
+      "min": 39,
+      "points": 54.5
+     },
+     {
+      "min": 37,
+      "points": 54.0
+     },
+     {
+      "min": 35,
+      "points": 53.5
+     },
+     {
+      "min": 33,
+      "points": 52.0
+     },
+     {
+      "min": 31,
+      "points": 50.5
+     },
+     {
+      "min": 29,
+      "points": 49.0
+     },
+     {
+      "min": 28,
+      "points": 46.5
+     },
+     {
+      "min": 26,
+      "points": 44.0
+     },
+     {
+      "min": 24,
+      "points": 41.0
+     },
+     {
+      "min": 23,
+      "points": 38.0
+     },
+     {
+      "min": 21,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 21,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 47,
+      "points": 20.0
+     },
+     {
+      "min": 46,
+      "points": 19.8
+     },
+     {
+      "min": 45,
+      "points": 19.6
+     },
+     {
+      "min": 44,
+      "points": 19.4
+     },
+     {
+      "min": 43,
+      "points": 19.2
+     },
+     {
+      "min": 42,
+      "points": 19.0
+     },
+     {
+      "min": 41,
+      "points": 18.8
+     },
+     {
+      "min": 40,
+      "points": 18.6
+     },
+     {
+      "min": 39,
+      "points": 18.4
+     },
+     {
+      "min": 38,
+      "points": 18.2
+     },
+     {
+      "min": 37,
+      "points": 18.0
+     },
+     {
+      "min": 36,
+      "points": 17.8
+     },
+     {
+      "min": 35,
+      "points": 17.6
+     },
+     {
+      "min": 34,
+      "points": 17.2
+     },
+     {
+      "min": 33,
+      "points": 17.0
+     },
+     {
+      "min": 32,
+      "points": 16.8
+     },
+     {
+      "min": 31,
+      "points": 16.6
+     },
+     {
+      "min": 30,
+      "points": 16.4
+     },
+     {
+      "min": 29,
+      "points": 16.2
+     },
+     {
+      "min": 28,
+      "points": 16.0
+     },
+     {
+      "min": 27,
+      "points": 15.0
+     },
+     {
+      "min": 26,
+      "points": 14.6
+     },
+     {
+      "min": 25,
+      "points": 14.4
+     },
+     {
+      "min": 24,
+      "points": 14.0
+     },
+     {
+      "min": 23,
+      "points": 13.0
+     },
+     {
+      "min": 22,
+      "points": 12.6
+     },
+     {
+      "min": 21,
+      "points": 12.0
+     },
+     {
+      "min": 20,
+      "points": 11.6
+     },
+     {
+      "min": 19,
+      "points": 11.0
+     },
+     {
+      "min": 18,
+      "points": 10.0
+     },
+     {
+      "min": 17,
+      "points": 7.0
+     },
+     {
+      "min": 16,
+      "points": 4.0
+     },
+     {
+      "min": 15,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 15,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 31,
+      "points": 20.0
+     },
+     {
+      "min": 30,
+      "points": 19.6
+     },
+     {
+      "min": 29,
+      "points": 19.2
+     },
+     {
+      "min": 28,
+      "points": 18.8
+     },
+     {
+      "min": 27,
+      "points": 18.4
+     },
+     {
+      "min": 26,
+      "points": 18.0
+     },
+     {
+      "min": 25,
+      "points": 17.6
+     },
+     {
+      "min": 24,
+      "points": 17.2
+     },
+     {
+      "min": 23,
+      "points": 16.8
+     },
+     {
+      "min": 22,
+      "points": 16.4
+     },
+     {
+      "min": 21,
+      "points": 16.0
+     },
+     {
+      "min": 20,
+      "points": 15.6
+     },
+     {
+      "min": 19,
+      "points": 15.2
+     },
+     {
+      "min": 18,
+      "points": 14.8
+     },
+     {
+      "min": 17,
+      "points": 14.4
+     },
+     {
+      "min": 16,
+      "points": 14.0
+     },
+     {
+      "min": 15,
+      "points": 13.6
+     },
+     {
+      "min": 14,
+      "points": 13.2
+     },
+     {
+      "min": 13,
+      "points": 12.8
+     },
+     {
+      "min": 12,
+      "points": 12.4
+     },
+     {
+      "min": 11,
+      "points": 12.0
+     },
+     {
+      "min": 10,
+      "points": 11.6
+     },
+     {
+      "min": 9,
+      "points": 11.2
+     },
+     {
+      "min": 8,
+      "points": 10.8
+     },
+     {
+      "min": 7,
+      "points": 10.4
+     },
+     {
+      "min": 6,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 6,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 54,
+      "points": 20.0
+     },
+     {
+      "min": 53,
+      "points": 19.7
+     },
+     {
+      "min": 52,
+      "points": 19.4
+     },
+     {
+      "min": 51,
+      "points": 19.0
+     },
+     {
+      "min": 50,
+      "points": 18.8
+     },
+     {
+      "min": 49,
+      "points": 18.0
+     },
+     {
+      "min": 48,
+      "points": 17.8
+     },
+     {
+      "min": 47,
+      "points": 17.6
+     },
+     {
+      "min": 46,
+      "points": 17.2
+     },
+     {
+      "min": 45,
+      "points": 17.0
+     },
+     {
+      "min": 44,
+      "points": 16.0
+     },
+     {
+      "min": 43,
+      "points": 15.6
+     },
+     {
+      "min": 42,
+      "points": 15.0
+     },
+     {
+      "min": 41,
+      "points": 14.0
+     },
+     {
+      "min": 40,
+      "points": 13.6
+     },
+     {
+      "min": 39,
+      "points": 13.0
+     },
+     {
+      "min": 38,
+      "points": 12.0
+     },
+     {
+      "min": 37,
+      "points": 9.0
+     },
+     {
+      "min": 36,
+      "points": 6.0
+     },
+     {
+      "min": 35,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 35,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 47,
+      "points": 20.0
+     },
+     {
+      "min": 46,
+      "points": 19.7
+     },
+     {
+      "min": 45,
+      "points": 19.4
+     },
+     {
+      "min": 44,
+      "points": 19.2
+     },
+     {
+      "min": 43,
+      "points": 18.9
+     },
+     {
+      "min": 42,
+      "points": 18.6
+     },
+     {
+      "min": 41,
+      "points": 18.3
+     },
+     {
+      "min": 40,
+      "points": 18.1
+     },
+     {
+      "min": 39,
+      "points": 17.8
+     },
+     {
+      "min": 38,
+      "points": 17.5
+     },
+     {
+      "min": 37,
+      "points": 17.2
+     },
+     {
+      "min": 36,
+      "points": 16.9
+     },
+     {
+      "min": 35,
+      "points": 16.7
+     },
+     {
+      "min": 34,
+      "points": 16.4
+     },
+     {
+      "min": 33,
+      "points": 16.1
+     },
+     {
+      "min": 32,
+      "points": 15.8
+     },
+     {
+      "min": 31,
+      "points": 15.6
+     },
+     {
+      "min": 30,
+      "points": 15.3
+     },
+     {
+      "min": 29,
+      "points": 15.0
+     },
+     {
+      "min": 28,
+      "points": 14.7
+     },
+     {
+      "min": 27,
+      "points": 14.4
+     },
+     {
+      "min": 26,
+      "points": 14.2
+     },
+     {
+      "min": 25,
+      "points": 13.9
+     },
+     {
+      "min": 24,
+      "points": 13.6
+     },
+     {
+      "min": 23,
+      "points": 13.3
+     },
+     {
+      "min": 22,
+      "points": 13.1
+     },
+     {
+      "min": 21,
+      "points": 12.8
+     },
+     {
+      "min": 20,
+      "points": 12.5
+     },
+     {
+      "min": 19,
+      "points": 12.2
+     },
+     {
+      "min": 18,
+      "points": 11.9
+     },
+     {
+      "min": 17,
+      "points": 11.7
+     },
+     {
+      "min": 16,
+      "points": 11.4
+     },
+     {
+      "min": 15,
+      "points": 11.1
+     },
+     {
+      "min": 14,
+      "points": 10.8
+     },
+     {
+      "min": 13,
+      "points": 10.6
+     },
+     {
+      "min": 12,
+      "points": 10.3
+     },
+     {
+      "min": 11,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 11,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 210,
+      "points": 20.0
+     },
+     {
+      "min": 205,
+      "points": 19.0
+     },
+     {
+      "min": 198,
+      "points": 18.7
+     },
+     {
+      "min": 192,
+      "points": 18.5
+     },
+     {
+      "min": 185,
+      "points": 18.3
+     },
+     {
+      "min": 165,
+      "points": 15.9
+     },
+     {
+      "min": 145,
+      "points": 15.2
+     },
+     {
+      "min": 125,
+      "points": 14.4
+     },
+     {
+      "min": 105,
+      "points": 12.1
+     },
+     {
+      "min": 85,
+      "points": 11.3
+     },
+     {
+      "min": 65,
+      "points": 10.5
+     },
+     {
+      "min": 60,
+      "points": 10.3
+     },
+     {
+      "min": 55,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 55,
+     "inclusive": true
+    }
+   }
+  },
+  "25-29": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 955,
+      "points": 60.0
+     },
+     {
+      "max": 984,
+      "points": 59.0
+     },
+     {
+      "max": 1014,
+      "points": 58.5
+     },
+     {
+      "max": 1043,
+      "points": 58.0
+     },
+     {
+      "max": 1072,
+      "points": 57.5
+     },
+     {
+      "max": 1101,
+      "points": 57.0
+     },
+     {
+      "max": 1131,
+      "points": 56.5
+     },
+     {
+      "max": 1160,
+      "points": 56.0
+     },
+     {
+      "max": 1189,
+      "points": 55.5
+     },
+     {
+      "max": 1218,
+      "points": 55.0
+     },
+     {
+      "max": 1248,
+      "points": 54.5
+     },
+     {
+      "max": 1277,
+      "points": 54.0
+     },
+     {
+      "max": 1306,
+      "points": 53.5
+     },
+     {
+      "max": 1335,
+      "points": 52.0
+     },
+     {
+      "max": 1365,
+      "points": 50.5
+     },
+     {
+      "max": 1394,
+      "points": 49.0
+     },
+     {
+      "max": 1423,
+      "points": 46.5
+     },
+     {
+      "max": 1452,
+      "points": 44.0
+     },
+     {
+      "max": 1482,
+      "points": 41.0
+     },
+     {
+      "max": 1511,
+      "points": 38.0
+     },
+     {
+      "max": 1540,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1540,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 65,
+      "points": 60.0
+     },
+     {
+      "min": 62,
+      "points": 59.0
+     },
+     {
+      "min": 58,
+      "points": 58.5
+     },
+     {
+      "min": 55,
+      "points": 58.0
+     },
+     {
+      "min": 52,
+      "points": 57.5
+     },
+     {
+      "min": 50,
+      "points": 57.0
+     },
+     {
+      "min": 47,
+      "points": 56.5
+     },
+     {
+      "min": 44,
+      "points": 56.0
+     },
+     {
+      "min": 42,
+      "points": 55.5
+     },
+     {
+      "min": 40,
+      "points": 55.0
+     },
+     {
+      "min": 38,
+      "points": 54.5
+     },
+     {
+      "min": 36,
+      "points": 54.0
+     },
+     {
+      "min": 34,
+      "points": 53.5
+     },
+     {
+      "min": 32,
+      "points": 52.0
+     },
+     {
+      "min": 30,
+      "points": 50.5
+     },
+     {
+      "min": 28,
+      "points": 49.0
+     },
+     {
+      "min": 26,
+      "points": 46.5
+     },
+     {
+      "min": 25,
+      "points": 44.0
+     },
+     {
+      "min": 23,
+      "points": 41.0
+     },
+     {
+      "min": 22,
+      "points": 38.0
+     },
+     {
+      "min": 20,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 20,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 47,
+      "points": 20.0
+     },
+     {
+      "min": 46,
+      "points": 19.8
+     },
+     {
+      "min": 45,
+      "points": 19.6
+     },
+     {
+      "min": 44,
+      "points": 19.4
+     },
+     {
+      "min": 43,
+      "points": 19.2
+     },
+     {
+      "min": 42,
+      "points": 19.0
+     },
+     {
+      "min": 41,
+      "points": 18.8
+     },
+     {
+      "min": 40,
+      "points": 18.6
+     },
+     {
+      "min": 39,
+      "points": 18.4
+     },
+     {
+      "min": 38,
+      "points": 18.2
+     },
+     {
+      "min": 37,
+      "points": 18.0
+     },
+     {
+      "min": 36,
+      "points": 17.8
+     },
+     {
+      "min": 35,
+      "points": 17.6
+     },
+     {
+      "min": 34,
+      "points": 17.2
+     },
+     {
+      "min": 33,
+      "points": 17.0
+     },
+     {
+      "min": 32,
+      "points": 16.8
+     },
+     {
+      "min": 31,
+      "points": 16.6
+     },
+     {
+      "min": 30,
+      "points": 16.4
+     },
+     {
+      "min": 29,
+      "points": 16.2
+     },
+     {
+      "min": 28,
+      "points": 16.0
+     },
+     {
+      "min": 27,
+      "points": 15.0
+     },
+     {
+      "min": 26,
+      "points": 14.6
+     },
+     {
+      "min": 25,
+      "points": 14.4
+     },
+     {
+      "min": 24,
+      "points": 14.0
+     },
+     {
+      "min": 23,
+      "points": 13.0
+     },
+     {
+      "min": 22,
+      "points": 12.6
+     },
+     {
+      "min": 21,
+      "points": 12.0
+     },
+     {
+      "min": 20,
+      "points": 11.6
+     },
+     {
+      "min": 19,
+      "points": 11.0
+     },
+     {
+      "min": 18,
+      "points": 10.6
+     },
+     {
+      "min": 17,
+      "points": 10.0
+     },
+     {
+      "min": 16,
+      "points": 7.0
+     },
+     {
+      "min": 15,
+      "points": 4.0
+     },
+     {
+      "min": 14,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 14,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 31,
+      "points": 20.0
+     },
+     {
+      "min": 30,
+      "points": 19.6
+     },
+     {
+      "min": 29,
+      "points": 19.2
+     },
+     {
+      "min": 28,
+      "points": 18.8
+     },
+     {
+      "min": 27,
+      "points": 18.4
+     },
+     {
+      "min": 26,
+      "points": 18.0
+     },
+     {
+      "min": 25,
+      "points": 17.6
+     },
+     {
+      "min": 24,
+      "points": 17.2
+     },
+     {
+      "min": 23,
+      "points": 16.8
+     },
+     {
+      "min": 22,
+      "points": 16.4
+     },
+     {
+      "min": 21,
+      "points": 16.0
+     },
+     {
+      "min": 20,
+      "points": 15.6
+     },
+     {
+      "min": 19,
+      "points": 15.2
+     },
+     {
+      "min": 18,
+      "points": 14.8
+     },
+     {
+      "min": 17,
+      "points": 14.4
+     },
+     {
+      "min": 16,
+      "points": 14.0
+     },
+     {
+      "min": 15,
+      "points": 13.6
+     },
+     {
+      "min": 14,
+      "points": 13.2
+     },
+     {
+      "min": 13,
+      "points": 12.8
+     },
+     {
+      "min": 12,
+      "points": 12.4
+     },
+     {
+      "min": 11,
+      "points": 12.0
+     },
+     {
+      "min": 10,
+      "points": 11.6
+     },
+     {
+      "min": 9,
+      "points": 11.2
+     },
+     {
+      "min": 8,
+      "points": 10.8
+     },
+     {
+      "min": 7,
+      "points": 10.4
+     },
+     {
+      "min": 6,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 6,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 50,
+      "points": 20.0
+     },
+     {
+      "min": 49,
+      "points": 19.7
+     },
+     {
+      "min": 48,
+      "points": 19.4
+     },
+     {
+      "min": 47,
+      "points": 19.0
+     },
+     {
+      "min": 46,
+      "points": 18.8
+     },
+     {
+      "min": 45,
+      "points": 18.0
+     },
+     {
+      "min": 44,
+      "points": 17.8
+     },
+     {
+      "min": 43,
+      "points": 17.6
+     },
+     {
+      "min": 42,
+      "points": 17.2
+     },
+     {
+      "min": 41,
+      "points": 17.0
+     },
+     {
+      "min": 40,
+      "points": 16.0
+     },
+     {
+      "min": 39,
+      "points": 15.6
+     },
+     {
+      "min": 38,
+      "points": 15.0
+     },
+     {
+      "min": 37,
+      "points": 14.0
+     },
+     {
+      "min": 36,
+      "points": 13.6
+     },
+     {
+      "min": 35,
+      "points": 13.0
+     },
+     {
+      "min": 34,
+      "points": 12.0
+     },
+     {
+      "min": 33,
+      "points": 9.0
+     },
+     {
+      "min": 32,
+      "points": 6.0
+     },
+     {
+      "min": 31,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 31,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 45,
+      "points": 20.0
+     },
+     {
+      "min": 44,
+      "points": 19.7
+     },
+     {
+      "min": 43,
+      "points": 19.4
+     },
+     {
+      "min": 42,
+      "points": 19.2
+     },
+     {
+      "min": 41,
+      "points": 18.9
+     },
+     {
+      "min": 40,
+      "points": 18.6
+     },
+     {
+      "min": 39,
+      "points": 18.3
+     },
+     {
+      "min": 38,
+      "points": 18.1
+     },
+     {
+      "min": 37,
+      "points": 17.8
+     },
+     {
+      "min": 36,
+      "points": 17.5
+     },
+     {
+      "min": 35,
+      "points": 17.2
+     },
+     {
+      "min": 34,
+      "points": 16.9
+     },
+     {
+      "min": 33,
+      "points": 16.7
+     },
+     {
+      "min": 32,
+      "points": 16.4
+     },
+     {
+      "min": 31,
+      "points": 16.1
+     },
+     {
+      "min": 30,
+      "points": 15.8
+     },
+     {
+      "min": 29,
+      "points": 15.6
+     },
+     {
+      "min": 28,
+      "points": 15.3
+     },
+     {
+      "min": 27,
+      "points": 15.0
+     },
+     {
+      "min": 26,
+      "points": 14.7
+     },
+     {
+      "min": 25,
+      "points": 14.4
+     },
+     {
+      "min": 24,
+      "points": 14.2
+     },
+     {
+      "min": 23,
+      "points": 13.9
+     },
+     {
+      "min": 22,
+      "points": 13.6
+     },
+     {
+      "min": 21,
+      "points": 13.3
+     },
+     {
+      "min": 20,
+      "points": 13.1
+     },
+     {
+      "min": 19,
+      "points": 12.8
+     },
+     {
+      "min": 18,
+      "points": 12.5
+     },
+     {
+      "min": 17,
+      "points": 12.2
+     },
+     {
+      "min": 16,
+      "points": 11.9
+     },
+     {
+      "min": 15,
+      "points": 11.7
+     },
+     {
+      "min": 14,
+      "points": 11.4
+     },
+     {
+      "min": 13,
+      "points": 11.1
+     },
+     {
+      "min": 12,
+      "points": 10.8
+     },
+     {
+      "min": 11,
+      "points": 10.6
+     },
+     {
+      "min": 10,
+      "points": 10.3
+     },
+     {
+      "min": 9,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 9,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 205,
+      "points": 20.0
+     },
+     {
+      "min": 200,
+      "points": 19.0
+     },
+     {
+      "min": 194,
+      "points": 18.7
+     },
+     {
+      "min": 187,
+      "points": 18.5
+     },
+     {
+      "min": 180,
+      "points": 18.3
+     },
+     {
+      "min": 160,
+      "points": 15.9
+     },
+     {
+      "min": 140,
+      "points": 15.2
+     },
+     {
+      "min": 120,
+      "points": 14.4
+     },
+     {
+      "min": 100,
+      "points": 12.1
+     },
+     {
+      "min": 80,
+      "points": 11.3
+     },
+     {
+      "min": 60,
+      "points": 10.5
+     },
+     {
+      "min": 55,
+      "points": 10.3
+     },
+     {
+      "min": 50,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 50,
+     "inclusive": true
+    }
+   }
+  },
+  "30-34": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 970,
+      "points": 60.0
+     },
+     {
+      "max": 1000,
+      "points": 59.0
+     },
+     {
+      "max": 1031,
+      "points": 58.5
+     },
+     {
+      "max": 1061,
+      "points": 58.0
+     },
+     {
+      "max": 1091,
+      "points": 57.5
+     },
+     {
+      "max": 1121,
+      "points": 57.0
+     },
+     {
+      "max": 1152,
+      "points": 56.5
+     },
+     {
+      "max": 1182,
+      "points": 56.0
+     },
+     {
+      "max": 1212,
+      "points": 55.5
+     },
+     {
+      "max": 1242,
+      "points": 55.0
+     },
+     {
+      "max": 1273,
+      "points": 54.5
+     },
+     {
+      "max": 1303,
+      "points": 54.0
+     },
+     {
+      "max": 1333,
+      "points": 53.5
+     },
+     {
+      "max": 1363,
+      "points": 52.0
+     },
+     {
+      "max": 1394,
+      "points": 50.5
+     },
+     {
+      "max": 1424,
+      "points": 49.0
+     },
+     {
+      "max": 1454,
+      "points": 46.5
+     },
+     {
+      "max": 1484,
+      "points": 44.0
+     },
+     {
+      "max": 1515,
+      "points": 41.0
+     },
+     {
+      "max": 1545,
+      "points": 38.0
+     },
+     {
+      "max": 1575,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1575,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 63,
+      "points": 60.0
+     },
+     {
+      "min": 60,
+      "points": 59.0
+     },
+     {
+      "min": 57,
+      "points": 58.5
+     },
+     {
+      "min": 53,
+      "points": 58.0
+     },
+     {
+      "min": 51,
+      "points": 57.5
+     },
+     {
+      "min": 48,
+      "points": 57.0
+     },
+     {
+      "min": 45,
+      "points": 56.5
+     },
+     {
+      "min": 43,
+      "points": 56.0
+     },
+     {
+      "min": 40,
+      "points": 55.5
+     },
+     {
+      "min": 38,
+      "points": 55.0
+     },
+     {
+      "min": 36,
+      "points": 54.5
+     },
+     {
+      "min": 34,
+      "points": 54.0
+     },
+     {
+      "min": 32,
+      "points": 53.5
+     },
+     {
+      "min": 30,
+      "points": 52.0
+     },
+     {
+      "min": 28,
+      "points": 50.5
+     },
+     {
+      "min": 26,
+      "points": 49.0
+     },
+     {
+      "min": 25,
+      "points": 46.5
+     },
+     {
+      "min": 23,
+      "points": 44.0
+     },
+     {
+      "min": 22,
+      "points": 41.0
+     },
+     {
+      "min": 20,
+      "points": 38.0
+     },
+     {
+      "min": 19,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 19,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 46,
+      "points": 20.0
+     },
+     {
+      "min": 45,
+      "points": 19.9
+     },
+     {
+      "min": 44,
+      "points": 19.8
+     },
+     {
+      "min": 43,
+      "points": 19.6
+     },
+     {
+      "min": 42,
+      "points": 19.4
+     },
+     {
+      "min": 41,
+      "points": 19.2
+     },
+     {
+      "min": 40,
+      "points": 19.0
+     },
+     {
+      "min": 39,
+      "points": 18.8
+     },
+     {
+      "min": 38,
+      "points": 18.7
+     },
+     {
+      "min": 37,
+      "points": 18.6
+     },
+     {
+      "min": 36,
+      "points": 18.4
+     },
+     {
+      "min": 35,
+      "points": 18.3
+     },
+     {
+      "min": 34,
+      "points": 18.2
+     },
+     {
+      "min": 33,
+      "points": 18.0
+     },
+     {
+      "min": 32,
+      "points": 17.9
+     },
+     {
+      "min": 31,
+      "points": 17.8
+     },
+     {
+      "min": 30,
+      "points": 17.6
+     },
+     {
+      "min": 29,
+      "points": 17.4
+     },
+     {
+      "min": 28,
+      "points": 17.3
+     },
+     {
+      "min": 27,
+      "points": 17.2
+     },
+     {
+      "min": 26,
+      "points": 17.0
+     },
+     {
+      "min": 25,
+      "points": 16.6
+     },
+     {
+      "min": 24,
+      "points": 16.4
+     },
+     {
+      "min": 23,
+      "points": 16.0
+     },
+     {
+      "min": 22,
+      "points": 15.8
+     },
+     {
+      "min": 21,
+      "points": 15.6
+     },
+     {
+      "min": 20,
+      "points": 15.2
+     },
+     {
+      "min": 19,
+      "points": 15.0
+     },
+     {
+      "min": 18,
+      "points": 14.0
+     },
+     {
+      "min": 17,
+      "points": 13.6
+     },
+     {
+      "min": 16,
+      "points": 13.0
+     },
+     {
+      "min": 15,
+      "points": 12.0
+     },
+     {
+      "min": 14,
+      "points": 10.0
+     },
+     {
+      "min": 13,
+      "points": 7.0
+     },
+     {
+      "min": 12,
+      "points": 4.0
+     },
+     {
+      "min": 11,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 11,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 31,
+      "points": 20.0
+     },
+     {
+      "min": 30,
+      "points": 19.6
+     },
+     {
+      "min": 29,
+      "points": 19.2
+     },
+     {
+      "min": 28,
+      "points": 18.8
+     },
+     {
+      "min": 27,
+      "points": 18.4
+     },
+     {
+      "min": 26,
+      "points": 18.0
+     },
+     {
+      "min": 25,
+      "points": 17.6
+     },
+     {
+      "min": 24,
+      "points": 17.2
+     },
+     {
+      "min": 23,
+      "points": 16.8
+     },
+     {
+      "min": 22,
+      "points": 16.4
+     },
+     {
+      "min": 21,
+      "points": 16.0
+     },
+     {
+      "min": 20,
+      "points": 15.6
+     },
+     {
+      "min": 19,
+      "points": 15.2
+     },
+     {
+      "min": 18,
+      "points": 14.8
+     },
+     {
+      "min": 17,
+      "points": 14.4
+     },
+     {
+      "min": 16,
+      "points": 14.0
+     },
+     {
+      "min": 15,
+      "points": 13.6
+     },
+     {
+      "min": 14,
+      "points": 13.2
+     },
+     {
+      "min": 13,
+      "points": 12.8
+     },
+     {
+      "min": 12,
+      "points": 12.4
+     },
+     {
+      "min": 11,
+      "points": 12.0
+     },
+     {
+      "min": 10,
+      "points": 11.6
+     },
+     {
+      "min": 9,
+      "points": 11.2
+     },
+     {
+      "min": 8,
+      "points": 10.8
+     },
+     {
+      "min": 7,
+      "points": 10.4
+     },
+     {
+      "min": 6,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 6,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 45,
+      "points": 20.0
+     },
+     {
+      "min": 44,
+      "points": 19.7
+     },
+     {
+      "min": 43,
+      "points": 19.4
+     },
+     {
+      "min": 42,
+      "points": 19.0
+     },
+     {
+      "min": 41,
+      "points": 18.8
+     },
+     {
+      "min": 40,
+      "points": 18.0
+     },
+     {
+      "min": 39,
+      "points": 17.6
+     },
+     {
+      "min": 38,
+      "points": 17.0
+     },
+     {
+      "min": 37,
+      "points": 16.6
+     },
+     {
+      "min": 36,
+      "points": 16.4
+     },
+     {
+      "min": 35,
+      "points": 16.0
+     },
+     {
+      "min": 34,
+      "points": 15.6
+     },
+     {
+      "min": 33,
+      "points": 15.0
+     },
+     {
+      "min": 32,
+      "points": 14.0
+     },
+     {
+      "min": 31,
+      "points": 13.6
+     },
+     {
+      "min": 30,
+      "points": 13.0
+     },
+     {
+      "min": 29,
+      "points": 12.0
+     },
+     {
+      "min": 28,
+      "points": 9.0
+     },
+     {
+      "min": 27,
+      "points": 6.0
+     },
+     {
+      "min": 26,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 26,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 44,
+      "points": 20.0
+     },
+     {
+      "min": 43,
+      "points": 19.7
+     },
+     {
+      "min": 42,
+      "points": 19.4
+     },
+     {
+      "min": 41,
+      "points": 19.1
+     },
+     {
+      "min": 40,
+      "points": 18.9
+     },
+     {
+      "min": 39,
+      "points": 18.6
+     },
+     {
+      "min": 38,
+      "points": 18.3
+     },
+     {
+      "min": 37,
+      "points": 18.0
+     },
+     {
+      "min": 36,
+      "points": 17.7
+     },
+     {
+      "min": 35,
+      "points": 17.4
+     },
+     {
+      "min": 34,
+      "points": 17.1
+     },
+     {
+      "min": 33,
+      "points": 16.9
+     },
+     {
+      "min": 32,
+      "points": 16.6
+     },
+     {
+      "min": 31,
+      "points": 16.3
+     },
+     {
+      "min": 30,
+      "points": 16.0
+     },
+     {
+      "min": 29,
+      "points": 15.7
+     },
+     {
+      "min": 28,
+      "points": 15.4
+     },
+     {
+      "min": 27,
+      "points": 15.1
+     },
+     {
+      "min": 26,
+      "points": 14.9
+     },
+     {
+      "min": 25,
+      "points": 14.6
+     },
+     {
+      "min": 24,
+      "points": 14.3
+     },
+     {
+      "min": 23,
+      "points": 14.0
+     },
+     {
+      "min": 22,
+      "points": 13.7
+     },
+     {
+      "min": 21,
+      "points": 13.4
+     },
+     {
+      "min": 20,
+      "points": 13.1
+     },
+     {
+      "min": 19,
+      "points": 12.9
+     },
+     {
+      "min": 18,
+      "points": 12.6
+     },
+     {
+      "min": 17,
+      "points": 12.3
+     },
+     {
+      "min": 16,
+      "points": 12.0
+     },
+     {
+      "min": 15,
+      "points": 11.7
+     },
+     {
+      "min": 14,
+      "points": 11.4
+     },
+     {
+      "min": 13,
+      "points": 11.1
+     },
+     {
+      "min": 12,
+      "points": 10.9
+     },
+     {
+      "min": 11,
+      "points": 10.6
+     },
+     {
+      "min": 10,
+      "points": 10.3
+     },
+     {
+      "min": 9,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 9,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 200,
+      "points": 20.0
+     },
+     {
+      "min": 195,
+      "points": 19.7
+     },
+     {
+      "min": 189,
+      "points": 19.3
+     },
+     {
+      "min": 182,
+      "points": 18.8
+     },
+     {
+      "min": 175,
+      "points": 18.4
+     },
+     {
+      "min": 155,
+      "points": 17.1
+     },
+     {
+      "min": 135,
+      "points": 15.8
+     },
+     {
+      "min": 115,
+      "points": 14.5
+     },
+     {
+      "min": 95,
+      "points": 13.2
+     },
+     {
+      "min": 75,
+      "points": 11.9
+     },
+     {
+      "min": 55,
+      "points": 10.6
+     },
+     {
+      "min": 50,
+      "points": 10.3
+     },
+     {
+      "min": 45,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 45,
+     "inclusive": true
+    }
+   }
+  },
+  "35-39": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 972,
+      "points": 60.0
+     },
+     {
+      "max": 1003,
+      "points": 59.0
+     },
+     {
+      "max": 1034,
+      "points": 58.5
+     },
+     {
+      "max": 1065,
+      "points": 58.0
+     },
+     {
+      "max": 1096,
+      "points": 57.5
+     },
+     {
+      "max": 1127,
+      "points": 57.0
+     },
+     {
+      "max": 1157,
+      "points": 56.5
+     },
+     {
+      "max": 1188,
+      "points": 56.0
+     },
+     {
+      "max": 1219,
+      "points": 55.5
+     },
+     {
+      "max": 1250,
+      "points": 55.0
+     },
+     {
+      "max": 1281,
+      "points": 54.5
+     },
+     {
+      "max": 1312,
+      "points": 54.0
+     },
+     {
+      "max": 1343,
+      "points": 53.5
+     },
+     {
+      "max": 1374,
+      "points": 52.0
+     },
+     {
+      "max": 1405,
+      "points": 50.5
+     },
+     {
+      "max": 1436,
+      "points": 49.0
+     },
+     {
+      "max": 1466,
+      "points": 46.5
+     },
+     {
+      "max": 1497,
+      "points": 44.0
+     },
+     {
+      "max": 1528,
+      "points": 41.0
+     },
+     {
+      "max": 1559,
+      "points": 38.0
+     },
+     {
+      "max": 1590,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1590,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 63,
+      "points": 60.0
+     },
+     {
+      "min": 60,
+      "points": 59.0
+     },
+     {
+      "min": 56,
+      "points": 58.5
+     },
+     {
+      "min": 53,
+      "points": 58.0
+     },
+     {
+      "min": 50,
+      "points": 57.5
+     },
+     {
+      "min": 47,
+      "points": 57.0
+     },
+     {
+      "min": 45,
+      "points": 56.5
+     },
+     {
+      "min": 42,
+      "points": 56.0
+     },
+     {
+      "min": 40,
+      "points": 55.5
+     },
+     {
+      "min": 37,
+      "points": 55.0
+     },
+     {
+      "min": 35,
+      "points": 54.5
+     },
+     {
+      "min": 33,
+      "points": 54.0
+     },
+     {
+      "min": 31,
+      "points": 53.5
+     },
+     {
+      "min": 29,
+      "points": 52.0
+     },
+     {
+      "min": 28,
+      "points": 50.5
+     },
+     {
+      "min": 26,
+      "points": 49.0
+     },
+     {
+      "min": 24,
+      "points": 46.5
+     },
+     {
+      "min": 23,
+      "points": 44.0
+     },
+     {
+      "min": 21,
+      "points": 41.0
+     },
+     {
+      "min": 20,
+      "points": 38.0
+     },
+     {
+      "min": 18,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 18,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 42,
+      "points": 20.0
+     },
+     {
+      "min": 41,
+      "points": 19.7
+     },
+     {
+      "min": 40,
+      "points": 19.4
+     },
+     {
+      "min": 39,
+      "points": 19.0
+     },
+     {
+      "min": 38,
+      "points": 18.8
+     },
+     {
+      "min": 37,
+      "points": 18.7
+     },
+     {
+      "min": 36,
+      "points": 18.6
+     },
+     {
+      "min": 35,
+      "points": 18.4
+     },
+     {
+      "min": 34,
+      "points": 18.3
+     },
+     {
+      "min": 33,
+      "points": 18.1
+     },
+     {
+      "min": 32,
+      "points": 18.0
+     },
+     {
+      "min": 31,
+      "points": 17.9
+     },
+     {
+      "min": 30,
+      "points": 17.8
+     },
+     {
+      "min": 29,
+      "points": 17.6
+     },
+     {
+      "min": 28,
+      "points": 17.4
+     },
+     {
+      "min": 27,
+      "points": 17.3
+     },
+     {
+      "min": 26,
+      "points": 17.2
+     },
+     {
+      "min": 25,
+      "points": 17.0
+     },
+     {
+      "min": 24,
+      "points": 16.6
+     },
+     {
+      "min": 23,
+      "points": 16.4
+     },
+     {
+      "min": 22,
+      "points": 16.0
+     },
+     {
+      "min": 21,
+      "points": 15.8
+     },
+     {
+      "min": 20,
+      "points": 15.6
+     },
+     {
+      "min": 19,
+      "points": 15.2
+     },
+     {
+      "min": 18,
+      "points": 15.0
+     },
+     {
+      "min": 17,
+      "points": 14.0
+     },
+     {
+      "min": 16,
+      "points": 13.6
+     },
+     {
+      "min": 15,
+      "points": 13.0
+     },
+     {
+      "min": 14,
+      "points": 12.0
+     },
+     {
+      "min": 13,
+      "points": 10.0
+     },
+     {
+      "min": 12,
+      "points": 7.0
+     },
+     {
+      "min": 11,
+      "points": 4.0
+     },
+     {
+      "min": 10,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 10,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 31,
+      "points": 20.0
+     },
+     {
+      "min": 30,
+      "points": 19.6
+     },
+     {
+      "min": 29,
+      "points": 19.2
+     },
+     {
+      "min": 28,
+      "points": 18.8
+     },
+     {
+      "min": 27,
+      "points": 18.4
+     },
+     {
+      "min": 26,
+      "points": 18.0
+     },
+     {
+      "min": 25,
+      "points": 17.6
+     },
+     {
+      "min": 24,
+      "points": 17.2
+     },
+     {
+      "min": 23,
+      "points": 16.8
+     },
+     {
+      "min": 22,
+      "points": 16.4
+     },
+     {
+      "min": 21,
+      "points": 16.0
+     },
+     {
+      "min": 20,
+      "points": 15.6
+     },
+     {
+      "min": 19,
+      "points": 15.2
+     },
+     {
+      "min": 18,
+      "points": 14.8
+     },
+     {
+      "min": 17,
+      "points": 14.4
+     },
+     {
+      "min": 16,
+      "points": 14.0
+     },
+     {
+      "min": 15,
+      "points": 13.6
+     },
+     {
+      "min": 14,
+      "points": 13.2
+     },
+     {
+      "min": 13,
+      "points": 12.8
+     },
+     {
+      "min": 12,
+      "points": 12.4
+     },
+     {
+      "min": 11,
+      "points": 12.0
+     },
+     {
+      "min": 10,
+      "points": 11.6
+     },
+     {
+      "min": 9,
+      "points": 11.2
+     },
+     {
+      "min": 8,
+      "points": 10.8
+     },
+     {
+      "min": 7,
+      "points": 10.4
+     },
+     {
+      "min": 6,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 6,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 43,
+      "points": 20.0
+     },
+     {
+      "min": 42,
+      "points": 19.7
+     },
+     {
+      "min": 41,
+      "points": 19.4
+     },
+     {
+      "min": 40,
+      "points": 19.0
+     },
+     {
+      "min": 39,
+      "points": 18.8
+     },
+     {
+      "min": 38,
+      "points": 18.0
+     },
+     {
+      "min": 37,
+      "points": 17.6
+     },
+     {
+      "min": 36,
+      "points": 17.0
+     },
+     {
+      "min": 35,
+      "points": 16.6
+     },
+     {
+      "min": 34,
+      "points": 16.4
+     },
+     {
+      "min": 33,
+      "points": 16.0
+     },
+     {
+      "min": 32,
+      "points": 15.6
+     },
+     {
+      "min": 31,
+      "points": 15.0
+     },
+     {
+      "min": 30,
+      "points": 14.0
+     },
+     {
+      "min": 29,
+      "points": 13.6
+     },
+     {
+      "min": 28,
+      "points": 13.0
+     },
+     {
+      "min": 27,
+      "points": 12.0
+     },
+     {
+      "min": 26,
+      "points": 9.0
+     },
+     {
+      "min": 25,
+      "points": 6.0
+     },
+     {
+      "min": 24,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 24,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 43,
+      "points": 20.0
+     },
+     {
+      "min": 42,
+      "points": 19.7
+     },
+     {
+      "min": 41,
+      "points": 19.4
+     },
+     {
+      "min": 40,
+      "points": 19.2
+     },
+     {
+      "min": 39,
+      "points": 18.9
+     },
+     {
+      "min": 38,
+      "points": 18.6
+     },
+     {
+      "min": 37,
+      "points": 18.3
+     },
+     {
+      "min": 36,
+      "points": 18.1
+     },
+     {
+      "min": 35,
+      "points": 17.8
+     },
+     {
+      "min": 34,
+      "points": 17.5
+     },
+     {
+      "min": 33,
+      "points": 17.2
+     },
+     {
+      "min": 32,
+      "points": 16.9
+     },
+     {
+      "min": 31,
+      "points": 16.7
+     },
+     {
+      "min": 30,
+      "points": 16.4
+     },
+     {
+      "min": 29,
+      "points": 16.1
+     },
+     {
+      "min": 28,
+      "points": 15.8
+     },
+     {
+      "min": 27,
+      "points": 15.6
+     },
+     {
+      "min": 26,
+      "points": 15.3
+     },
+     {
+      "min": 25,
+      "points": 15.0
+     },
+     {
+      "min": 24,
+      "points": 14.7
+     },
+     {
+      "min": 23,
+      "points": 14.4
+     },
+     {
+      "min": 22,
+      "points": 14.2
+     },
+     {
+      "min": 21,
+      "points": 13.9
+     },
+     {
+      "min": 20,
+      "points": 13.6
+     },
+     {
+      "min": 19,
+      "points": 13.3
+     },
+     {
+      "min": 18,
+      "points": 13.1
+     },
+     {
+      "min": 17,
+      "points": 12.8
+     },
+     {
+      "min": 16,
+      "points": 12.5
+     },
+     {
+      "min": 15,
+      "points": 12.2
+     },
+     {
+      "min": 14,
+      "points": 11.9
+     },
+     {
+      "min": 13,
+      "points": 11.7
+     },
+     {
+      "min": 12,
+      "points": 11.4
+     },
+     {
+      "min": 11,
+      "points": 11.1
+     },
+     {
+      "min": 10,
+      "points": 10.8
+     },
+     {
+      "min": 9,
+      "points": 10.6
+     },
+     {
+      "min": 8,
+      "points": 10.3
+     },
+     {
+      "min": 7,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 7,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 195,
+      "points": 20.0
+     },
+     {
+      "min": 190,
+      "points": 19.7
+     },
+     {
+      "min": 184,
+      "points": 19.3
+     },
+     {
+      "min": 177,
+      "points": 18.8
+     },
+     {
+      "min": 170,
+      "points": 18.4
+     },
+     {
+      "min": 150,
+      "points": 17.1
+     },
+     {
+      "min": 130,
+      "points": 15.8
+     },
+     {
+      "min": 110,
+      "points": 14.5
+     },
+     {
+      "min": 90,
+      "points": 13.2
+     },
+     {
+      "min": 70,
+      "points": 11.9
+     },
+     {
+      "min": 50,
+      "points": 10.6
+     },
+     {
+      "min": 45,
+      "points": 10.3
+     }
+    ],
+    "minimum": {
+     "bound": 45,
+     "inclusive": true
+    }
+   }
+  },
+  "40-44": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 1005,
+      "points": 60.0
+     },
+     {
+      "max": 1035,
+      "points": 59.0
+     },
+     {
+      "max": 1066,
+      "points": 58.5
+     },
+     {
+      "max": 1096,
+      "points": 58.0
+     },
+     {
+      "max": 1126,
+      "points": 57.5
+     },
+     {
+      "max": 1157,
+      "points": 57.0
+     },
+     {
+      "max": 1187,
+      "points": 56.5
+     },
+     {
+      "max": 1217,
+      "points": 56.0
+     },
+     {
+      "max": 1248,
+      "points": 55.5
+     },
+     {
+      "max": 1278,
+      "points": 55.0
+     },
+     {
+      "max": 1309,
+      "points": 54.5
+     },
+     {
+      "max": 1339,
+      "points": 54.0
+     },
+     {
+      "max": 1369,
+      "points": 53.5
+     },
+     {
+      "max": 1400,
+      "points": 52.0
+     },
+     {
+      "max": 1430,
+      "points": 50.5
+     },
+     {
+      "max": 1460,
+      "points": 49.0
+     },
+     {
+      "max": 1491,
+      "points": 46.5
+     },
+     {
+      "max": 1521,
+      "points": 44.0
+     },
+     {
+      "max": 1551,
+      "points": 41.0
+     },
+     {
+      "max": 1582,
+      "points": 38.0
+     },
+     {
+      "max": 1612,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1612,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 59,
+      "points": 60.0
+     },
+     {
+      "min": 56,
+      "points": 59.0
+     },
+     {
+      "min": 53,
+      "points": 58.5
+     },
+     {
+      "min": 50,
+      "points": 58.0
+     },
+     {
+      "min": 47,
+      "points": 57.5
+     },
+     {
+      "min": 45,
+      "points": 57.0
+     },
+     {
+      "min": 42,
+      "points": 56.5
+     },
+     {
+      "min": 40,
+      "points": 56.0
+     },
+     {
+      "min": 38,
+      "points": 55.5
+     },
+     {
+      "min": 35,
+      "points": 55.0
+     },
+     {
+      "min": 33,
+      "points": 54.5
+     },
+     {
+      "min": 31,
+      "points": 54.0
+     },
+     {
+      "min": 30,
+      "points": 53.5
+     },
+     {
+      "min": 28,
+      "points": 52.0
+     },
+     {
+      "min": 26,
+      "points": 50.5
+     },
+     {
+      "min": 24,
+      "points": 49.0
+     },
+     {
+      "min": 23,
+      "points": 46.5
+     },
+     {
+      "min": 21,
+      "points": 44.0
+     },
+     {
+      "min": 20,
+      "points": 41.0
+     },
+     {
+      "min": 19,
+      "points": 38.0
+     },
+     {
+      "min": 17,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 17,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 38,
+      "points": 20.0
+     },
+     {
+      "min": 37,
+      "points": 19.8
+     },
+     {
+      "min": 36,
+      "points": 19.6
+     },
+     {
+      "min": 35,
+      "points": 19.4
+     },
+     {
+      "min": 34,
+      "points": 19.2
+     },
+     {
+      "min": 33,
+      "points": 19.0
+     },
+     {
+      "min": 32,
+      "points": 18.8
+     },
+     {
+      "min": 31,
+      "points": 18.4
+     },
+     {
+      "min": 30,
+      "points": 18.2
+     },
+     {
+      "min": 29,
+      "points": 18.0
+     },
+     {
+      "min": 28,
+      "points": 17.8
+     },
+     {
+      "min": 27,
+      "points": 17.6
+     },
+     {
+      "min": 26,
+      "points": 17.4
+     },
+     {
+      "min": 25,
+      "points": 17.3
+     },
+     {
+      "min": 24,
+      "points": 17.2
+     },
+     {
+      "min": 23,
+      "points": 17.0
+     },
+     {
+      "min": 22,
+      "points": 16.8
+     },
+     {
+      "min": 21,
+      "points": 16.6
+     },
+     {
+      "min": 20,
+      "points": 16.4
+     },
+     {
+      "min": 19,
+      "points": 16.2
+     },
+     {
+      "min": 18,
+      "points": 16.0
+     },
+     {
+      "min": 17,
+      "points": 15.6
+     },
+     {
+      "min": 16,
+      "points": 15.0
+     },
+     {
+      "min": 15,
+      "points": 14.0
+     },
+     {
+      "min": 14,
+      "points": 13.0
+     },
+     {
+      "min": 13,
+      "points": 12.0
+     },
+     {
+      "min": 12,
+      "points": 11.0
+     },
+     {
+      "min": 11,
+      "points": 10.0
+     },
+     {
+      "min": 10,
+      "points": 7.0
+     },
+     {
+      "min": 9,
+      "points": 4.0
+     },
+     {
+      "min": 8,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 8,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 28,
+      "points": 20.0
+     },
+     {
+      "min": 27,
+      "points": 19.6
+     },
+     {
+      "min": 26,
+      "points": 19.2
+     },
+     {
+      "min": 25,
+      "points": 18.8
+     },
+     {
+      "min": 24,
+      "points": 18.4
+     },
+     {
+      "min": 23,
+      "points": 18.0
+     },
+     {
+      "min": 22,
+      "points": 17.6
+     },
+     {
+      "min": 21,
+      "points": 17.2
+     },
+     {
+      "min": 20,
+      "points": 16.8
+     },
+     {
+      "min": 19,
+      "points": 16.4
+     },
+     {
+      "min": 18,
+      "points": 16.0
+     },
+     {
+      "min": 17,
+      "points": 15.6
+     },
+     {
+      "min": 16,
+      "points": 15.2
+     },
+     {
+      "min": 15,
+      "points": 14.8
+     },
+     {
+      "min": 14,
+      "points": 14.4
+     },
+     {
+      "min": 13,
+      "points": 14.0
+     },
+     {
+      "min": 12,
+      "points": 13.6
+     },
+     {
+      "min": 11,
+      "points": 13.2
+     },
+     {
+      "min": 10,
+      "points": 12.8
+     },
+     {
+      "min": 9,
+      "points": 12.4
+     },
+     {
+      "min": 8,
+      "points": 12.0
+     },
+     {
+      "min": 7,
+      "points": 11.6
+     },
+     {
+      "min": 6,
+      "points": 11.2
+     },
+     {
+      "min": 5,
+      "points": 10.8
+     },
+     {
+      "min": 4,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 4,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 41,
+      "points": 20.0
+     },
+     {
+      "min": 40,
+      "points": 19.7
+     },
+     {
+      "min": 39,
+      "points": 19.4
+     },
+     {
+      "min": 38,
+      "points": 19.0
+     },
+     {
+      "min": 37,
+      "points": 18.8
+     },
+     {
+      "min": 36,
+      "points": 18.4
+     },
+     {
+      "min": 35,
+      "points": 18.2
+     },
+     {
+      "min": 34,
+      "points": 18.0
+     },
+     {
+      "min": 33,
+      "points": 17.6
+     },
+     {
+      "min": 32,
+      "points": 17.0
+     },
+     {
+      "min": 31,
+      "points": 16.6
+     },
+     {
+      "min": 30,
+      "points": 16.4
+     },
+     {
+      "min": 29,
+      "points": 16.0
+     },
+     {
+      "min": 28,
+      "points": 15.0
+     },
+     {
+      "min": 27,
+      "points": 14.0
+     },
+     {
+      "min": 26,
+      "points": 13.6
+     },
+     {
+      "min": 25,
+      "points": 12.8
+     },
+     {
+      "min": 24,
+      "points": 12.0
+     },
+     {
+      "min": 23,
+      "points": 9.0
+     },
+     {
+      "min": 22,
+      "points": 6.0
+     },
+     {
+      "min": 21,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 21,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 42,
+      "points": 20.0
+     },
+     {
+      "min": 41,
+      "points": 19.7
+     },
+     {
+      "min": 40,
+      "points": 19.4
+     },
+     {
+      "min": 39,
+      "points": 19.2
+     },
+     {
+      "min": 38,
+      "points": 18.9
+     },
+     {
+      "min": 37,
+      "points": 18.6
+     },
+     {
+      "min": 36,
+      "points": 18.3
+     },
+     {
+      "min": 35,
+      "points": 18.1
+     },
+     {
+      "min": 34,
+      "points": 17.8
+     },
+     {
+      "min": 33,
+      "points": 17.5
+     },
+     {
+      "min": 32,
+      "points": 17.2
+     },
+     {
+      "min": 31,
+      "points": 16.9
+     },
+     {
+      "min": 30,
+      "points": 16.7
+     },
+     {
+      "min": 29,
+      "points": 16.4
+     },
+     {
+      "min": 28,
+      "points": 16.1
+     },
+     {
+      "min": 27,
+      "points": 15.8
+     },
+     {
+      "min": 26,
+      "points": 15.6
+     },
+     {
+      "min": 25,
+      "points": 15.3
+     },
+     {
+      "min": 24,
+      "points": 15.0
+     },
+     {
+      "min": 23,
+      "points": 14.7
+     },
+     {
+      "min": 22,
+      "points": 14.4
+     },
+     {
+      "min": 21,
+      "points": 14.2
+     },
+     {
+      "min": 20,
+      "points": 13.9
+     },
+     {
+      "min": 19,
+      "points": 13.6
+     },
+     {
+      "min": 18,
+      "points": 13.3
+     },
+     {
+      "min": 17,
+      "points": 13.1
+     },
+     {
+      "min": 16,
+      "points": 12.8
+     },
+     {
+      "min": 15,
+      "points": 12.5
+     },
+     {
+      "min": 14,
+      "points": 12.2
+     },
+     {
+      "min": 13,
+      "points": 11.9
+     },
+     {
+      "min": 12,
+      "points": 11.7
+     },
+     {
+      "min": 11,
+      "points": 11.4
+     },
+     {
+      "min": 10,
+      "points": 11.1
+     },
+     {
+      "min": 9,
+      "points": 10.8
+     },
+     {
+      "min": 8,
+      "points": 10.6
+     },
+     {
+      "min": 7,
+      "points": 10.3
+     },
+     {
+      "min": 6,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 6,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 190,
+      "points": 20.0
+     },
+     {
+      "min": 185,
+      "points": 19.7
+     },
+     {
+      "min": 179,
+      "points": 19.3
+     },
+     {
+      "min": 172,
+      "points": 18.8
+     },
+     {
+      "min": 165,
+      "points": 18.4
+     },
+     {
+      "min": 145,
+      "points": 17.1
+     },
+     {
+      "min": 125,
+      "points": 15.8
+     },
+     {
+      "min": 105,
+      "points": 14.5
+     },
+     {
+      "min": 85,
+      "points": 13.2
+     },
+     {
+      "min": 65,
+      "points": 11.9
+     },
+     {
+      "min": 45,
+      "points": 10.6
+     },
+     {
+      "min": 40,
+      "points": 10.3
+     },
+     {
+      "min": 35,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 35,
+     "inclusive": true
+    }
+   }
+  },
+  "45-49": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 1015,
+      "points": 60.0
+     },
+     {
+      "max": 1046,
+      "points": 59.0
+     },
+     {
+      "max": 1077,
+      "points": 58.5
+     },
+     {
+      "max": 1108,
+      "points": 58.0
+     },
+     {
+      "max": 1139,
+      "points": 57.5
+     },
+     {
+      "max": 1170,
+      "points": 57.0
+     },
+     {
+      "max": 1201,
+      "points": 56.5
+     },
+     {
+      "max": 1232,
+      "points": 56.0
+     },
+     {
+      "max": 1263,
+      "points": 55.5
+     },
+     {
+      "max": 1294,
+      "points": 55.0
+     },
+     {
+      "max": 1325,
+      "points": 54.5
+     },
+     {
+      "max": 1356,
+      "points": 54.0
+     },
+     {
+      "max": 1387,
+      "points": 53.5
+     },
+     {
+      "max": 1418,
+      "points": 52.0
+     },
+     {
+      "max": 1449,
+      "points": 50.5
+     },
+     {
+      "max": 1480,
+      "points": 49.0
+     },
+     {
+      "max": 1511,
+      "points": 46.5
+     },
+     {
+      "max": 1542,
+      "points": 44.0
+     },
+     {
+      "max": 1573,
+      "points": 41.0
+     },
+     {
+      "max": 1604,
+      "points": 38.0
+     },
+     {
+      "max": 1635,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1635,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 58,
+      "points": 60.0
+     },
+     {
+      "min": 55,
+      "points": 59.0
+     },
+     {
+      "min": 52,
+      "points": 58.5
+     },
+     {
+      "min": 49,
+      "points": 58.0
+     },
+     {
+      "min": 46,
+      "points": 57.5
+     },
+     {
+      "min": 44,
+      "points": 57.0
+     },
+     {
+      "min": 41,
+      "points": 56.5
+     },
+     {
+      "min": 39,
+      "points": 56.0
+     },
+     {
+      "min": 37,
+      "points": 55.5
+     },
+     {
+      "min": 34,
+      "points": 55.0
+     },
+     {
+      "min": 32,
+      "points": 54.5
+     },
+     {
+      "min": 30,
+      "points": 54.0
+     },
+     {
+      "min": 29,
+      "points": 53.5
+     },
+     {
+      "min": 27,
+      "points": 52.0
+     },
+     {
+      "min": 25,
+      "points": 50.5
+     },
+     {
+      "min": 23,
+      "points": 49.0
+     },
+     {
+      "min": 22,
+      "points": 46.5
+     },
+     {
+      "min": 20,
+      "points": 44.0
+     },
+     {
+      "min": 19,
+      "points": 41.0
+     },
+     {
+      "min": 18,
+      "points": 38.0
+     },
+     {
+      "min": 16,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 16,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 37,
+      "points": 20.0
+     },
+     {
+      "min": 36,
+      "points": 19.8
+     },
+     {
+      "min": 35,
+      "points": 19.6
+     },
+     {
+      "min": 34,
+      "points": 19.4
+     },
+     {
+      "min": 33,
+      "points": 19.2
+     },
+     {
+      "min": 32,
+      "points": 19.0
+     },
+     {
+      "min": 31,
+      "points": 18.8
+     },
+     {
+      "min": 30,
+      "points": 18.6
+     },
+     {
+      "min": 29,
+      "points": 18.4
+     },
+     {
+      "min": 28,
+      "points": 18.2
+     },
+     {
+      "min": 27,
+      "points": 18.0
+     },
+     {
+      "min": 26,
+      "points": 17.8
+     },
+     {
+      "min": 25,
+      "points": 17.6
+     },
+     {
+      "min": 24,
+      "points": 17.4
+     },
+     {
+      "min": 23,
+      "points": 17.2
+     },
+     {
+      "min": 22,
+      "points": 17.0
+     },
+     {
+      "min": 21,
+      "points": 16.8
+     },
+     {
+      "min": 20,
+      "points": 16.6
+     },
+     {
+      "min": 19,
+      "points": 16.4
+     },
+     {
+      "min": 18,
+      "points": 16.2
+     },
+     {
+      "min": 17,
+      "points": 16.0
+     },
+     {
+      "min": 16,
+      "points": 15.6
+     },
+     {
+      "min": 15,
+      "points": 15.0
+     },
+     {
+      "min": 14,
+      "points": 14.0
+     },
+     {
+      "min": 13,
+      "points": 13.0
+     },
+     {
+      "min": 12,
+      "points": 12.0
+     },
+     {
+      "min": 11,
+      "points": 11.0
+     },
+     {
+      "min": 10,
+      "points": 10.0
+     },
+     {
+      "min": 9,
+      "points": 7.0
+     },
+     {
+      "min": 8,
+      "points": 4.0
+     },
+     {
+      "min": 7,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 7,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 28,
+      "points": 20.0
+     },
+     {
+      "min": 27,
+      "points": 19.6
+     },
+     {
+      "min": 26,
+      "points": 19.2
+     },
+     {
+      "min": 25,
+      "points": 18.8
+     },
+     {
+      "min": 24,
+      "points": 18.4
+     },
+     {
+      "min": 23,
+      "points": 18.0
+     },
+     {
+      "min": 22,
+      "points": 17.6
+     },
+     {
+      "min": 21,
+      "points": 17.2
+     },
+     {
+      "min": 20,
+      "points": 16.8
+     },
+     {
+      "min": 19,
+      "points": 16.4
+     },
+     {
+      "min": 18,
+      "points": 16.0
+     },
+     {
+      "min": 17,
+      "points": 15.6
+     },
+     {
+      "min": 16,
+      "points": 15.2
+     },
+     {
+      "min": 15,
+      "points": 14.8
+     },
+     {
+      "min": 14,
+      "points": 14.4
+     },
+     {
+      "min": 13,
+      "points": 14.0
+     },
+     {
+      "min": 12,
+      "points": 13.6
+     },
+     {
+      "min": 11,
+      "points": 13.2
+     },
+     {
+      "min": 10,
+      "points": 12.8
+     },
+     {
+      "min": 9,
+      "points": 12.4
+     },
+     {
+      "min": 8,
+      "points": 12.0
+     },
+     {
+      "min": 7,
+      "points": 11.6
+     },
+     {
+      "min": 6,
+      "points": 11.2
+     },
+     {
+      "min": 5,
+      "points": 10.8
+     },
+     {
+      "min": 4,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 4,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 35,
+      "points": 20.0
+     },
+     {
+      "min": 34,
+      "points": 19.7
+     },
+     {
+      "min": 33,
+      "points": 19.4
+     },
+     {
+      "min": 32,
+      "points": 19.0
+     },
+     {
+      "min": 31,
+      "points": 18.8
+     },
+     {
+      "min": 30,
+      "points": 18.0
+     },
+     {
+      "min": 29,
+      "points": 17.6
+     },
+     {
+      "min": 28,
+      "points": 17.0
+     },
+     {
+      "min": 27,
+      "points": 16.6
+     },
+     {
+      "min": 26,
+      "points": 16.0
+     },
+     {
+      "min": 25,
+      "points": 15.0
+     },
+     {
+      "min": 24,
+      "points": 14.0
+     },
+     {
+      "min": 23,
+      "points": 13.0
+     },
+     {
+      "min": 22,
+      "points": 12.0
+     },
+     {
+      "min": 21,
+      "points": 9.0
+     },
+     {
+      "min": 20,
+      "points": 6.0
+     },
+     {
+      "min": 19,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 19,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 40,
+      "points": 20.0
+     },
+     {
+      "min": 39,
+      "points": 19.7
+     },
+     {
+      "min": 38,
+      "points": 19.4
+     },
+     {
+      "min": 37,
+      "points": 19.1
+     },
+     {
+      "min": 36,
+      "points": 18.8
+     },
+     {
+      "min": 35,
+      "points": 18.5
+     },
+     {
+      "min": 34,
+      "points": 18.2
+     },
+     {
+      "min": 33,
+      "points": 17.9
+     },
+     {
+      "min": 32,
+      "points": 17.6
+     },
+     {
+      "min": 31,
+      "points": 17.4
+     },
+     {
+      "min": 30,
+      "points": 17.1
+     },
+     {
+      "min": 29,
+      "points": 16.8
+     },
+     {
+      "min": 28,
+      "points": 16.5
+     },
+     {
+      "min": 27,
+      "points": 16.2
+     },
+     {
+      "min": 26,
+      "points": 15.9
+     },
+     {
+      "min": 25,
+      "points": 15.6
+     },
+     {
+      "min": 24,
+      "points": 15.3
+     },
+     {
+      "min": 23,
+      "points": 15.0
+     },
+     {
+      "min": 22,
+      "points": 14.7
+     },
+     {
+      "min": 21,
+      "points": 14.4
+     },
+     {
+      "min": 20,
+      "points": 14.1
+     },
+     {
+      "min": 19,
+      "points": 13.8
+     },
+     {
+      "min": 18,
+      "points": 13.5
+     },
+     {
+      "min": 17,
+      "points": 13.2
+     },
+     {
+      "min": 16,
+      "points": 12.9
+     },
+     {
+      "min": 15,
+      "points": 12.6
+     },
+     {
+      "min": 14,
+      "points": 12.4
+     },
+     {
+      "min": 13,
+      "points": 12.1
+     },
+     {
+      "min": 12,
+      "points": 11.8
+     },
+     {
+      "min": 11,
+      "points": 11.5
+     },
+     {
+      "min": 10,
+      "points": 11.2
+     },
+     {
+      "min": 9,
+      "points": 10.9
+     },
+     {
+      "min": 8,
+      "points": 10.6
+     },
+     {
+      "min": 7,
+      "points": 10.3
+     },
+     {
+      "min": 6,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 6,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 185,
+      "points": 20.0
+     },
+     {
+      "min": 180,
+      "points": 19.7
+     },
+     {
+      "min": 174,
+      "points": 19.3
+     },
+     {
+      "min": 167,
+      "points": 18.8
+     },
+     {
+      "min": 160,
+      "points": 18.4
+     },
+     {
+      "min": 140,
+      "points": 17.1
+     },
+     {
+      "min": 120,
+      "points": 15.8
+     },
+     {
+      "min": 100,
+      "points": 14.5
+     },
+     {
+      "min": 80,
+      "points": 13.2
+     },
+     {
+      "min": 60,
+      "points": 11.9
+     },
+     {
+      "min": 40,
+      "points": 10.6
+     },
+     {
+      "min": 35,
+      "points": 10.3
+     },
+     {
+      "min": 30,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 30,
+     "inclusive": true
+    }
+   }
+  },
+  "50-54": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 1030,
+      "points": 60.0
+     },
+     {
+      "max": 1063,
+      "points": 59.0
+     },
+     {
+      "max": 1096,
+      "points": 58.5
+     },
+     {
+      "max": 1128,
+      "points": 58.0
+     },
+     {
+      "max": 1161,
+      "points": 57.5
+     },
+     {
+      "max": 1194,
+      "points": 57.0
+     },
+     {
+      "max": 1227,
+      "points": 56.5
+     },
+     {
+      "max": 1259,
+      "points": 56.0
+     },
+     {
+      "max": 1292,
+      "points": 55.5
+     },
+     {
+      "max": 1325,
+      "points": 55.0
+     },
+     {
+      "max": 1358,
+      "points": 54.5
+     },
+     {
+      "max": 1390,
+      "points": 54.0
+     },
+     {
+      "max": 1423,
+      "points": 53.5
+     },
+     {
+      "max": 1456,
+      "points": 52.0
+     },
+     {
+      "max": 1489,
+      "points": 50.5
+     },
+     {
+      "max": 1521,
+      "points": 49.0
+     },
+     {
+      "max": 1554,
+      "points": 46.5
+     },
+     {
+      "max": 1587,
+      "points": 44.0
+     },
+     {
+      "max": 1620,
+      "points": 41.0
+     },
+     {
+      "max": 1652,
+      "points": 38.0
+     },
+     {
+      "max": 1685,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1685,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 57,
+      "points": 60.0
+     },
+     {
+      "min": 53,
+      "points": 59.0
+     },
+     {
+      "min": 50,
+      "points": 58.5
+     },
+     {
+      "min": 47,
+      "points": 58.0
+     },
+     {
+      "min": 44,
+      "points": 57.5
+     },
+     {
+      "min": 42,
+      "points": 57.0
+     },
+     {
+      "min": 39,
+      "points": 56.5
+     },
+     {
+      "min": 37,
+      "points": 56.0
+     },
+     {
+      "min": 35,
+      "points": 55.5
+     },
+     {
+      "min": 32,
+      "points": 55.0
+     },
+     {
+      "min": 30,
+      "points": 54.5
+     },
+     {
+      "min": 28,
+      "points": 54.0
+     },
+     {
+      "min": 26,
+      "points": 53.5
+     },
+     {
+      "min": 25,
+      "points": 52.0
+     },
+     {
+      "min": 23,
+      "points": 50.5
+     },
+     {
+      "min": 21,
+      "points": 49.0
+     },
+     {
+      "min": 20,
+      "points": 46.5
+     },
+     {
+      "min": 18,
+      "points": 44.0
+     },
+     {
+      "min": 17,
+      "points": 41.0
+     },
+     {
+      "min": 16,
+      "points": 38.0
+     },
+     {
+      "min": 14,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 14,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 35,
+      "points": 20.0
+     },
+     {
+      "min": 34,
+      "points": 19.8
+     },
+     {
+      "min": 33,
+      "points": 19.6
+     },
+     {
+      "min": 32,
+      "points": 19.4
+     },
+     {
+      "min": 31,
+      "points": 19.2
+     },
+     {
+      "min": 30,
+      "points": 19.0
+     },
+     {
+      "min": 29,
+      "points": 18.8
+     },
+     {
+      "min": 28,
+      "points": 18.6
+     },
+     {
+      "min": 27,
+      "points": 18.4
+     },
+     {
+      "min": 26,
+      "points": 18.2
+     },
+     {
+      "min": 25,
+      "points": 18.0
+     },
+     {
+      "min": 24,
+      "points": 17.6
+     },
+     {
+      "min": 23,
+      "points": 17.4
+     },
+     {
+      "min": 22,
+      "points": 17.3
+     },
+     {
+      "min": 21,
+      "points": 17.2
+     },
+     {
+      "min": 20,
+      "points": 17.0
+     },
+     {
+      "min": 19,
+      "points": 16.8
+     },
+     {
+      "min": 18,
+      "points": 16.6
+     },
+     {
+      "min": 17,
+      "points": 16.4
+     },
+     {
+      "min": 16,
+      "points": 16.2
+     },
+     {
+      "min": 15,
+      "points": 16.0
+     },
+     {
+      "min": 14,
+      "points": 15.0
+     },
+     {
+      "min": 13,
+      "points": 14.0
+     },
+     {
+      "min": 12,
+      "points": 13.0
+     },
+     {
+      "min": 11,
+      "points": 12.0
+     },
+     {
+      "min": 10,
+      "points": 11.0
+     },
+     {
+      "min": 9,
+      "points": 10.0
+     },
+     {
+      "min": 8,
+      "points": 7.0
+     },
+     {
+      "min": 7,
+      "points": 4.0
+     },
+     {
+      "min": 6,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 6,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 25,
+      "points": 20.0
+     },
+     {
+      "min": 24,
+      "points": 19.6
+     },
+     {
+      "min": 23,
+      "points": 19.2
+     },
+     {
+      "min": 22,
+      "points": 18.8
+     },
+     {
+      "min": 21,
+      "points": 18.4
+     },
+     {
+      "min": 20,
+      "points": 18.0
+     },
+     {
+      "min": 19,
+      "points": 17.6
+     },
+     {
+      "min": 18,
+      "points": 17.2
+     },
+     {
+      "min": 17,
+      "points": 16.8
+     },
+     {
+      "min": 16,
+      "points": 16.4
+     },
+     {
+      "min": 15,
+      "points": 16.0
+     },
+     {
+      "min": 14,
+      "points": 15.6
+     },
+     {
+      "min": 13,
+      "points": 15.2
+     },
+     {
+      "min": 12,
+      "points": 14.8
+     },
+     {
+      "min": 11,
+      "points": 14.4
+     },
+     {
+      "min": 10,
+      "points": 14.0
+     },
+     {
+      "min": 9,
+      "points": 13.6
+     },
+     {
+      "min": 8,
+      "points": 13.2
+     },
+     {
+      "min": 7,
+      "points": 12.8
+     },
+     {
+      "min": 6,
+      "points": 12.4
+     },
+     {
+      "min": 5,
+      "points": 12.0
+     },
+     {
+      "min": 4,
+      "points": 11.6
+     },
+     {
+      "min": 3,
+      "points": 11.2
+     },
+     {
+      "min": 2,
+      "points": 10.8
+     },
+     {
+      "min": 1,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 1,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 32,
+      "points": 20.0
+     },
+     {
+      "min": 31,
+      "points": 19.5
+     },
+     {
+      "min": 30,
+      "points": 19.0
+     },
+     {
+      "min": 29,
+      "points": 18.0
+     },
+     {
+      "min": 28,
+      "points": 17.8
+     },
+     {
+      "min": 27,
+      "points": 17.6
+     },
+     {
+      "min": 26,
+      "points": 17.2
+     },
+     {
+      "min": 25,
+      "points": 17.0
+     },
+     {
+      "min": 24,
+      "points": 16.0
+     },
+     {
+      "min": 23,
+      "points": 15.0
+     },
+     {
+      "min": 22,
+      "points": 14.0
+     },
+     {
+      "min": 21,
+      "points": 13.0
+     },
+     {
+      "min": 20,
+      "points": 12.0
+     },
+     {
+      "min": 19,
+      "points": 9.0
+     },
+     {
+      "min": 18,
+      "points": 6.0
+     },
+     {
+      "min": 17,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 17,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 39,
+      "points": 20.0
+     },
+     {
+      "min": 38,
+      "points": 19.7
+     },
+     {
+      "min": 37,
+      "points": 19.4
+     },
+     {
+      "min": 36,
+      "points": 19.1
+     },
+     {
+      "min": 35,
+      "points": 18.8
+     },
+     {
+      "min": 34,
+      "points": 18.5
+     },
+     {
+      "min": 33,
+      "points": 18.2
+     },
+     {
+      "min": 32,
+      "points": 17.9
+     },
+     {
+      "min": 31,
+      "points": 17.6
+     },
+     {
+      "min": 30,
+      "points": 17.3
+     },
+     {
+      "min": 29,
+      "points": 17.0
+     },
+     {
+      "min": 28,
+      "points": 16.7
+     },
+     {
+      "min": 27,
+      "points": 16.4
+     },
+     {
+      "min": 26,
+      "points": 16.1
+     },
+     {
+      "min": 25,
+      "points": 15.8
+     },
+     {
+      "min": 24,
+      "points": 15.5
+     },
+     {
+      "min": 23,
+      "points": 15.2
+     },
+     {
+      "min": 22,
+      "points": 14.8
+     },
+     {
+      "min": 21,
+      "points": 14.5
+     },
+     {
+      "min": 20,
+      "points": 14.2
+     },
+     {
+      "min": 19,
+      "points": 13.9
+     },
+     {
+      "min": 18,
+      "points": 13.6
+     },
+     {
+      "min": 17,
+      "points": 13.3
+     },
+     {
+      "min": 16,
+      "points": 13.0
+     },
+     {
+      "min": 15,
+      "points": 12.7
+     },
+     {
+      "min": 14,
+      "points": 12.4
+     },
+     {
+      "min": 13,
+      "points": 12.1
+     },
+     {
+      "min": 12,
+      "points": 11.8
+     },
+     {
+      "min": 11,
+      "points": 11.5
+     },
+     {
+      "min": 10,
+      "points": 11.2
+     },
+     {
+      "min": 9,
+      "points": 10.9
+     },
+     {
+      "min": 8,
+      "points": 10.6
+     },
+     {
+      "min": 7,
+      "points": 10.3
+     },
+     {
+      "min": 6,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 6,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 180,
+      "points": 20.0
+     },
+     {
+      "min": 175,
+      "points": 19.7
+     },
+     {
+      "min": 169,
+      "points": 19.3
+     },
+     {
+      "min": 162,
+      "points": 18.8
+     },
+     {
+      "min": 155,
+      "points": 18.4
+     },
+     {
+      "min": 135,
+      "points": 17.1
+     },
+     {
+      "min": 115,
+      "points": 15.8
+     },
+     {
+      "min": 95,
+      "points": 14.5
+     },
+     {
+      "min": 75,
+      "points": 13.2
+     },
+     {
+      "min": 55,
+      "points": 11.9
+     },
+     {
+      "min": 35,
+      "points": 10.6
+     },
+     {
+      "min": 30,
+      "points": 10.3
+     },
+     {
+      "min": 25,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 25,
+     "inclusive": true
+    }
+   }
+  },
+  "55-59": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 1063,
+      "points": 60.0
+     },
+     {
+      "max": 1096,
+      "points": 59.0
+     },
+     {
+      "max": 1129,
+      "points": 58.5
+     },
+     {
+      "max": 1162,
+      "points": 58.0
+     },
+     {
+      "max": 1194,
+      "points": 57.5
+     },
+     {
+      "max": 1227,
+      "points": 57.0
+     },
+     {
+      "max": 1260,
+      "points": 56.5
+     },
+     {
+      "max": 1293,
+      "points": 56.0
+     },
+     {
+      "max": 1326,
+      "points": 55.5
+     },
+     {
+      "max": 1359,
+      "points": 55.0
+     },
+     {
+      "max": 1392,
+      "points": 54.5
+     },
+     {
+      "max": 1424,
+      "points": 54.0
+     },
+     {
+      "max": 1457,
+      "points": 53.5
+     },
+     {
+      "max": 1490,
+      "points": 52.0
+     },
+     {
+      "max": 1523,
+      "points": 50.5
+     },
+     {
+      "max": 1556,
+      "points": 49.0
+     },
+     {
+      "max": 1589,
+      "points": 46.5
+     },
+     {
+      "max": 1621,
+      "points": 44.0
+     },
+     {
+      "max": 1654,
+      "points": 41.0
+     },
+     {
+      "max": 1687,
+      "points": 38.0
+     },
+     {
+      "max": 1720,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1720,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 53,
+      "points": 60.0
+     },
+     {
+      "min": 50,
+      "points": 59.0
+     },
+     {
+      "min": 47,
+      "points": 58.5
+     },
+     {
+      "min": 44,
+      "points": 58.0
+     },
+     {
+      "min": 42,
+      "points": 57.5
+     },
+     {
+      "min": 39,
+      "points": 57.0
+     },
+     {
+      "min": 37,
+      "points": 56.5
+     },
+     {
+      "min": 34,
+      "points": 56.0
+     },
+     {
+      "min": 32,
+      "points": 55.5
+     },
+     {
+      "min": 30,
+      "points": 55.0
+     },
+     {
+      "min": 28,
+      "points": 54.5
+     },
+     {
+      "min": 26,
+      "points": 54.0
+     },
+     {
+      "min": 25,
+      "points": 53.5
+     },
+     {
+      "min": 23,
+      "points": 52.0
+     },
+     {
+      "min": 21,
+      "points": 50.5
+     },
+     {
+      "min": 20,
+      "points": 49.0
+     },
+     {
+      "min": 18,
+      "points": 46.5
+     },
+     {
+      "min": 17,
+      "points": 44.0
+     },
+     {
+      "min": 15,
+      "points": 41.0
+     },
+     {
+      "min": 14,
+      "points": 38.0
+     },
+     {
+      "min": 13,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 13,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 28,
+      "points": 20.0
+     },
+     {
+      "min": 27,
+      "points": 19.7
+     },
+     {
+      "min": 26,
+      "points": 19.4
+     },
+     {
+      "min": 25,
+      "points": 19.2
+     },
+     {
+      "min": 24,
+      "points": 19.0
+     },
+     {
+      "min": 23,
+      "points": 18.6
+     },
+     {
+      "min": 22,
+      "points": 18.0
+     },
+     {
+      "min": 21,
+      "points": 17.6
+     },
+     {
+      "min": 20,
+      "points": 17.2
+     },
+     {
+      "min": 19,
+      "points": 17.0
+     },
+     {
+      "min": 18,
+      "points": 16.8
+     },
+     {
+      "min": 17,
+      "points": 16.6
+     },
+     {
+      "min": 16,
+      "points": 16.4
+     },
+     {
+      "min": 15,
+      "points": 16.2
+     },
+     {
+      "min": 14,
+      "points": 16.0
+     },
+     {
+      "min": 13,
+      "points": 15.0
+     },
+     {
+      "min": 12,
+      "points": 14.0
+     },
+     {
+      "min": 11,
+      "points": 13.0
+     },
+     {
+      "min": 10,
+      "points": 12.0
+     },
+     {
+      "min": 9,
+      "points": 11.0
+     },
+     {
+      "min": 8,
+      "points": 10.0
+     },
+     {
+      "min": 7,
+      "points": 7.0
+     },
+     {
+      "min": 6,
+      "points": 4.0
+     },
+     {
+      "min": 5,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 5,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 25,
+      "points": 20.0
+     },
+     {
+      "min": 24,
+      "points": 19.6
+     },
+     {
+      "min": 23,
+      "points": 19.2
+     },
+     {
+      "min": 22,
+      "points": 18.8
+     },
+     {
+      "min": 21,
+      "points": 18.4
+     },
+     {
+      "min": 20,
+      "points": 18.0
+     },
+     {
+      "min": 19,
+      "points": 17.6
+     },
+     {
+      "min": 18,
+      "points": 17.2
+     },
+     {
+      "min": 17,
+      "points": 16.8
+     },
+     {
+      "min": 16,
+      "points": 16.4
+     },
+     {
+      "min": 15,
+      "points": 16.0
+     },
+     {
+      "min": 14,
+      "points": 15.6
+     },
+     {
+      "min": 13,
+      "points": 15.2
+     },
+     {
+      "min": 12,
+      "points": 14.8
+     },
+     {
+      "min": 11,
+      "points": 14.4
+     },
+     {
+      "min": 10,
+      "points": 14.0
+     },
+     {
+      "min": 9,
+      "points": 13.6
+     },
+     {
+      "min": 8,
+      "points": 13.2
+     },
+     {
+      "min": 7,
+      "points": 12.8
+     },
+     {
+      "min": 6,
+      "points": 12.4
+     },
+     {
+      "min": 5,
+      "points": 12.0
+     },
+     {
+      "min": 4,
+      "points": 11.6
+     },
+     {
+      "min": 3,
+      "points": 11.2
+     },
+     {
+      "min": 2,
+      "points": 10.8
+     },
+     {
+      "min": 1,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 1,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 32,
+      "points": 20.0
+     },
+     {
+      "min": 31,
+      "points": 19.7
+     },
+     {
+      "min": 30,
+      "points": 19.4
+     },
+     {
+      "min": 29,
+      "points": 19.2
+     },
+     {
+      "min": 28,
+      "points": 19.0
+     },
+     {
+      "min": 27,
+      "points": 18.0
+     },
+     {
+      "min": 26,
+      "points": 17.8
+     },
+     {
+      "min": 25,
+      "points": 17.6
+     },
+     {
+      "min": 24,
+      "points": 17.2
+     },
+     {
+      "min": 23,
+      "points": 17.0
+     },
+     {
+      "min": 22,
+      "points": 16.0
+     },
+     {
+      "min": 21,
+      "points": 15.0
+     },
+     {
+      "min": 20,
+      "points": 14.6
+     },
+     {
+      "min": 19,
+      "points": 14.0
+     },
+     {
+      "min": 18,
+      "points": 13.6
+     },
+     {
+      "min": 17,
+      "points": 13.0
+     },
+     {
+      "min": 16,
+      "points": 12.6
+     },
+     {
+      "min": 15,
+      "points": 12.0
+     },
+     {
+      "min": 14,
+      "points": 9.0
+     },
+     {
+      "min": 13,
+      "points": 6.0
+     },
+     {
+      "min": 12,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 12,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 38,
+      "points": 20.0
+     },
+     {
+      "min": 37,
+      "points": 19.7
+     },
+     {
+      "min": 36,
+      "points": 19.4
+     },
+     {
+      "min": 35,
+      "points": 19.1
+     },
+     {
+      "min": 34,
+      "points": 18.8
+     },
+     {
+      "min": 33,
+      "points": 18.4
+     },
+     {
+      "min": 32,
+      "points": 18.1
+     },
+     {
+      "min": 31,
+      "points": 17.8
+     },
+     {
+      "min": 30,
+      "points": 17.5
+     },
+     {
+      "min": 29,
+      "points": 17.2
+     },
+     {
+      "min": 28,
+      "points": 16.9
+     },
+     {
+      "min": 27,
+      "points": 16.6
+     },
+     {
+      "min": 26,
+      "points": 16.3
+     },
+     {
+      "min": 25,
+      "points": 15.9
+     },
+     {
+      "min": 24,
+      "points": 15.6
+     },
+     {
+      "min": 23,
+      "points": 15.3
+     },
+     {
+      "min": 22,
+      "points": 15.0
+     },
+     {
+      "min": 21,
+      "points": 14.7
+     },
+     {
+      "min": 20,
+      "points": 14.4
+     },
+     {
+      "min": 19,
+      "points": 14.1
+     },
+     {
+      "min": 18,
+      "points": 13.8
+     },
+     {
+      "min": 17,
+      "points": 13.4
+     },
+     {
+      "min": 16,
+      "points": 13.1
+     },
+     {
+      "min": 15,
+      "points": 12.8
+     },
+     {
+      "min": 14,
+      "points": 12.5
+     },
+     {
+      "min": 13,
+      "points": 12.2
+     },
+     {
+      "min": 12,
+      "points": 11.9
+     },
+     {
+      "min": 11,
+      "points": 11.6
+     },
+     {
+      "min": 10,
+      "points": 11.3
+     },
+     {
+      "min": 9,
+      "points": 10.9
+     },
+     {
+      "min": 8,
+      "points": 10.6
+     },
+     {
+      "min": 7,
+      "points": 10.3
+     },
+     {
+      "min": 6,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 6,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 175,
+      "points": 20.0
+     },
+     {
+      "min": 170,
+      "points": 19.7
+     },
+     {
+      "min": 164,
+      "points": 19.3
+     },
+     {
+      "min": 157,
+      "points": 18.8
+     },
+     {
+      "min": 150,
+      "points": 18.4
+     },
+     {
+      "min": 130,
+      "points": 17.1
+     },
+     {
+      "min": 110,
+      "points": 15.8
+     },
+     {
+      "min": 90,
+      "points": 14.5
+     },
+     {
+      "min": 70,
+      "points": 13.2
+     },
+     {
+      "min": 50,
+      "points": 11.9
+     },
+     {
+      "min": 30,
+      "points": 10.6
+     },
+     {
+      "min": 25,
+      "points": 10.3
+     },
+     {
+      "min": 20,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 20,
+     "inclusive": true
+    }
+   }
+  },
+  "60+": {
+   "run": {
+    "direction": "lte",
+    "unit": "seconds",
+    "distance": "2-mile",
+    "rows": [
+     {
+      "max": 1100,
+      "points": 60.0
+     },
+     {
+      "max": 1134,
+      "points": 59.0
+     },
+     {
+      "max": 1168,
+      "points": 58.5
+     },
+     {
+      "max": 1202,
+      "points": 58.0
+     },
+     {
+      "max": 1236,
+      "points": 57.5
+     },
+     {
+      "max": 1270,
+      "points": 57.0
+     },
+     {
+      "max": 1304,
+      "points": 56.5
+     },
+     {
+      "max": 1338,
+      "points": 56.0
+     },
+     {
+      "max": 1372,
+      "points": 55.5
+     },
+     {
+      "max": 1406,
+      "points": 55.0
+     },
+     {
+      "max": 1440,
+      "points": 54.5
+     },
+     {
+      "max": 1474,
+      "points": 54.0
+     },
+     {
+      "max": 1508,
+      "points": 53.5
+     },
+     {
+      "max": 1542,
+      "points": 52.0
+     },
+     {
+      "max": 1576,
+      "points": 50.5
+     },
+     {
+      "max": 1610,
+      "points": 49.0
+     },
+     {
+      "max": 1644,
+      "points": 46.5
+     },
+     {
+      "max": 1678,
+      "points": 44.0
+     },
+     {
+      "max": 1712,
+      "points": 41.0
+     },
+     {
+      "max": 1746,
+      "points": 38.0
+     },
+     {
+      "max": 1780,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 1780,
+     "inclusive": true
+    }
+   },
+   "hamr": {
+    "direction": "gte",
+    "unit": "shuttles",
+    "rows": [
+     {
+      "min": 50,
+      "points": 60.0
+     },
+     {
+      "min": 47,
+      "points": 59.0
+     },
+     {
+      "min": 44,
+      "points": 58.5
+     },
+     {
+      "min": 41,
+      "points": 58.0
+     },
+     {
+      "min": 38,
+      "points": 57.5
+     },
+     {
+      "min": 36,
+      "points": 57.0
+     },
+     {
+      "min": 34,
+      "points": 56.5
+     },
+     {
+      "min": 32,
+      "points": 56.0
+     },
+     {
+      "min": 29,
+      "points": 55.5
+     },
+     {
+      "min": 27,
+      "points": 55.0
+     },
+     {
+      "min": 26,
+      "points": 54.5
+     },
+     {
+      "min": 24,
+      "points": 54.0
+     },
+     {
+      "min": 22,
+      "points": 53.5
+     },
+     {
+      "min": 20,
+      "points": 52.0
+     },
+     {
+      "min": 19,
+      "points": 50.5
+     },
+     {
+      "min": 18,
+      "points": 49.0
+     },
+     {
+      "min": 17,
+      "points": 46.5
+     },
+     {
+      "min": 14,
+      "points": 44.0
+     },
+     {
+      "min": 13,
+      "points": 41.0
+     },
+     {
+      "min": 12,
+      "points": 38.0
+     },
+     {
+      "min": 11,
+      "points": 35.0
+     }
+    ],
+    "minimum": {
+     "bound": 11,
+     "inclusive": true
+    }
+   },
+   "pushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 21,
+      "points": 20.0
+     },
+     {
+      "min": 20,
+      "points": 19.5
+     },
+     {
+      "min": 19,
+      "points": 19.0
+     },
+     {
+      "min": 18,
+      "points": 18.8
+     },
+     {
+      "min": 17,
+      "points": 18.0
+     },
+     {
+      "min": 16,
+      "points": 17.6
+     },
+     {
+      "min": 15,
+      "points": 17.0
+     },
+     {
+      "min": 14,
+      "points": 16.0
+     },
+     {
+      "min": 13,
+      "points": 15.0
+     },
+     {
+      "min": 12,
+      "points": 14.0
+     },
+     {
+      "min": 11,
+      "points": 13.0
+     },
+     {
+      "min": 10,
+      "points": 12.0
+     },
+     {
+      "min": 9,
+      "points": 11.4
+     },
+     {
+      "min": 8,
+      "points": 10.6
+     },
+     {
+      "min": 7,
+      "points": 10.0
+     },
+     {
+      "min": 6,
+      "points": 7.0
+     },
+     {
+      "min": 5,
+      "points": 4.0
+     },
+     {
+      "min": 4,
+      "points": 1.0
+     }
+    ],
+    "minimum": {
+     "bound": 4,
+     "inclusive": true
+    }
+   },
+   "handReleasePushUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 24,
+      "points": 20.0
+     },
+     {
+      "min": 23,
+      "points": 19.6
+     },
+     {
+      "min": 22,
+      "points": 19.2
+     },
+     {
+      "min": 21,
+      "points": 18.8
+     },
+     {
+      "min": 20,
+      "points": 18.4
+     },
+     {
+      "min": 19,
+      "points": 18.0
+     },
+     {
+      "min": 18,
+      "points": 17.6
+     },
+     {
+      "min": 17,
+      "points": 17.2
+     },
+     {
+      "min": 16,
+      "points": 16.8
+     },
+     {
+      "min": 15,
+      "points": 16.4
+     },
+     {
+      "min": 14,
+      "points": 16.0
+     },
+     {
+      "min": 13,
+      "points": 15.6
+     },
+     {
+      "min": 12,
+      "points": 15.2
+     },
+     {
+      "min": 11,
+      "points": 14.8
+     },
+     {
+      "min": 10,
+      "points": 14.4
+     },
+     {
+      "min": 9,
+      "points": 14.0
+     },
+     {
+      "min": 8,
+      "points": 13.6
+     },
+     {
+      "min": 7,
+      "points": 13.2
+     },
+     {
+      "min": 6,
+      "points": 12.8
+     },
+     {
+      "min": 5,
+      "points": 12.4
+     },
+     {
+      "min": 4,
+      "points": 12.0
+     },
+     {
+      "min": 3,
+      "points": 11.6
+     },
+     {
+      "min": 2,
+      "points": 11.2
+     },
+     {
+      "min": 1,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 1,
+     "inclusive": true
+    }
+   },
+   "sitUps": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 31,
+      "points": 20.0
+     },
+     {
+      "min": 30,
+      "points": 19.7
+     },
+     {
+      "min": 29,
+      "points": 19.4
+     },
+     {
+      "min": 28,
+      "points": 19.0
+     },
+     {
+      "min": 27,
+      "points": 18.8
+     },
+     {
+      "min": 26,
+      "points": 18.0
+     },
+     {
+      "min": 25,
+      "points": 17.8
+     },
+     {
+      "min": 24,
+      "points": 17.6
+     },
+     {
+      "min": 23,
+      "points": 17.4
+     },
+     {
+      "min": 22,
+      "points": 17.2
+     },
+     {
+      "min": 21,
+      "points": 17.0
+     },
+     {
+      "min": 20,
+      "points": 16.8
+     },
+     {
+      "min": 19,
+      "points": 16.6
+     },
+     {
+      "min": 18,
+      "points": 16.4
+     },
+     {
+      "min": 17,
+      "points": 16.0
+     },
+     {
+      "min": 16,
+      "points": 15.6
+     },
+     {
+      "min": 15,
+      "points": 15.0
+     },
+     {
+      "min": 14,
+      "points": 14.6
+     },
+     {
+      "min": 13,
+      "points": 14.0
+     },
+     {
+      "min": 12,
+      "points": 13.0
+     },
+     {
+      "min": 11,
+      "points": 12.0
+     },
+     {
+      "min": 10,
+      "points": 9.0
+     },
+     {
+      "min": 9,
+      "points": 6.0
+     },
+     {
+      "min": 8,
+      "points": 3.0
+     }
+    ],
+    "minimum": {
+     "bound": 8,
+     "inclusive": true
+    }
+   },
+   "crossLegReverseCrunch": {
+    "direction": "gte",
+    "unit": "reps",
+    "rows": [
+     {
+      "min": 32,
+      "points": 20.0
+     },
+     {
+      "min": 31,
+      "points": 19.6
+     },
+     {
+      "min": 30,
+      "points": 19.3
+     },
+     {
+      "min": 29,
+      "points": 18.9
+     },
+     {
+      "min": 28,
+      "points": 18.5
+     },
+     {
+      "min": 27,
+      "points": 18.1
+     },
+     {
+      "min": 26,
+      "points": 17.8
+     },
+     {
+      "min": 25,
+      "points": 17.4
+     },
+     {
+      "min": 24,
+      "points": 17.0
+     },
+     {
+      "min": 23,
+      "points": 16.7
+     },
+     {
+      "min": 22,
+      "points": 16.3
+     },
+     {
+      "min": 21,
+      "points": 15.9
+     },
+     {
+      "min": 20,
+      "points": 15.6
+     },
+     {
+      "min": 19,
+      "points": 15.2
+     },
+     {
+      "min": 18,
+      "points": 14.8
+     },
+     {
+      "min": 17,
+      "points": 14.4
+     },
+     {
+      "min": 16,
+      "points": 14.1
+     },
+     {
+      "min": 15,
+      "points": 13.7
+     },
+     {
+      "min": 14,
+      "points": 13.3
+     },
+     {
+      "min": 13,
+      "points": 13.0
+     },
+     {
+      "min": 12,
+      "points": 12.6
+     },
+     {
+      "min": 11,
+      "points": 12.2
+     },
+     {
+      "min": 10,
+      "points": 11.9
+     },
+     {
+      "min": 9,
+      "points": 11.5
+     },
+     {
+      "min": 8,
+      "points": 11.1
+     },
+     {
+      "min": 7,
+      "points": 10.7
+     },
+     {
+      "min": 6,
+      "points": 10.4
+     },
+     {
+      "min": 5,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 5,
+     "inclusive": true
+    }
+   },
+   "plank": {
+    "direction": "gte",
+    "unit": "seconds",
+    "rows": [
+     {
+      "min": 170,
+      "points": 20.0
+     },
+     {
+      "min": 165,
+      "points": 19.7
+     },
+     {
+      "min": 159,
+      "points": 19.3
+     },
+     {
+      "min": 152,
+      "points": 18.8
+     },
+     {
+      "min": 145,
+      "points": 18.4
+     },
+     {
+      "min": 125,
+      "points": 17.1
+     },
+     {
+      "min": 105,
+      "points": 15.8
+     },
+     {
+      "min": 85,
+      "points": 14.5
+     },
+     {
+      "min": 65,
+      "points": 13.2
+     },
+     {
+      "min": 30,
+      "points": 11.0
+     },
+     {
+      "min": 25,
+      "points": 10.6
+     },
+     {
+      "min": 20,
+      "points": 10.3
+     },
+     {
+      "min": 15,
+      "points": 10.0
+     }
+    ],
+    "minimum": {
+     "bound": 15,
+     "inclusive": true
+    }
+   }
+  }
+ },
+ "walk": {
+  "male": {
+   "<30": 976,
+   "30-39": 978,
+   "40-49": 983,
+   "50-59": 1000,
+   "60+": 1018
+  },
+  "female": {
+   "<30": 1042,
+   "30-39": 1048,
+   "40-49": 1069,
+   "50-59": 1091,
+   "60+": 1133
+  }
+ }
+}

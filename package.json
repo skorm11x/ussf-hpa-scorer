@@ -1,0 +1,62 @@
+{
+  "name": "@skorm11x/ussf-hpa-scorer",
+  "version": "1.1.0",
+  "description": "United States Space Force Human Performance Assessment (HPA) scoring utilities per SFMAN 36-2905 — also ships as drop-in Palantir Foundry functions",
+  "keywords": [
+    "ussf",
+    "space-force",
+    "hpa",
+    "fitness",
+    "pt-test",
+    "pt-score",
+    "guardian",
+    "sfman-36-2905",
+    "palantir",
+    "foundry"
+  ],
+  "license": "MIT",
+  "author": "Chris Kosik",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "typescript-functions",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "regen": "python3 parse_ussf.py",
+    "prepack": "npm run typecheck && npm test && npm run build",
+    "prepublishOnly": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

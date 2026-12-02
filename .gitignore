@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+__pycache__/
+*.tgz
+*.log
+.DS_Store
+.env
+.env.*
