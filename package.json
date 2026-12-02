@@ -16,6 +16,12 @@
   ],
   "license": "MIT",
   "author": "Chris Kosik",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skorm11x/ussf-hpa-scorer.git"
+  },
+  "bugs": "https://github.com/skorm11x/ussf-hpa-scorer/issues",
+  "homepage": "https://github.com/skorm11x/ussf-hpa-scorer#readme",
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
